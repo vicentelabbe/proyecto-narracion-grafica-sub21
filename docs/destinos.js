@@ -1,0 +1,1 @@
+const input=document.querySelector('#buscar');const rows=[...document.querySelectorAll('tbody tr')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();input.addEventListener('input',()=>{let n=0;for(const r of rows){r.hidden=!norm(r.textContent).includes(norm(input.value));if(!r.hidden)n++;}document.querySelector('#contador').textContent=n+' casos';});

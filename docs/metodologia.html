@@ -1,0 +1,66 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Metodología ampliada</title><link rel="stylesheet" href="style.css"><main><p><a href="index.html">Volver al reportaje</a></p><h2>Metodología ampliada</h2><pre style="white-space:pre-wrap;font:inherit;overflow-wrap:anywhere"># Reconstrucción provisional de cohortes 2015–2021
+
+Ejecutar `python reconstruir.py` con pandas y numpy. El insumo es la base maestra provisional de 5.969 filas, derivada de las tablas históricas aportadas en el chat y la base API del equipo. Las coincidencias de nombre/año son candidatas, no verificaciones individuales.
+
+Unidad: jugador-período. Se asigna 2015–2016 a 2015, 2016–2017 a 2016 y Transición 2017 a 2017; desde 2018 se conserva la temporada API. Edad índice = año de referencia menos año de nacimiento. No es edad exacta ni elegibilidad reglamentaria. Cada identidad que figura a edad índice 21 entre 2015 y 2021 ingresa al panel, con cuatro observaciones hasta edad índice 24. No se exige registro posterior. No se suman los campeonatos históricos entre sí. Los minutos de Transición se multiplican por dos únicamente en una columna descriptiva de equivalencia a 30 jornadas; no se usa para las cifras de presencia. No se normalizan minutos API sin verificar duración y ámbito.
+
+Estados: minutos positivos, cero minutos, minutos desconocidos (si cualquier fila del período tiene minutos faltantes), sin registro en las fuentes. El estado detallado distingue sin vínculo API para identidades históricas no enlazadas que carecen de fila desde 2018; no prueba ausencia deportiva. Los registros con MP=0 de Transición ya se codificaron como cero minutos en el insumo. La cobertura de convocados sin minutos difiere entre fuentes y torneos. La API tiene cantidad de clubes variable y su cobertura de competición debe revisarse. No se certifica universo de inscritos ni causalidad.
+
+Resultados: 285 identidades (199 originales y 86 históricas), 1.140 observaciones, 164 sin fila vinculada a los 24 (57,5%), de las cuales 23 carecen de vínculo API. Las 63 identidades históricas con candidato único son una sensibilidad condicionada a vinculación posterior, no una muestra alternativa insesgada. La entrada positiva contiene 213 identidades, 106 sin registro a los 24. La cohorte original conserva los resultados de 199 y 121 sin registro a los 24. No comparar directamente minutos de torneos de diferente duración. No se han validado las 1.355 transcripciones celda por celda ni resuelto los cruces pendientes.
+
+Archivos: panel_21_24_ampliado.csv (panel principal provisional), jugador_periodo.csv (agregación observada), cohortes.csv (identidades de entrada), tamano_cohortes.csv, resumen_por_cohorte.csv, resumen_identidad.csv, resumen_ampliado.csv, resumen_original.csv, resumen_historico.csv, resumen_historico_vinculado.csv, resumen_entrada_positiva.csv. El ZIP no modifica la webstory.
+
+
+# Hallazgos recalculados
+Panel provisional de 285 identidades, 1140 filas; edad índice, no elegibilidad legal. Ejecutar `python analizar.py` con pandas. No se ha validado la transcripción histórica ni las identidades individualmente. Las dos primeras temporadas históricas no incluyen registros de cero partidos; la cobertura API es variable. No inferir abandono ni causalidad. Los minutos de torneos de duración diferente no se comparan directamente.
+
+- 164/285 (57,5%) sin registro vinculado a los 24; 23 de esos casos sin vínculo API. En las cohortes originales: 121/199 (60,8%).
+- 106/213 (49,8%) sin registro a los 24 entre quienes tuvieron minutos positivos a los 21.
+- 19/161 reaparecen a los 24 tras no figurar a los 23; 14 con minutos positivos. 87/285 no figuran en ninguna de las tres edades posteriores.
+- 85 identidades con minutos conocidos en las cuatro edades. En las 50 originales, media 982,70 a 1278,84 (+30,1%); selección condicionada a cobertura completa, no efecto causal.
+- Se mantienen las diferencias por cohorte, sin atribución causal. Los resultados no se han integrado todavía en la webstory.
+
+
+# Después de los 21 — consolidación histórica y cruce inicial
+
+Fuentes: tres tablas FBref copiadas por el equipo en el chat (2015–2016: 472 filas; 2016–2017: 447; Transición 2017: 436), transcripción histórica previa del repositorio para 222 filas de los dos primeros torneos y archivo API original 2018–2024 (4.614 filas). Se transcribieron las variables esenciales, no todas las columnas de rendimiento. No se descargó nuevamente FBref ni se validó cada celda contra una fuente externa. El rango de Transición 2017 se reconstruyó por completo desde la nueva tabla, porque la numeración anterior no era equivalente. Las tablas originales del chat deben conservarse como respaldo. Los clubes abreviados se normalizaron; la nacionalidad corresponde a la fuente, no necesariamente a la ciudadanía en la fecha del campeonato. En la base maestra se unificaron códigos de nacionalidad de tres letras.
+
+## Resultados
+- 1.355 filas históricas, 16 clubes por torneo, 0 duplicados de torneo/fila y 0 duplicados de clave histórica/torneo/club.
+- 1.329 combinaciones provisionales jugador-torneo; 744 claves históricas de nombre normalizado y año de nacimiento (no personas verificadas individualmente).
+- 54 registros con MP=0 en Transición 2017: se infiere cero minutos de cero partidos; la celda Min venía vacía. No se infiere cero cuando no hay fila.
+- 932 filas con candidato único por nombre y año (440 identificadores API diferentes), 20 con candidato de revisión por tokens, 2 ambiguas, 397 sin coincidencia y 4 sin año. No hay colisiones entre claves históricas distintas para un mismo identificador candidato en este cruce.
+- 5.969 filas en base maestra observacional provisional: 1.355 + 4.614, sin mezclar calendarios ni agregar minutos de 2016–2017 y Transición 2017 automáticamente.
+
+## Archivos
+- `historico_1355.csv`: filas históricas con número de fila, club, nacionalidad, nacimiento, partidos, minutos, fuente, porcentaje respecto de 30 o 15 jornadas, clave histórica.
+- `historico_1355_cruzado.csv`: añade estado de cruce, identificador candidato, alternativas y nombre/clubes en la API.
+- `historico_jugador_torneo.csv`: consolida transferencias dentro de un torneo con clave histórica exacta.
+- `identidades_revision.csv`: registros pendientes, incluidos quienes no aparecen en la API posterior. No equivalen a retiros.
+- `base_maestra_2015_2024_provisional.csv`: datos observacionales de ambas fuentes, conserva identificadores API originales y distingue candidatos históricos.
+- `resumen_consolidacion.csv`: control por torneo.
+- `consolidar.py`: ejecutar con Python 3 y pandas. Lee los insumos incluidos en este directorio; reconstruye los CSV.
+- `2015_extra.txt`, `2016_extra.txt`, `2017_completo.txt`, `adiciones.tsv`, `historico_previo.csv`, `jugadores_2018_2024_con_fechas.csv`: insumos utilizados. Los dos primeros y el tercero conservan las variables seleccionadas transcritas del chat; las siglas de clubes están definidas en el código.
+
+## Límites
+La coincidencia por nombre y año es candidata, no identificación certificada. Los 20 candidatos por tokens y los ambiguos no reciben ID API automáticamente. Cuatro filas sin año quedan sin asignación. El nombre puede variar, existir homonimia o cambiar la nacionalidad. El universo completo de inscritos no está demostrado: 2015–2016 y 2016–2017 solo contienen participantes; Transición incluye algunos suplentes sin minutos. La cobertura posterior tiene sus propias limitaciones. Los minutos históricos no se comparan sin ajustar duración: 30 jornadas en los dos primeros torneos y 15 en Transición. No se ha reconstruido elegibilidad ANFP ni recalculado el panel longitudinal: el denominador de 199 no se reemplaza todavía. Falta resolver cómo definir edad y unidad temporal comparables para nuevas cohortes. Los CSV son un producto de consolidación, no el ZIP web definitivo.
+</pre><section id="metodo-regla"><h2>Seguimiento reglamentario provisional</h2><pre style="white-space:pre-wrap;font:inherit;overflow-wrap:anywhere"># Cruce reglamentario provisional 2015–2024
+
+El panel por edad (285 identidades) permanece separado. Este análisis usa el último torneo teóricamente compatible con edad y nacionalidad, con registro observado en ese torneo, y los tres campeonatos siguientes. El universo equilibrado contiene 219 identidades; 186 si se excluye la generación condicional de 1998 en 2019. No exige registros posteriores. 332 tienen al menos un torneo posterior dentro de la ventana. La selección excluye a quienes no aparecen en el último torneo compatible, por lo que no representa a todos los juveniles inscritos ni a todos quienes participaron anteriormente. No es un análisis causal.
+
+Cortes aplicados: 2015–16, 1 julio 1995; 2016–17, 1 enero 1996; Transición 2017, 1 enero 1997; 2018, 1 enero 1998; 2019, generación 1998 condicional y 1999 en adelante; 2020–24, 1 enero de 1999–2003 respectivamente. Los 13 casos de 1995 sin fecha exacta quedan pendientes; las fechas API de los enlaces históricos son candidatas. Se excluyen nacionalidades no chilenas según fuente o contradictorias, sin certificar ciudadanía o inscripción. No se computan bonos, excepciones ni minutos válidos para la cuota; 2019 es una sensibilidad, no certificación legal. Los períodos no tienen igual duración; no se comparan minutos brutos entre torneos. El torneo 2015–16 y 2016–17 agrupan dos campeonatos cortos. No se verifica que un registro ausente signifique abandono.
+
+Fuentes de los cortes (prensa contemporánea y documentos oficiales indexados; no se certifican todas las versiones y excepciones):
+- <a href="https://www.biobiochile.cl/noticias/2015/10/28/asi-van-los-clubes-de-primera-division-con-la-ley-sub20-cobresal-el-mas-complicado.shtml">https://www.biobiochile.cl/noticias/2015/10/28/asi-van-los-clubes-de-primera-division-con-la-ley-sub20-cobresal-el-mas-complicado.shtml</a>
+- <a href="https://www.soyazul.cl/2016/09/26/noticias/cuanto-llevamos-revisa-la-cantidad-de-minutos-que-suman-los-juveniles-de-la-u/9275/">https://www.soyazul.cl/2016/09/26/noticias/cuanto-llevamos-revisa-la-cantidad-de-minutos-que-suman-los-juveniles-de-la-u/9275/</a>
+- <a href="https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2017/10/20/solo-cuatro-equipos-chilenos-completaron-la-regla-del-sub-20-en-el-torneo-de-transicion.shtml">https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2017/10/20/solo-cuatro-equipos-chilenos-completaron-la-regla-del-sub-20-en-el-torneo-de-transicion.shtml</a>
+- <a href="https://www.anfp.cl/documentos/1516664713-bases-campeonato-nacional-scotiabank-primera-division.pdf">https://www.anfp.cl/documentos/1516664713-bases-campeonato-nacional-scotiabank-primera-division.pdf</a>
+- <a href="https://www.pauta.cl/deportes/2019/08/03/los-jugadores-sub-21-en-primera-division-del-futbol-chileno-2019.html">https://www.pauta.cl/deportes/2019/08/03/los-jugadores-sub-21-en-primera-division-del-futbol-chileno-2019.html</a>
+- <a href="https://www.anfp.cl/documentos/9b32498bf1e0c955aa9680331b6c601c.pdf">https://www.anfp.cl/documentos/9b32498bf1e0c955aa9680331b6c601c.pdf</a>
+- <a href="https://www.anfp.cl/documentos/729391bb01d9d7fade7f094792c79518.pdf">https://www.anfp.cl/documentos/729391bb01d9d7fade7f094792c79518.pdf</a>
+- <a href="https://www.t13.cl/noticia/deportes13/a-que-se-exponen-los-clubes-si-no-cumplen-los-minutos-de-los-juveniles">https://www.t13.cl/noticia/deportes13/a-que-se-exponen-los-clubes-si-no-cumplen-los-minutos-de-los-juveniles</a>
+- <a href="https://www.encancha.cl/futbol-chileno/primera/2024/01/08/la-regla-de-los-minutos-sub-21-quedaria-en-el-olvido-que-preparan-en-la-anfp-para-reemplazarla/">https://www.encancha.cl/futbol-chileno/primera/2024/01/08/la-regla-de-los-minutos-sub-21-quedaria-en-el-olvido-que-preparan-en-la-anfp-para-reemplazarla/</a>
+- <a href="https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2024/11/08/cumplen-o-hay-resta-de-puntos-ocho-clubes-de-primera-division-arriesgan-sancion-por-minutos-sub-21.shtml">https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2024/11/08/cumplen-o-hay-resta-de-puntos-ocho-clubes-de-primera-division-arriesgan-sancion-por-minutos-sub-21.shtml</a>
+
+Ejecutar `python cruzar.py` con pandas. Entradas: base maestra y fechas API. Salidas: panel completo, seguimiento con censura, seguimiento equilibrado y resumen de sensibilidad.
+</pre><p><a href="regla-seguimiento_cuatro_periodos.csv">Panel de 876 observaciones</a></p></section></main></html>

@@ -1,0 +1,877 @@
+torneo,id_provisional,nombre,nacimiento,fecha_nacimiento_api_candidata,nacionalidades,compatibilidad,estado,minutos,clubes,cruce,ultima_elegible,desfase,entrada_condicional
+2017-Transición,API-10239,Ángelo Araos,1997.0,1997-01-06,CHI,compatible_edad_nacionalidad,minutos_positivos,1260.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-10239,Ángelo Araos,1997.0,1997-01-06,CHI,fuera_por_edad,minutos_positivos,978.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-10239,Ángelo Araos,1997.0,1997-01-06,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-10239,Ángelo Araos,1997.0,1997-01-06,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2017-Transición,API-106662,Ángel Melo,1997.0,1997-08-27,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-106662,Ángel Melo,1997.0,1997-08-27,CHI,fuera_por_edad,cero_minutos,0.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-106662,Ángel Melo,1997.0,1997-08-27,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-106662,Ángel Melo,1997.0,1997-08-27,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-106673,N. Díaz,1999.0,1999-03-02,CHI,compatible_edad_nacionalidad,minutos_positivos,160.0,Coquimbo Unido,identificador_original,2020,0,False
+2021,API-106673,N. Díaz,1999.0,1999-03-02,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-106673,N. Díaz,1999.0,1999-03-02,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-106673,N. Díaz,1999.0,1999-03-02,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-11347,M. Suárez,2000.0,2000-08-21,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad Católica,identificador_original,2021,0,False
+2022,API-11347,M. Suárez,2000.0,2000-08-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11347,M. Suárez,2000.0,2000-08-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11347,M. Suárez,2000.0,2000-08-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11350,V. Fernández,1999.0,1999-02-17,CHI,compatible_edad_nacionalidad,minutos_positivos,2362.0,Palestino,identificador_original,2020,0,False
+2021,API-11350,V. Fernández,1999.0,1999-02-17,CHI,fuera_por_edad,minutos_positivos,1821.0,Palestino,identificador_original,2020,1,False
+2022,API-11350,V. Fernández,1999.0,1999-02-17,CHI,fuera_por_edad,minutos_positivos,1544.0,Palestino,identificador_original,2020,2,False
+2023,API-11350,V. Fernández,1999.0,1999-02-17,CHI,fuera_por_edad,minutos_positivos,493.0,Cobresal;Palestino;Universidad de Chile,identificador_original,2020,3,False
+2021,API-11351,E. Ferrario,2000.0,2000-03-03,CHI,compatible_edad_nacionalidad,minutos_positivos,1757.0,D. La Serena,identificador_original,2021,0,False
+2022,API-11351,E. Ferrario,2000.0,2000-03-03,CHI,fuera_por_edad,minutos_positivos,840.0,D. La Serena,identificador_original,2021,1,False
+2023,API-11351,E. Ferrario,2000.0,2000-03-03,CHI,fuera_por_edad,minutos_positivos,942.0,A. Italiano;Unión La Calera,identificador_original,2021,2,False
+2024,API-11351,E. Ferrario,2000.0,2000-03-03,CHI,fuera_por_edad,minutos_positivos,4578.0,A. Italiano;Unión La Calera,identificador_original,2021,3,False
+2021,API-11355,Y. Oyanedel,2000.0,2000-09-19,CHI,compatible_edad_nacionalidad,minutos_positivos,1757.0,Unión La Calera,identificador_original,2021,0,False
+2022,API-11355,Y. Oyanedel,2000.0,2000-09-19,CHI,fuera_por_edad,minutos_positivos,869.0,Unión La Calera,identificador_original,2021,1,False
+2023,API-11355,Y. Oyanedel,2000.0,2000-09-19,CHI,fuera_por_edad,minutos_positivos,1024.0,Cobresal;Deportes Copiapo,identificador_original,2021,2,False
+2024,API-11355,Y. Oyanedel,2000.0,2000-09-19,CHI,fuera_por_edad,minutos_positivos,1234.0,Deportes Copiapo,identificador_original,2021,3,False
+2017-Transición,API-11356,Raimundo Rebolledo,1997.0,1997-05-14,CHI,compatible_edad_nacionalidad,minutos_positivos,962.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11356,Raimundo Rebolledo,1997.0,1997-05-14,CHI,fuera_por_edad,minutos_positivos,1566.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11356,Raimundo Rebolledo,1997.0,1997-05-14,CHI,fuera_por_edad,minutos_positivos,1242.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11356,Raimundo Rebolledo,1997.0,1997-05-14,CHI,fuera_por_edad,minutos_positivos,2228.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11357,C. Salomón,2000.0,2000-03-28,CHI,compatible_edad_nacionalidad,minutos_positivos,26.0,Universidad Católica,identificador_original,2021,0,False
+2022,API-11357,C. Salomón,2000.0,2000-03-28,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11357,C. Salomón,2000.0,2000-03-28,CHI,fuera_por_edad,minutos_desconocidos,,Universidad Católica,identificador_original,2021,2,False
+2024,API-11357,C. Salomón,2000.0,2000-03-28,CHI,fuera_por_edad,minutos_desconocidos,,Deportes Copiapo;Universidad Católica,identificador_original,2021,3,False
+2016-2017,API-11365,Benjamín Kuscevic,1996.0,1996-05-02,CHI,compatible_edad_nacionalidad,minutos_positivos,1094.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11365,Benjamín Kuscevic,1996.0,1996-05-02,CHI,fuera_por_edad,minutos_positivos,366.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11365,Benjamín Kuscevic,1996.0,1996-05-02,CHI,fuera_por_edad,minutos_positivos,1739.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11365,Benjamín Kuscevic,1996.0,1996-05-02,CHI,fuera_por_edad,minutos_positivos,1032.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2017-Transición,API-11366,Carlos Lobos,1997.0,1997-02-21,CHI,compatible_edad_nacionalidad,minutos_positivos,268.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11366,Carlos Lobos,1997.0,1997-02-21,CHI,fuera_por_edad,minutos_positivos,718.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11366,Carlos Lobos,1997.0,1997-02-21,CHI,fuera_por_edad,minutos_positivos,643.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11366,Carlos Lobos,1997.0,1997-02-21,CHI,fuera_por_edad,minutos_positivos,1017.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11367,C. Munder,2000.0,2000-01-07,CHI,compatible_edad_nacionalidad,minutos_positivos,1116.0,D. La Serena,identificador_original,2021,0,False
+2022,API-11367,C. Munder,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_positivos,617.0,Cobresal;Universidad Católica,identificador_original,2021,1,False
+2023,API-11367,C. Munder,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_desconocidos,,Cobresal;Universidad Católica,identificador_original,2021,2,False
+2024,API-11367,C. Munder,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_desconocidos,,Cobresal;Universidad Católica,identificador_original,2021,3,False
+2020,API-11371,Ignacio Saavedra,1999.0,1999-01-12,CHI,compatible_edad_nacionalidad,minutos_positivos,2728.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11371,Ignacio Saavedra,1999.0,1999-01-12,CHI,fuera_por_edad,minutos_positivos,2361.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11371,Ignacio Saavedra,1999.0,1999-01-12,CHI,fuera_por_edad,minutos_positivos,1872.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11371,Ignacio Saavedra,1999.0,1999-01-12,CHI,fuera_por_edad,minutos_positivos,2318.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2017-Transición,API-11372,Jaime Carreño,1997.0,1997-03-03,CHI,compatible_edad_nacionalidad,minutos_positivos,1113.0,Everton,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11372,Jaime Carreño,1997.0,1997-03-03,CHI,fuera_por_edad,minutos_positivos,408.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11372,Jaime Carreño,1997.0,1997-03-03,CHI,fuera_por_edad,minutos_positivos,292.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11372,Jaime Carreño,1997.0,1997-03-03,CHI,fuera_por_edad,minutos_positivos,773.0,Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11377,D. Valencia,2000.0,2000-01-14,CHI,compatible_edad_nacionalidad,minutos_positivos,2515.0,Universidad Católica,identificador_original,2021,0,False
+2022,API-11377,D. Valencia,2000.0,2000-01-14,CHI,fuera_por_edad,minutos_positivos,1017.0,Universidad Católica,identificador_original,2021,1,False
+2023,API-11377,D. Valencia,2000.0,2000-01-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11377,D. Valencia,2000.0,2000-01-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2017-Transición,API-11378,Jeisson Vargas,1997.0,1997-09-15,CHI,compatible_edad_nacionalidad,minutos_positivos,771.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11378,Jeisson Vargas,1997.0,1997-09-15,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11378,Jeisson Vargas,1997.0,1997-09-15,CHI,fuera_por_edad,minutos_positivos,57.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11378,Jeisson Vargas,1997.0,1997-09-15,CHI,fuera_por_edad,minutos_positivos,1391.0,Unión La Calera,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-11380,A. Cáceres,1999.0,1999-11-21,CHI,compatible_edad_nacionalidad,minutos_positivos,33.0,Unión La Calera,identificador_original,2020,0,False
+2021,API-11380,A. Cáceres,1999.0,1999-11-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11380,A. Cáceres,1999.0,1999-11-21,CHI,fuera_por_edad,minutos_positivos,1663.0,D. La Serena,identificador_original,2020,2,False
+2023,API-11380,A. Cáceres,1999.0,1999-11-21,CHI,fuera_por_edad,minutos_desconocidos,,Unión La Calera,identificador_original,2020,3,False
+2019,API-11396,F. Manzo,1998.0,1998-08-11,CHI,generacion_condicional_2019,minutos_positivos,46.0,Unión La Calera,identificador_original,2019,0,True
+2020,API-11396,F. Manzo,1998.0,1998-08-11,CHI,fuera_por_edad,minutos_positivos,53.0,Unión La Calera,identificador_original,2019,1,True
+2021,API-11396,F. Manzo,1998.0,1998-08-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11396,F. Manzo,1998.0,1998-08-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2019,API-11398,Ángelo Quiñones,1998.0,1998-07-20,CHI,generacion_condicional_2019,minutos_positivos,22.0,Unión La Calera,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11398,Ángelo Quiñones,1998.0,1998-07-20,CHI,fuera_por_edad,cero_minutos,0.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11398,Ángelo Quiñones,1998.0,1998-07-20,CHI,fuera_por_edad,minutos_positivos,87.0,D. La Serena,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11398,Ángelo Quiñones,1998.0,1998-07-20,CHI,fuera_por_edad,minutos_positivos,60.0,D. La Serena,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2021,API-11399,V. Ramírez,2000.0,2000-07-10,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Unión La Calera,identificador_original,2021,0,False
+2022,API-11399,V. Ramírez,2000.0,2000-07-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11399,V. Ramírez,2000.0,2000-07-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11399,V. Ramírez,2000.0,2000-07-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11402,E. Valencia,1999.0,1999-08-13,CHI,compatible_edad_nacionalidad,minutos_positivos,2436.0,Unión La Calera,identificador_original,2020,0,False
+2021,API-11402,E. Valencia,1999.0,1999-08-13,CHI,fuera_por_edad,minutos_positivos,1502.0,Unión La Calera,identificador_original,2020,1,False
+2022,API-11402,E. Valencia,1999.0,1999-08-13,CHI,fuera_por_edad,minutos_positivos,953.0,Unión La Calera,identificador_original,2020,2,False
+2023,API-11402,E. Valencia,1999.0,1999-08-13,CHI,fuera_por_edad,minutos_positivos,1885.0,Unión La Calera,identificador_original,2020,3,False
+2020,API-11407,F. Lobos,1999.0,1999-02-22,CHI,compatible_edad_nacionalidad,minutos_positivos,125.0,Universidad de Chile,identificador_original,2020,0,False
+2021,API-11407,F. Lobos,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_positivos,1126.0,Universidad de Chile,identificador_original,2020,1,False
+2022,API-11407,F. Lobos,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_positivos,139.0,Universidad de Chile,identificador_original,2020,2,False
+2023,API-11407,F. Lobos,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_desconocidos,,Cobresal;Universidad de Chile,identificador_original,2020,3,False
+2017-Transición,API-11421,Gabriel Suazo,1997.0,1997-08-09,CHI,compatible_edad_nacionalidad,minutos_positivos,1206.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11421,Gabriel Suazo,1997.0,1997-08-09,CHI,fuera_por_edad,minutos_positivos,1287.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11421,Gabriel Suazo,1997.0,1997-08-09,CHI,fuera_por_edad,minutos_positivos,1898.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11421,Gabriel Suazo,1997.0,1997-08-09,CHI,fuera_por_edad,minutos_positivos,2600.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11424,W. Alarcón,2000.0,2000-11-29,CHI,compatible_edad_nacionalidad,minutos_positivos,550.0,Colo-Colo;Unión La Calera,identificador_original,2021,0,False
+2022,API-11424,W. Alarcón,2000.0,2000-11-29,CHI,fuera_por_edad,minutos_positivos,1923.0,Unión La Calera,identificador_original,2021,1,False
+2023,API-11424,W. Alarcón,2000.0,2000-11-29,CHI,fuera_por_edad,minutos_positivos,90.0,Unión La Calera,identificador_original,2021,2,False
+2024,API-11424,W. Alarcón,2000.0,2000-11-29,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-11428,Branco Provoste,2000.0,2000-04-14,CHI,compatible_edad_nacionalidad,minutos_positivos,629.0,Nublense,candidato_unico_nombre_anio;identificador_original,2021,0,False
+2022,API-11428,Branco Provoste,2000.0,2000-04-14,CHI,fuera_por_edad,minutos_positivos,338.0,Nublense,candidato_unico_nombre_anio;identificador_original,2021,1,False
+2023,API-11428,Branco Provoste,2000.0,2000-04-14,CHI,fuera_por_edad,minutos_positivos,292.0,Nublense,candidato_unico_nombre_anio;identificador_original,2021,2,False
+2024,API-11428,Branco Provoste,2000.0,2000-04-14,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2021,3,False
+2020,API-11431,C. Villanueva,1999.0,1999-07-01,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Colo-Colo,identificador_original,2020,0,False
+2021,API-11431,C. Villanueva,1999.0,1999-07-01,CHI,fuera_por_edad,minutos_positivos,297.0,Colo-Colo,identificador_original,2020,1,False
+2022,API-11431,C. Villanueva,1999.0,1999-07-01,CHI,fuera_por_edad,minutos_positivos,283.0,Colo-Colo,identificador_original,2020,2,False
+2023,API-11431,C. Villanueva,1999.0,1999-07-01,CHI,fuera_por_edad,minutos_positivos,139.0,Huachipato,identificador_original,2020,3,False
+2016-2017,API-11432,Marcos Bolados,1996.0,1996-02-28,CHI,compatible_edad_nacionalidad,minutos_positivos,432.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11432,Marcos Bolados,1996.0,1996-02-28,CHI,fuera_por_edad,minutos_positivos,69.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11432,Marcos Bolados,1996.0,1996-02-28,CHI,fuera_por_edad,minutos_positivos,830.0,Universidad Católica,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11432,Marcos Bolados,1996.0,1996-02-28,CHI,fuera_por_edad,minutos_positivos,677.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2019,API-11442,T. Galdames,1998.0,1998-11-20,CHI,generacion_condicional_2019,minutos_positivos,729.0,Unión Española,identificador_original,2019,0,True
+2020,API-11442,T. Galdames,1998.0,1998-11-20,CHI,fuera_por_edad,minutos_positivos,2250.0,Unión Española,identificador_original,2019,1,True
+2021,API-11442,T. Galdames,1998.0,1998-11-20,CHI,fuera_por_edad,minutos_positivos,1699.0,Unión Española,identificador_original,2019,2,True
+2022,API-11442,T. Galdames,1998.0,1998-11-20,CHI,fuera_por_edad,minutos_positivos,884.0,Unión Española,identificador_original,2019,3,True
+2021,API-11447,T. Quintana,2000.0,2000-01-27,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,Unión Española,identificador_original,2021,0,False
+2022,API-11447,T. Quintana,2000.0,2000-01-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11447,T. Quintana,2000.0,2000-01-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11447,T. Quintana,2000.0,2000-01-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11453,V. Méndez,1999.0,1999-09-23,CHI,compatible_edad_nacionalidad,minutos_positivos,2664.0,Unión Española,identificador_original,2020,0,False
+2021,API-11453,V. Méndez,1999.0,1999-09-23,CHI,fuera_por_edad,minutos_positivos,2608.0,Unión Española,identificador_original,2020,1,False
+2022,API-11453,V. Méndez,1999.0,1999-09-23,CHI,fuera_por_edad,minutos_positivos,1350.0,Unión Española,identificador_original,2020,2,False
+2023,API-11453,V. Méndez,1999.0,1999-09-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11454,I. Núñez,1999.0,1999-01-15,CHI,compatible_edad_nacionalidad,minutos_positivos,1061.0,Unión Española,identificador_original,2020,0,False
+2021,API-11454,I. Núñez,1999.0,1999-01-15,CHI,fuera_por_edad,minutos_positivos,752.0,Unión Española,identificador_original,2020,1,False
+2022,API-11454,I. Núñez,1999.0,1999-01-15,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11454,I. Núñez,1999.0,1999-01-15,CHI,fuera_por_edad,minutos_positivos,1913.0,Unión Española,identificador_original,2020,3,False
+2017-Transición,API-11464,José Luis Sierra,1997.0,1997-06-24,CHI,compatible_edad_nacionalidad,minutos_positivos,61.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11464,José Luis Sierra,1997.0,1997-06-24,CHI,fuera_por_edad,minutos_positivos,272.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11464,José Luis Sierra,1997.0,1997-06-24,CHI,fuera_por_edad,minutos_positivos,231.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11464,José Luis Sierra,1997.0,1997-06-24,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-11468,Luis Ureta,1999.0,1999-03-08,CHI,compatible_edad_nacionalidad,minutos_positivos,90.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11468,Luis Ureta,1999.0,1999-03-08,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11468,Luis Ureta,1999.0,1999-03-08,CHI,fuera_por_edad,minutos_positivos,165.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11468,Luis Ureta,1999.0,1999-03-08,CHI,fuera_por_edad,minutos_positivos,360.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2020,API-11471,Tomás Alarcón,1999.0,1999-01-19,CHI,compatible_edad_nacionalidad,minutos_positivos,2296.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11471,Tomás Alarcón,1999.0,1999-01-19,CHI,fuera_por_edad,minutos_positivos,605.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11471,Tomás Alarcón,1999.0,1999-01-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11471,Tomás Alarcón,1999.0,1999-01-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2017-Transición,API-11477,Brian Torrealba,1997.0,1997-07-14,CHI,compatible_edad_nacionalidad,minutos_positivos,574.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11477,Brian Torrealba,1997.0,1997-07-14,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11477,Brian Torrealba,1997.0,1997-07-14,CHI,fuera_por_edad,minutos_positivos,151.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11477,Brian Torrealba,1997.0,1997-07-14,CHI,fuera_por_edad,minutos_positivos,1586.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11478,G. Zúñiga,2000.0,2000-02-19,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,O'Higgins,identificador_original,2021,0,False
+2022,API-11478,G. Zúñiga,2000.0,2000-02-19,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11478,G. Zúñiga,2000.0,2000-02-19,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11478,G. Zúñiga,2000.0,2000-02-19,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2019,API-11483,D. González,1998.0,1998-08-28,CHI,generacion_condicional_2019,minutos_positivos,376.0,O'Higgins,identificador_original,2019,0,True
+2020,API-11483,D. González,1998.0,1998-08-28,CHI,fuera_por_edad,minutos_positivos,321.0,O'Higgins,identificador_original,2019,1,True
+2021,API-11483,D. González,1998.0,1998-08-28,CHI,fuera_por_edad,minutos_positivos,197.0,Cobresal;O'Higgins,identificador_original,2019,2,True
+2022,API-11483,D. González,1998.0,1998-08-28,CHI,fuera_por_edad,minutos_positivos,45.0,O'Higgins,identificador_original,2019,3,True
+2020,API-11486,Matías Sepúlveda,1999.0,1999-03-12,CHI,compatible_edad_nacionalidad,minutos_positivos,852.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11486,Matías Sepúlveda,1999.0,1999-03-12,CHI,fuera_por_edad,minutos_positivos,1344.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11486,Matías Sepúlveda,1999.0,1999-03-12,CHI,fuera_por_edad,minutos_positivos,1623.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11486,Matías Sepúlveda,1999.0,1999-03-12,CHI,fuera_por_edad,minutos_positivos,1792.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2021,API-11487,A. Díaz,2000.0,2000-04-26,CHI,compatible_edad_nacionalidad,minutos_positivos,1821.0,O'Higgins,identificador_original,2021,0,False
+2022,API-11487,A. Díaz,2000.0,2000-04-26,CHI,fuera_por_edad,minutos_positivos,1795.0,O'Higgins,identificador_original,2021,1,False
+2023,API-11487,A. Díaz,2000.0,2000-04-26,CHI,fuera_por_edad,minutos_positivos,1540.0,O'Higgins,identificador_original,2021,2,False
+2024,API-11487,A. Díaz,2000.0,2000-04-26,CHI,fuera_por_edad,minutos_positivos,1321.0,O'Higgins;Universidad de Chile,identificador_original,2021,3,False
+2020,API-11491,Matías Meneses,1999.0,1999-03-28,CHI,compatible_edad_nacionalidad,minutos_positivos,465.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11491,Matías Meneses,1999.0,1999-03-28,CHI,fuera_por_edad,minutos_positivos,554.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11491,Matías Meneses,1999.0,1999-03-28,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11491,Matías Meneses,1999.0,1999-03-28,CHI,fuera_por_edad,minutos_positivos,25.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2020,API-11496,J. García,1999.0,1999-05-06,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,A. Italiano,identificador_original,2020,0,False
+2021,API-11496,J. García,1999.0,1999-05-06,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,identificador_original,2020,1,False
+2022,API-11496,J. García,1999.0,1999-05-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11496,J. García,1999.0,1999-05-06,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,identificador_original,2020,3,False
+2020,API-11500,Nicolás Fernández,1999.0,1999-08-03,CHI,compatible_edad_nacionalidad,minutos_positivos,1889.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11500,Nicolás Fernández,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,1174.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11500,Nicolás Fernández,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,1870.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11500,Nicolás Fernández,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,1622.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2020,API-11502,C. Muñoz,1999.0,1999-10-11,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,A. Italiano,identificador_original,2020,0,False
+2021,API-11502,C. Muñoz,1999.0,1999-10-11,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,identificador_original,2020,1,False
+2022,API-11502,C. Muñoz,1999.0,1999-10-11,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,identificador_original,2020,2,False
+2023,API-11502,C. Muñoz,1999.0,1999-10-11,CHI,fuera_por_edad,minutos_positivos,11.0,A. Italiano,identificador_original,2020,3,False
+2019,API-11508,Ricardo Escobar Acuña,1998.0,1998-03-30,CHI,generacion_condicional_2019,minutos_positivos,936.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11508,Ricardo Escobar Acuña,1998.0,1998-03-30,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11508,Ricardo Escobar Acuña,1998.0,1998-03-30,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11508,Ricardo Escobar Acuña,1998.0,1998-03-30,CHI,fuera_por_edad,minutos_positivos,419.0,Coquimbo Unido,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2020,API-11509,Bryan Figueroa,1999.0,1999-06-21,CHI,compatible_edad_nacionalidad,minutos_positivos,789.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11509,Bryan Figueroa,1999.0,1999-06-21,CHI,fuera_por_edad,minutos_positivos,544.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11509,Bryan Figueroa,1999.0,1999-06-21,CHI,fuera_por_edad,minutos_positivos,489.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11509,Bryan Figueroa,1999.0,1999-06-21,CHI,fuera_por_edad,minutos_desconocidos,,A. Italiano,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2019,API-11517,René Meléndez Plaza,1998.0,1998-11-19,CHI,generacion_condicional_2019,minutos_positivos,8.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11517,René Meléndez Plaza,1998.0,1998-11-19,CHI,fuera_por_edad,minutos_positivos,104.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11517,René Meléndez Plaza,1998.0,1998-11-19,CHI,fuera_por_edad,minutos_positivos,56.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11517,René Meléndez Plaza,1998.0,1998-11-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2021,API-11518,O. Rojas,2000.0,2000-06-11,CHI,compatible_edad_nacionalidad,minutos_positivos,1740.0,A. Italiano,identificador_original,2021,0,False
+2022,API-11518,O. Rojas,2000.0,2000-06-11,CHI,fuera_por_edad,minutos_positivos,555.0,A. Italiano,identificador_original,2021,1,False
+2023,API-11518,O. Rojas,2000.0,2000-06-11,CHI,fuera_por_edad,minutos_positivos,1565.0,A. Italiano,identificador_original,2021,2,False
+2024,API-11518,O. Rojas,2000.0,2000-06-11,CHI,fuera_por_edad,minutos_positivos,1051.0,A. Italiano,identificador_original,2021,3,False
+2015-2016,API-11523,Ignacio Jeraldino,1995.0,1995-12-06,CHI,compatible_edad_nacionalidad,minutos_positivos,659.0,Unión La Calera,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11523,Ignacio Jeraldino,1995.0,1995-12-06,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11523,Ignacio Jeraldino,1995.0,1995-12-06,CHI,fuera_por_edad,minutos_positivos,216.0,Audax Italiano,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11523,Ignacio Jeraldino,1995.0,1995-12-06,CHI,fuera_por_edad,minutos_positivos,2108.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2020,API-11534,C. Zavala,1999.0,1999-08-03,CHI,compatible_edad_nacionalidad,minutos_positivos,385.0,Coquimbo Unido,identificador_original,2020,0,False
+2021,API-11534,C. Zavala,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,2420.0,D. Melipilla,identificador_original,2020,1,False
+2022,API-11534,C. Zavala,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,617.0,Colo-Colo,identificador_original,2020,2,False
+2023,API-11534,C. Zavala,1999.0,1999-08-03,CHI,fuera_por_edad,minutos_positivos,3618.0,Colo-Colo;Curicó Unido,identificador_original,2020,3,False
+2019,API-11538,S. Cabrera,1998.0,1998-03-16,CHI,generacion_condicional_2019,minutos_positivos,1467.0,Coquimbo Unido,identificador_original,2019,0,True
+2020,API-11538,S. Cabrera,1998.0,1998-03-16,CHI,fuera_por_edad,minutos_positivos,589.0,Palestino,identificador_original,2019,1,True
+2021,API-11538,S. Cabrera,1998.0,1998-03-16,CHI,fuera_por_edad,minutos_positivos,561.0,Palestino,identificador_original,2019,2,True
+2022,API-11538,S. Cabrera,1998.0,1998-03-16,CHI,fuera_por_edad,minutos_positivos,10.0,Palestino,identificador_original,2019,3,True
+2019,API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,1998-03-01,CHI,generacion_condicional_2019,cero_minutos,0.0,Coquimbo Unido,identificador_original,2019,0,True
+2020,API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,1998-03-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,1,True
+2021,API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,1998-03-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,1998-03-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2021,API-11562,J. Catejo,2000.0,2000-06-21,CHI,compatible_edad_nacionalidad,minutos_positivos,7.0,Curicó Unido,identificador_original,2021,0,False
+2022,API-11562,J. Catejo,2000.0,2000-06-21,CHI,fuera_por_edad,cero_minutos,0.0,Curicó Unido,identificador_original,2021,1,False
+2023,API-11562,J. Catejo,2000.0,2000-06-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11562,J. Catejo,2000.0,2000-06-21,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11565,B. Hernández,1999.0,1999-09-17,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Curicó Unido,identificador_original,2020,0,False
+2021,API-11565,B. Hernández,1999.0,1999-09-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11565,B. Hernández,1999.0,1999-09-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11565,B. Hernández,1999.0,1999-09-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11566,K. Lara,1999.0,1999-06-10,CHI,compatible_edad_nacionalidad,minutos_positivos,286.0,Curicó Unido,identificador_original,2020,0,False
+2021,API-11566,K. Lara,1999.0,1999-06-10,CHI,fuera_por_edad,cero_minutos,0.0,Curicó Unido,identificador_original,2020,1,False
+2022,API-11566,K. Lara,1999.0,1999-06-10,CHI,fuera_por_edad,minutos_positivos,171.0,Curicó Unido,identificador_original,2020,2,False
+2023,API-11566,K. Lara,1999.0,1999-06-10,CHI,fuera_por_edad,minutos_positivos,530.0,Curicó Unido,identificador_original,2020,3,False
+2016-2017,API-11579,Felipe Saavedra,1996.0,1996-09-26,CHI,compatible_edad_nacionalidad,minutos_positivos,1047.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11579,Felipe Saavedra,1996.0,1996-09-26,CHI,fuera_por_edad,minutos_positivos,715.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11579,Felipe Saavedra,1996.0,1996-09-26,CHI,fuera_por_edad,minutos_positivos,270.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11579,Felipe Saavedra,1996.0,1996-09-26,CHI,fuera_por_edad,minutos_positivos,1102.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2017-Transición,API-11581,Diego Urzúa,1997.0,1997-02-04,CHI,compatible_edad_nacionalidad,minutos_positivos,19.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11581,Diego Urzúa,1997.0,1997-02-04,CHI,fuera_por_edad,cero_minutos,0.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11581,Diego Urzúa,1997.0,1997-02-04,CHI,fuera_por_edad,minutos_positivos,15.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11581,Diego Urzúa,1997.0,1997-02-04,CHI,fuera_por_edad,minutos_positivos,229.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2019,API-11583,M. Cavalleri,1998.0,1998-04-08,CHI,generacion_condicional_2019,minutos_positivos,1428.0,Curicó Unido,identificador_original,2019,0,True
+2020,API-11583,M. Cavalleri,1998.0,1998-04-08,CHI,fuera_por_edad,minutos_positivos,1317.0,Curicó Unido,identificador_original,2019,1,True
+2021,API-11583,M. Cavalleri,1998.0,1998-04-08,CHI,fuera_por_edad,minutos_positivos,326.0,Palestino;Unión La Calera,identificador_original,2019,2,True
+2022,API-11583,M. Cavalleri,1998.0,1998-04-08,CHI,fuera_por_edad,minutos_positivos,1549.0,Unión La Calera,identificador_original,2019,3,True
+2021,API-11584,G. Harding,2000.0,2000-09-17,CHI,compatible_edad_nacionalidad,minutos_positivos,401.0,Curicó Unido,identificador_original,2021,0,False
+2022,API-11584,G. Harding,2000.0,2000-09-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11584,G. Harding,2000.0,2000-09-17,CHI,fuera_por_edad,minutos_desconocidos,,Curicó Unido,identificador_original,2021,2,False
+2024,API-11584,G. Harding,2000.0,2000-09-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-11585,C. Herrera,2000.0,2000-04-17,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Curicó Unido,identificador_original,2021,0,False
+2022,API-11585,C. Herrera,2000.0,2000-04-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11585,C. Herrera,2000.0,2000-04-17,CHI,fuera_por_edad,minutos_desconocidos,,Curicó Unido,identificador_original,2021,2,False
+2024,API-11585,C. Herrera,2000.0,2000-04-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2019,API-11587,Matías Ormazábal,1998.0,1998-09-21,CHI,generacion_condicional_2019,minutos_positivos,7.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11587,Matías Ormazábal,1998.0,1998-09-21,CHI,fuera_por_edad,minutos_positivos,316.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11587,Matías Ormazábal,1998.0,1998-09-21,CHI,fuera_por_edad,minutos_positivos,1620.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11587,Matías Ormazábal,1998.0,1998-09-21,CHI,fuera_por_edad,minutos_positivos,292.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2019,API-11592,Matías Bórquez,1998.0,1998-08-19,CHI,generacion_condicional_2019,cero_minutos,0.0,Palestino,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11592,Matías Bórquez,1998.0,1998-08-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11592,Matías Bórquez,1998.0,1998-08-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11592,Matías Bórquez,1998.0,1998-08-19,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2017-Transición,API-11596,Ignacio Ayala,1997.0,1997-11-29,CHI,compatible_edad_nacionalidad,minutos_positivos,398.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11596,Ignacio Ayala,1997.0,1997-11-29,CHI,fuera_por_edad,minutos_positivos,395.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11596,Ignacio Ayala,1997.0,1997-11-29,CHI,fuera_por_edad,minutos_positivos,90.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11596,Ignacio Ayala,1997.0,1997-11-29,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-11597,Nicolás Díaz Huincales,1999.0,1999-05-20,CHI,compatible_edad_nacionalidad,minutos_positivos,360.0,Palestino,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11597,Nicolás Díaz Huincales,1999.0,1999-05-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11597,Nicolás Díaz Huincales,1999.0,1999-05-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11597,Nicolás Díaz Huincales,1999.0,1999-05-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2016-2017,API-11602,Jorge Araya,1996.0,1996-03-25,CHI,compatible_edad_nacionalidad,minutos_positivos,287.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11602,Jorge Araya,1996.0,1996-03-25,CHI,fuera_por_edad,minutos_positivos,237.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11602,Jorge Araya,1996.0,1996-03-25,CHI,fuera_por_edad,minutos_positivos,22.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11602,Jorge Araya,1996.0,1996-03-25,CHI,fuera_por_edad,minutos_positivos,192.0,Palestino,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2020,API-11611,D. Oyarzún,1999.0,1999-03-02,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Palestino,identificador_original,2020,0,False
+2021,API-11611,D. Oyarzún,1999.0,1999-03-02,CHI,fuera_por_edad,cero_minutos,0.0,Palestino,identificador_original,2020,1,False
+2022,API-11611,D. Oyarzún,1999.0,1999-03-02,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11611,D. Oyarzún,1999.0,1999-03-02,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2017-Transición,API-11613,Sebastián Silva,1997.0,1997-01-07,CHI,compatible_edad_nacionalidad,minutos_positivos,503.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11613,Sebastián Silva,1997.0,1997-01-07,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11613,Sebastián Silva,1997.0,1997-01-07,CHI,fuera_por_edad,minutos_positivos,467.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11613,Sebastián Silva,1997.0,1997-01-07,CHI,fuera_por_edad,minutos_positivos,241.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2015-2016,API-11614,Brayan Véjar,1995.0,1995-07-14,CHI,compatible_edad_nacionalidad,minutos_positivos,1991.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11614,Brayan Véjar,1995.0,1995-07-14,CHI,fuera_por_edad,minutos_positivos,941.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11614,Brayan Véjar,1995.0,1995-07-14,CHI,fuera_por_edad,minutos_positivos,103.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11614,Brayan Véjar,1995.0,1995-07-14,CHI,fuera_por_edad,minutos_positivos,654.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2017-Transición,API-11620,Richard Paredes,1997.0,1997-12-04,CHI,compatible_edad_nacionalidad,minutos_positivos,115.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11620,Richard Paredes,1997.0,1997-12-04,CHI,fuera_por_edad,cero_minutos,0.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11620,Richard Paredes,1997.0,1997-12-04,CHI,fuera_por_edad,minutos_positivos,157.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11620,Richard Paredes,1997.0,1997-12-04,CHI,fuera_por_edad,minutos_positivos,1306.0,D. La Serena,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2015-2016,API-11622,Yerko Rojas,1995.0,1995-10-06,CHI,compatible_edad_nacionalidad,minutos_positivos,46.0,Palestino,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11622,Yerko Rojas,1995.0,1995-10-06,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11622,Yerko Rojas,1995.0,1995-10-06,CHI,fuera_por_edad,minutos_positivos,112.0,Palestino,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11622,Yerko Rojas,1995.0,1995-10-06,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2016-2017,API-11623,Renato Tarifeño,1996.0,1996-09-06,CHI,compatible_edad_nacionalidad,minutos_positivos,1165.0,Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11623,Renato Tarifeño,1996.0,1996-09-06,CHI,fuera_por_edad,minutos_positivos,67.0,Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11623,Renato Tarifeño,1996.0,1996-09-06,CHI,fuera_por_edad,minutos_positivos,745.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11623,Renato Tarifeño,1996.0,1996-09-06,CHI,fuera_por_edad,minutos_positivos,462.0,Palestino,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2020,API-11630,A. Ibacache,1999.0,1999-01-11,CHI,compatible_edad_nacionalidad,minutos_positivos,1674.0,Curicó Unido,identificador_original,2020,0,False
+2021,API-11630,A. Ibacache,1999.0,1999-01-11,CHI,fuera_por_edad,minutos_positivos,1395.0,Everton de Vina,identificador_original,2020,1,False
+2022,API-11630,A. Ibacache,1999.0,1999-01-11,CHI,fuera_por_edad,minutos_positivos,1364.0,Everton de Vina,identificador_original,2020,2,False
+2023,API-11630,A. Ibacache,1999.0,1999-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11631,J. López,1999.0,1999-05-09,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Everton de Vina,identificador_original,2020,0,False
+2021,API-11631,J. López,1999.0,1999-05-09,CHI,fuera_por_edad,cero_minutos,0.0,Everton de Vina,identificador_original,2020,1,False
+2022,API-11631,J. López,1999.0,1999-05-09,CHI,fuera_por_edad,minutos_positivos,118.0,Everton de Vina,identificador_original,2020,2,False
+2023,API-11631,J. López,1999.0,1999-05-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2019,API-11638,Benjamín Berríos,1998.0,1998-03-09,CHI,generacion_condicional_2019,minutos_positivos,495.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11638,Benjamín Berríos,1998.0,1998-03-09,CHI,fuera_por_edad,minutos_positivos,896.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11638,Benjamín Berríos,1998.0,1998-03-09,CHI,fuera_por_edad,minutos_positivos,1625.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11638,Benjamín Berríos,1998.0,1998-03-09,CHI,fuera_por_edad,minutos_positivos,1837.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2020,API-11639,A. Concha,1999.0,1999-06-07,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Everton de Vina,identificador_original,2020,0,False
+2021,API-11639,A. Concha,1999.0,1999-06-07,CHI,fuera_por_edad,minutos_positivos,70.0,Everton de Vina,identificador_original,2020,1,False
+2022,API-11639,A. Concha,1999.0,1999-06-07,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11639,A. Concha,1999.0,1999-06-07,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11647,B. Rivera,1999.0,1999-10-23,CHI,compatible_edad_nacionalidad,minutos_positivos,1641.0,Everton de Vina,identificador_original,2020,0,False
+2021,API-11647,B. Rivera,1999.0,1999-10-23,CHI,fuera_por_edad,minutos_positivos,510.0,Everton de Vina,identificador_original,2020,1,False
+2022,API-11647,B. Rivera,1999.0,1999-10-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11647,B. Rivera,1999.0,1999-10-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2019,API-11648,Pedro Sánchez,1998.0,1998-02-07,CHI,generacion_condicional_2019,minutos_positivos,329.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11648,Pedro Sánchez,1998.0,1998-02-07,CHI,fuera_por_edad,minutos_positivos,287.0,Unión La Calera,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11648,Pedro Sánchez,1998.0,1998-02-07,CHI,fuera_por_edad,minutos_positivos,680.0,Unión La Calera,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11648,Pedro Sánchez,1998.0,1998-02-07,CHI,fuera_por_edad,minutos_positivos,741.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2020,API-11652,Matias Leiva,1999.0,1999-07-24,CHI,compatible_edad_nacionalidad,minutos_positivos,24.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11652,Matias Leiva,1999.0,1999-07-24,CHI,fuera_por_edad,minutos_positivos,506.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11652,Matias Leiva,1999.0,1999-07-24,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11652,Matias Leiva,1999.0,1999-07-24,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2017-Transición,API-11656,Brayan Manosalva,1997.0,1997-01-14,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11656,Brayan Manosalva,1997.0,1997-01-14,CHI,fuera_por_edad,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11656,Brayan Manosalva,1997.0,1997-01-14,CHI,fuera_por_edad,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11656,Brayan Manosalva,1997.0,1997-01-14,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2017-Transición,API-11659,Nicolás Ramírez Aguilera,1997.0,1997-05-01,CHI,compatible_edad_nacionalidad,minutos_positivos,1080.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11659,Nicolás Ramírez Aguilera,1997.0,1997-05-01,CHI,fuera_por_edad,minutos_positivos,1260.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11659,Nicolás Ramírez Aguilera,1997.0,1997-05-01,CHI,fuera_por_edad,minutos_positivos,1089.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11659,Nicolás Ramírez Aguilera,1997.0,1997-05-01,CHI,fuera_por_edad,minutos_positivos,2610.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-11661,B. Solano,1999.0,1999-06-16,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Huachipato,identificador_original,2020,0,False
+2021,API-11661,B. Solano,1999.0,1999-06-16,CHI,fuera_por_edad,cero_minutos,0.0,D. Melipilla,identificador_original,2020,1,False
+2022,API-11661,B. Solano,1999.0,1999-06-16,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11661,B. Solano,1999.0,1999-06-16,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11662,Ignacio Tapia,1999.0,1999-02-22,CHI,compatible_edad_nacionalidad,minutos_positivos,2471.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11662,Ignacio Tapia,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_positivos,2483.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11662,Ignacio Tapia,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_positivos,1710.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11662,Ignacio Tapia,1999.0,1999-02-22,CHI,fuera_por_edad,minutos_positivos,551.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2017-Transición,API-11664,Nicolás Baeza,1997.0,1997-05-07,CHI,compatible_edad_nacionalidad,minutos_positivos,148.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11664,Nicolás Baeza,1997.0,1997-05-07,CHI,fuera_por_edad,minutos_positivos,1385.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11664,Nicolás Baeza,1997.0,1997-05-07,CHI,fuera_por_edad,minutos_positivos,1891.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11664,Nicolás Baeza,1997.0,1997-05-07,CHI,fuera_por_edad,minutos_positivos,2278.0,D. La Serena;Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11672,M. Rodríguez,2000.0,2000-05-31,CHI,compatible_edad_nacionalidad,minutos_positivos,933.0,Huachipato,identificador_original,2021,0,False
+2022,API-11672,M. Rodríguez,2000.0,2000-05-31,CHI,fuera_por_edad,minutos_positivos,1021.0,Huachipato,identificador_original,2021,1,False
+2023,API-11672,M. Rodríguez,2000.0,2000-05-31,CHI,fuera_por_edad,minutos_positivos,2001.0,Huachipato,identificador_original,2021,2,False
+2024,API-11672,M. Rodríguez,2000.0,2000-05-31,CHI,fuera_por_edad,minutos_positivos,1273.0,Huachipato,identificador_original,2021,3,False
+2016-2017,API-11673,Ramón Sáez Navarro,1996.0,1996-06-24,CHI,compatible_edad_nacionalidad,minutos_positivos,1419.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11673,Ramón Sáez Navarro,1996.0,1996-06-24,CHI,fuera_por_edad,minutos_positivos,45.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11673,Ramón Sáez Navarro,1996.0,1996-06-24,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11673,Ramón Sáez Navarro,1996.0,1996-06-24,CHI,fuera_por_edad,minutos_positivos,90.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2020,API-11675,J. Altamirano,1999.0,1999-08-21,CHI,compatible_edad_nacionalidad,minutos_positivos,1471.0,Huachipato,identificador_original,2020,0,False
+2021,API-11675,J. Altamirano,1999.0,1999-08-21,CHI,fuera_por_edad,minutos_positivos,1076.0,Huachipato,identificador_original,2020,1,False
+2022,API-11675,J. Altamirano,1999.0,1999-08-21,CHI,fuera_por_edad,minutos_positivos,2094.0,Huachipato,identificador_original,2020,2,False
+2023,API-11675,J. Altamirano,1999.0,1999-08-21,CHI,fuera_por_edad,minutos_positivos,1601.0,Huachipato,identificador_original,2020,3,False
+2019,API-11679,Kevin Baeza,1998.0,1998-06-13,CHI,generacion_condicional_2019,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11679,Kevin Baeza,1998.0,1998-06-13,CHI,fuera_por_edad,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11679,Kevin Baeza,1998.0,1998-06-13,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11679,Kevin Baeza,1998.0,1998-06-13,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2017-Transición,API-11680,Felipe Barrientos,1997.0,1997-03-06,CHI,compatible_edad_nacionalidad,minutos_positivos,308.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11680,Felipe Barrientos,1997.0,1997-03-06,CHI,fuera_por_edad,minutos_positivos,486.0,Palestino,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11680,Felipe Barrientos,1997.0,1997-03-06,CHI,fuera_por_edad,minutos_positivos,1167.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11680,Felipe Barrientos,1997.0,1997-03-06,CHI,fuera_por_edad,minutos_positivos,1531.0,D. La Serena,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2020,API-11685,Nicolás Benjamín Silva Gómez,1999.0,1999-05-12,CHI,compatible_edad_nacionalidad,minutos_positivos,49.0,Huachipato,identificador_original,2020,0,False
+2021,API-11685,Nicolás Benjamín Silva Gómez,1999.0,1999-05-12,CHI,fuera_por_edad,minutos_positivos,160.0,Huachipato,identificador_original,2020,1,False
+2022,API-11685,Nicolás Benjamín Silva Gómez,1999.0,1999-05-12,CHI,fuera_por_edad,minutos_positivos,54.0,Huachipato,identificador_original,2020,2,False
+2023,API-11685,Nicolás Benjamín Silva Gómez,1999.0,1999-05-12,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2019,API-11695,A. Hidalgo,1998.0,1998-04-13,CHI,generacion_condicional_2019,minutos_positivos,191.0,Deportes Iquique,identificador_original,2019,0,True
+2020,API-11695,A. Hidalgo,1998.0,1998-04-13,CHI,fuera_por_edad,minutos_positivos,336.0,Deportes Iquique,identificador_original,2019,1,True
+2021,API-11695,A. Hidalgo,1998.0,1998-04-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11695,A. Hidalgo,1998.0,1998-04-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2015-2016,API-11697,Alan Moreno,1995.0,1995-10-30,CHI,compatible_edad_nacionalidad,minutos_positivos,418.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11697,Alan Moreno,1995.0,1995-10-30,CHI,fuera_por_edad,minutos_positivos,908.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11697,Alan Moreno,1995.0,1995-10-30,CHI,fuera_por_edad,minutos_positivos,624.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11697,Alan Moreno,1995.0,1995-10-30,CHI,fuera_por_edad,minutos_positivos,767.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2019,API-11702,Diego Fernández Castro,1998.0,1998-03-08,CHI,generacion_condicional_2019,minutos_positivos,1116.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11702,Diego Fernández Castro,1998.0,1998-03-08,CHI,fuera_por_edad,minutos_positivos,1273.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11702,Diego Fernández Castro,1998.0,1998-03-08,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11702,Diego Fernández Castro,1998.0,1998-03-08,CHI,fuera_por_edad,minutos_positivos,1166.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2020,API-11709,Johan Alejandro Castillo Aracena,1999.0,1999-03-17,CHI,compatible_edad_nacionalidad,minutos_positivos,147.0,Deportes Iquique,identificador_original,2020,0,False
+2021,API-11709,Johan Alejandro Castillo Aracena,1999.0,1999-03-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11709,Johan Alejandro Castillo Aracena,1999.0,1999-03-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11709,Johan Alejandro Castillo Aracena,1999.0,1999-03-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-11711,Misael Cubillos,1996.0,1996-02-06,CHI,compatible_edad_nacionalidad,minutos_positivos,1508.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11711,Misael Cubillos,1996.0,1996-02-06,CHI,fuera_por_edad,minutos_positivos,420.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11711,Misael Cubillos,1996.0,1996-02-06,CHI,fuera_por_edad,minutos_positivos,55.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11711,Misael Cubillos,1996.0,1996-02-06,CHI,fuera_por_edad,minutos_positivos,1008.0,Deportes Iquique,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2019,API-11713,M. Fuentes,1998.0,1998-05-27,CHI,generacion_condicional_2019,minutos_positivos,635.0,Deportes Iquique,identificador_original,2019,0,True
+2020,API-11713,M. Fuentes,1998.0,1998-05-27,CHI,fuera_por_edad,minutos_positivos,1054.0,Deportes Iquique,identificador_original,2019,1,True
+2021,API-11713,M. Fuentes,1998.0,1998-05-27,CHI,fuera_por_edad,minutos_positivos,1925.0,A. Italiano,identificador_original,2019,2,True
+2022,API-11713,M. Fuentes,1998.0,1998-05-27,CHI,fuera_por_edad,minutos_positivos,1631.0,A. Italiano,identificador_original,2019,3,True
+2019,API-11727,C. Navarrete,1998.0,1998-11-05,CHI,generacion_condicional_2019,minutos_positivos,541.0,Universidad de Concepción,identificador_original,2019,0,True
+2020,API-11727,C. Navarrete,1998.0,1998-11-05,CHI,fuera_por_edad,minutos_positivos,131.0,Universidad de Concepción,identificador_original,2019,1,True
+2021,API-11727,C. Navarrete,1998.0,1998-11-05,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11727,C. Navarrete,1998.0,1998-11-05,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2015-2016,API-11728,Nicolás Orellana,1995.0,1995-09-03,CHI,compatible_edad_nacionalidad,minutos_positivos,2275.0,San Marcos de Arica,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11728,Nicolás Orellana,1995.0,1995-09-03,CHI,fuera_por_edad,minutos_positivos,1405.0,Everton,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11728,Nicolás Orellana,1995.0,1995-09-03,CHI,fuera_por_edad,minutos_positivos,232.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11728,Nicolás Orellana,1995.0,1995-09-03,CHI,fuera_por_edad,minutos_positivos,502.0,Colo-Colo;Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2019,API-11730,V. Retamal,1998.0,1998-03-06,CHI,generacion_condicional_2019,minutos_positivos,698.0,Universidad de Concepción,identificador_original,2019,0,True
+2020,API-11730,V. Retamal,1998.0,1998-03-06,CHI,fuera_por_edad,minutos_positivos,1973.0,Santiago Wanderers,identificador_original,2019,1,True
+2021,API-11730,V. Retamal,1998.0,1998-03-06,CHI,fuera_por_edad,minutos_positivos,614.0,Santiago Wanderers,identificador_original,2019,2,True
+2022,API-11730,V. Retamal,1998.0,1998-03-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2020,API-11737,L. Díaz,1999.0,1999-03-16,CHI,compatible_edad_nacionalidad,minutos_positivos,2861.0,Universidad de Concepción,identificador_original,2020,0,False
+2021,API-11737,L. Díaz,1999.0,1999-03-16,CHI,fuera_por_edad,minutos_positivos,1303.0,D. La Serena,identificador_original,2020,1,False
+2022,API-11737,L. Díaz,1999.0,1999-03-16,CHI,fuera_por_edad,minutos_positivos,1584.0,D. La Serena,identificador_original,2020,2,False
+2023,API-11737,L. Díaz,1999.0,1999-03-16,CHI,fuera_por_edad,minutos_desconocidos,,Huachipato;Unión La Calera,identificador_original,2020,3,False
+2019,API-11745,N. Muñoz,1998.0,1998-05-06,CHI,generacion_condicional_2019,cero_minutos,0.0,Universidad de Concepción,identificador_original,2019,0,True
+2020,API-11745,N. Muñoz,1998.0,1998-05-06,CHI,fuera_por_edad,minutos_desconocidos,,Universidad de Concepción,identificador_original,2019,1,True
+2021,API-11745,N. Muñoz,1998.0,1998-05-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11745,N. Muñoz,1998.0,1998-05-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2019,API-11747,Walter Ponce Gallardo,1998.0,1998-03-04,CHI,generacion_condicional_2019,minutos_positivos,179.0,Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11747,Walter Ponce Gallardo,1998.0,1998-03-04,CHI,fuera_por_edad,minutos_positivos,472.0,D. La Serena,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11747,Walter Ponce Gallardo,1998.0,1998-03-04,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11747,Walter Ponce Gallardo,1998.0,1998-03-04,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2019,API-11748,A. Ramírez,1998.0,1998-11-03,CHI,generacion_condicional_2019,cero_minutos,0.0,Universidad de Concepción,identificador_original,2019,0,True
+2020,API-11748,A. Ramírez,1998.0,1998-11-03,CHI,fuera_por_edad,minutos_positivos,401.0,Universidad de Concepción,identificador_original,2019,1,True
+2021,API-11748,A. Ramírez,1998.0,1998-11-03,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-11748,A. Ramírez,1998.0,1998-11-03,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2020,API-11752,N. Araya,1999.0,1999-06-06,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Antofagasta,identificador_original,2020,0,False
+2021,API-11752,N. Araya,1999.0,1999-06-06,CHI,fuera_por_edad,cero_minutos,0.0,Antofagasta,identificador_original,2020,1,False
+2022,API-11752,N. Araya,1999.0,1999-06-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11752,N. Araya,1999.0,1999-06-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-11758,Salvador Cordero,1996.0,1996-03-11,CHI,compatible_edad_nacionalidad,minutos_positivos,32.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11758,Salvador Cordero,1996.0,1996-03-11,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11758,Salvador Cordero,1996.0,1996-03-11,CHI,fuera_por_edad,minutos_positivos,1611.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11758,Salvador Cordero,1996.0,1996-03-11,CHI,fuera_por_edad,minutos_positivos,534.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2019,API-11767,M. Collao,1998.0,1998-04-11,CHI,generacion_condicional_2019,minutos_positivos,1140.0,Antofagasta,identificador_original,2019,0,True
+2020,API-11767,M. Collao,1998.0,1998-04-11,CHI,fuera_por_edad,minutos_positivos,2305.0,Antofagasta,identificador_original,2019,1,True
+2021,API-11767,M. Collao,1998.0,1998-04-11,CHI,fuera_por_edad,minutos_positivos,1993.0,Antofagasta,identificador_original,2019,2,True
+2022,API-11767,M. Collao,1998.0,1998-04-11,CHI,fuera_por_edad,minutos_positivos,906.0,Antofagasta,identificador_original,2019,3,True
+2019,API-11771,B. Nieto,1998.0,1998-02-03,CHI,generacion_condicional_2019,minutos_positivos,885.0,Antofagasta,identificador_original,2019,0,True
+2020,API-11771,B. Nieto,1998.0,1998-02-03,CHI,fuera_por_edad,minutos_positivos,2050.0,Antofagasta,identificador_original,2019,1,True
+2021,API-11771,B. Nieto,1998.0,1998-02-03,CHI,fuera_por_edad,minutos_positivos,1753.0,Antofagasta,identificador_original,2019,2,True
+2022,API-11771,B. Nieto,1998.0,1998-02-03,CHI,fuera_por_edad,minutos_positivos,2154.0,Antofagasta,identificador_original,2019,3,True
+2020,API-11774,G. Sarria,1999.0,1999-10-16,CHI,compatible_edad_nacionalidad,minutos_positivos,29.0,Antofagasta,identificador_original,2020,0,False
+2021,API-11774,G. Sarria,1999.0,1999-10-16,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11774,G. Sarria,1999.0,1999-10-16,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11774,G. Sarria,1999.0,1999-10-16,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2017-Transición,API-11778,Jason Flores,1997.0,1997-02-28,CHI,compatible_edad_nacionalidad,minutos_positivos,304.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11778,Jason Flores,1997.0,1997-02-28,CHI,fuera_por_edad,minutos_positivos,838.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11778,Jason Flores,1997.0,1997-02-28,CHI,fuera_por_edad,minutos_positivos,1574.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11778,Jason Flores,1997.0,1997-02-28,CHI,fuera_por_edad,minutos_positivos,2421.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11780,C. Gutiérrez,2000.0,2000-03-10,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Antofagasta,identificador_original,2021,0,False
+2022,API-11780,C. Gutiérrez,2000.0,2000-03-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11780,C. Gutiérrez,2000.0,2000-03-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11780,C. Gutiérrez,2000.0,2000-03-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11784,A. Yáñez,1999.0,1999-06-06,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Cobresal,identificador_original,2020,0,False
+2021,API-11784,A. Yáñez,1999.0,1999-06-06,CHI,fuera_por_edad,cero_minutos,0.0,Cobresal,identificador_original,2020,1,False
+2022,API-11784,A. Yáñez,1999.0,1999-06-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11784,A. Yáñez,1999.0,1999-06-06,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-11787,P. Cárdenas,2000.0,2000-02-10,CHI,compatible_edad_nacionalidad,minutos_positivos,2111.0,Cobresal,identificador_original,2021,0,False
+2022,API-11787,P. Cárdenas,2000.0,2000-02-10,CHI,fuera_por_edad,minutos_positivos,291.0,Cobresal,identificador_original,2021,1,False
+2023,API-11787,P. Cárdenas,2000.0,2000-02-10,CHI,fuera_por_edad,minutos_positivos,382.0,Cobresal,identificador_original,2021,2,False
+2024,API-11787,P. Cárdenas,2000.0,2000-02-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-11792,M. Guzmán,2000.0,2000-01-11,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,Cobresal,identificador_original,2021,0,False
+2022,API-11792,M. Guzmán,2000.0,2000-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11792,M. Guzmán,2000.0,2000-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11792,M. Guzmán,2000.0,2000-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2019,API-11793,C. Mesías,1998.0,1998-05-02,CHI,generacion_condicional_2019,minutos_positivos,460.0,Cobresal,identificador_original,2019,0,True
+2020,API-11793,C. Mesías,1998.0,1998-05-02,CHI,fuera_por_edad,minutos_positivos,850.0,Cobresal,identificador_original,2019,1,True
+2021,API-11793,C. Mesías,1998.0,1998-05-02,CHI,fuera_por_edad,minutos_positivos,1654.0,Cobresal,identificador_original,2019,2,True
+2022,API-11793,C. Mesías,1998.0,1998-05-02,CHI,fuera_por_edad,minutos_positivos,1712.0,Cobresal,identificador_original,2019,3,True
+2021,API-11794,L. Vergara,2000.0,2000-01-29,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,Cobresal,identificador_original,2021,0,False
+2022,API-11794,L. Vergara,2000.0,2000-01-29,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11794,L. Vergara,2000.0,2000-01-29,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11794,L. Vergara,2000.0,2000-01-29,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-11800,M. Paredes,2000.0,2000-05-27,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,Cobresal,identificador_original,2021,0,False
+2022,API-11800,M. Paredes,2000.0,2000-05-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11800,M. Paredes,2000.0,2000-05-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11800,M. Paredes,2000.0,2000-05-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11802,L. Portilla,1999.0,1999-11-10,CHI,compatible_edad_nacionalidad,minutos_positivos,17.0,Cobresal,identificador_original,2020,0,False
+2021,API-11802,L. Portilla,1999.0,1999-11-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11802,L. Portilla,1999.0,1999-11-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11802,L. Portilla,1999.0,1999-11-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2019,API-11807,Ronaldo Abarca,1998.0,1998-07-20,CHI,generacion_condicional_2019,minutos_positivos,26.0,Cobresal,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11807,Ronaldo Abarca,1998.0,1998-07-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11807,Ronaldo Abarca,1998.0,1998-07-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11807,Ronaldo Abarca,1998.0,1998-07-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2019,API-11811,M. Filla,1998.0,1998-02-14,CHI,generacion_condicional_2019,minutos_positivos,640.0,Cobresal,identificador_original,2019,0,True
+2020,API-11811,M. Filla,1998.0,1998-02-14,CHI,fuera_por_edad,minutos_positivos,666.0,Cobresal,identificador_original,2019,1,True
+2021,API-11811,M. Filla,1998.0,1998-02-14,CHI,fuera_por_edad,cero_minutos,0.0,Cobresal,identificador_original,2019,2,True
+2022,API-11811,M. Filla,1998.0,1998-02-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2017-Transición,API-11817,Gonzalo Collao,1997.0,1997-09-09,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11817,Gonzalo Collao,1997.0,1997-09-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11817,Gonzalo Collao,1997.0,1997-09-09,CHI,fuera_por_edad,cero_minutos,0.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11817,Gonzalo Collao,1997.0,1997-09-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-11820,L. Alarcón,2000.0,2000-03-05,CHI,compatible_edad_nacionalidad,minutos_positivos,828.0,D. La Serena;Universidad de Chile,identificador_original,2021,0,False
+2022,API-11820,L. Alarcón,2000.0,2000-03-05,CHI,fuera_por_edad,minutos_positivos,2028.0,D. La Serena,identificador_original,2021,1,False
+2023,API-11820,L. Alarcón,2000.0,2000-03-05,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11820,L. Alarcón,2000.0,2000-03-05,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2019,API-11830,Yerko Leiva,1998.0,1998-06-14,CHI,generacion_condicional_2019,minutos_positivos,481.0,Universidad de Chile;Unión La Calera,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11830,Yerko Leiva,1998.0,1998-06-14,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11830,Yerko Leiva,1998.0,1998-06-14,CHI,fuera_por_edad,minutos_positivos,1938.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11830,Yerko Leiva,1998.0,1998-06-14,CHI,fuera_por_edad,minutos_positivos,2396.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2019,API-11831,C. Moya,1998.0,1998-02-19,CHI,generacion_condicional_2019,minutos_positivos,883.0,Universidad de Chile,identificador_original,2019,0,True
+2020,API-11831,C. Moya,1998.0,1998-02-19,CHI,fuera_por_edad,minutos_positivos,1997.0,Universidad de Chile,identificador_original,2019,1,True
+2021,API-11831,C. Moya,1998.0,1998-02-19,CHI,fuera_por_edad,minutos_positivos,914.0,Universidad de Chile,identificador_original,2019,2,True
+2022,API-11831,C. Moya,1998.0,1998-02-19,CHI,fuera_por_edad,minutos_positivos,1299.0,O'Higgins;Universidad de Chile,identificador_original,2019,3,True
+2019,API-11835,Iván Rozas,1998.0,1998-07-01,CHI,generacion_condicional_2019,minutos_positivos,29.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2019,0,True
+2020,API-11835,Iván Rozas,1998.0,1998-07-01,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2019,1,True
+2021,API-11835,Iván Rozas,1998.0,1998-07-01,CHI,fuera_por_edad,minutos_positivos,852.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2019,2,True
+2022,API-11835,Iván Rozas,1998.0,1998-07-01,CHI,fuera_por_edad,minutos_positivos,987.0,Nublense,candidato_unico_nombre_anio;identificador_original,2019,3,True
+2020,API-11839,Nicolás Guerra,1999.0,1999-01-09,CHI,compatible_edad_nacionalidad,minutos_positivos,1172.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11839,Nicolás Guerra,1999.0,1999-01-09,CHI,fuera_por_edad,minutos_positivos,2565.0,Nublense,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11839,Nicolás Guerra,1999.0,1999-01-09,CHI,fuera_por_edad,minutos_positivos,1654.0,Nublense,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11839,Nicolás Guerra,1999.0,1999-01-09,CHI,fuera_por_edad,minutos_positivos,1822.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2020,API-11842,C. Fuentes,1999.0,1999-07-07,CHI,compatible_edad_nacionalidad,minutos_positivos,189.0,Santiago Wanderers,identificador_original,2020,0,False
+2021,API-11842,C. Fuentes,1999.0,1999-07-07,CHI,fuera_por_edad,minutos_positivos,360.0,Santiago Wanderers,identificador_original,2020,1,False
+2022,API-11842,C. Fuentes,1999.0,1999-07-07,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11842,C. Fuentes,1999.0,1999-07-07,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11846,F. Alvarado,1999.0,1999-02-08,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Santiago Wanderers,identificador_original,2020,0,False
+2021,API-11846,F. Alvarado,1999.0,1999-02-08,CHI,fuera_por_edad,minutos_positivos,1705.0,Santiago Wanderers,identificador_original,2020,1,False
+2022,API-11846,F. Alvarado,1999.0,1999-02-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11846,F. Alvarado,1999.0,1999-02-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-11849,Luis García,1996.0,1996-02-09,CHI,compatible_edad_nacionalidad,minutos_positivos,2216.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11849,Luis García,1996.0,1996-02-09,CHI,fuera_por_edad,minutos_positivos,1015.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11849,Luis García,1996.0,1996-02-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11849,Luis García,1996.0,1996-02-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2017-Transición,API-11855,Adrián Cuadra,1997.0,1997-10-23,CHI,compatible_edad_nacionalidad,minutos_positivos,735.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11855,Adrián Cuadra,1997.0,1997-10-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11855,Adrián Cuadra,1997.0,1997-10-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11855,Adrián Cuadra,1997.0,1997-10-23,CHI,fuera_por_edad,minutos_positivos,914.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2015-2016,API-11856,Matías Fernández,1995.0,1995-08-14,CHI,compatible_edad_nacionalidad,minutos_positivos,669.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-11856,Matías Fernández,1995.0,1995-08-14,CHI,fuera_por_edad,minutos_positivos,1279.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-11856,Matías Fernández,1995.0,1995-08-14,CHI,fuera_por_edad,minutos_positivos,352.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-11856,Matías Fernández,1995.0,1995-08-14,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2020,API-11857,Matías Marín,1999.0,1999-12-19,CHI,compatible_edad_nacionalidad,minutos_positivos,450.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11857,Matías Marín,1999.0,1999-12-19,CHI,fuera_por_edad,minutos_positivos,2014.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11857,Matías Marín,1999.0,1999-12-19,CHI,fuera_por_edad,minutos_positivos,1524.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11857,Matías Marín,1999.0,1999-12-19,CHI,fuera_por_edad,minutos_positivos,1278.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2020,API-11862,V. Espinoza,1999.0,1999-03-14,CHI,compatible_edad_nacionalidad,minutos_positivos,28.0,Santiago Wanderers,identificador_original,2020,0,False
+2021,API-11862,V. Espinoza,1999.0,1999-03-14,CHI,fuera_por_edad,minutos_positivos,1264.0,Santiago Wanderers,identificador_original,2020,1,False
+2022,API-11862,V. Espinoza,1999.0,1999-03-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11862,V. Espinoza,1999.0,1999-03-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-11863,W. Gama,2000.0,2000-06-30,CHI,compatible_edad_nacionalidad,minutos_positivos,387.0,Santiago Wanderers,identificador_original,2021,0,False
+2022,API-11863,W. Gama,2000.0,2000-06-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-11863,W. Gama,2000.0,2000-06-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-11863,W. Gama,2000.0,2000-06-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-11866,Gabriel Rojas,1999.0,1999-03-09,CHI,compatible_edad_nacionalidad,minutos_positivos,368.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-11866,Gabriel Rojas,1999.0,1999-03-09,CHI,fuera_por_edad,minutos_positivos,684.0,Santiago Wanderers,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-11866,Gabriel Rojas,1999.0,1999-03-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-11866,Gabriel Rojas,1999.0,1999-03-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2017-Transición,API-11879,Nozomi Kimura,1997.0,1997-01-23,CHI,compatible_edad_nacionalidad,minutos_positivos,128.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-11879,Nozomi Kimura,1997.0,1997-01-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-11879,Nozomi Kimura,1997.0,1997-01-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-11879,Nozomi Kimura,1997.0,1997-01-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2016-2017,API-11911,Mario Briceño,1996.0,1996-06-20,CHI,compatible_edad_nacionalidad,minutos_positivos,726.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-11911,Mario Briceño,1996.0,1996-06-20,CHI,fuera_por_edad,minutos_positivos,661.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-11911,Mario Briceño,1996.0,1996-06-20,CHI,fuera_por_edad,minutos_positivos,149.0,Curicó Unido,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-11911,Mario Briceño,1996.0,1996-06-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2020,API-11983,Luciano Giuliano Erler Daza,1999.0,1999-12-20,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,D. La Serena,identificador_original,2020,0,False
+2021,API-11983,Luciano Giuliano Erler Daza,1999.0,1999-12-20,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11983,Luciano Giuliano Erler Daza,1999.0,1999-12-20,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11983,Luciano Giuliano Erler Daza,1999.0,1999-12-20,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11995,M. Vega,1999.0,1999-03-30,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,D. La Serena,identificador_original,2020,0,False
+2021,API-11995,M. Vega,1999.0,1999-03-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11995,M. Vega,1999.0,1999-03-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11995,M. Vega,1999.0,1999-03-30,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-11998,D. Bustamante,1999.0,1999-03-27,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,D. La Serena,identificador_original,2020,0,False
+2021,API-11998,D. Bustamante,1999.0,1999-03-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-11998,D. Bustamante,1999.0,1999-03-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-11998,D. Bustamante,1999.0,1999-03-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-12003,M. Guerrero,2000.0,2000-01-15,CHI,compatible_edad_nacionalidad,minutos_positivos,609.0,D. La Serena,identificador_original,2021,0,False
+2022,API-12003,M. Guerrero,2000.0,2000-01-15,CHI,fuera_por_edad,minutos_positivos,1111.0,D. La Serena,identificador_original,2021,1,False
+2023,API-12003,M. Guerrero,2000.0,2000-01-15,CHI,fuera_por_edad,minutos_desconocidos,,Universidad de Chile,identificador_original,2021,2,False
+2024,API-12003,M. Guerrero,2000.0,2000-01-15,CHI,fuera_por_edad,minutos_positivos,2239.0,Universidad de Chile,identificador_original,2021,3,False
+2016-2017,API-12004,Kevin Medel,1996.0,1996-05-24,CHI,compatible_edad_nacionalidad,minutos_positivos,1100.0,Everton,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12004,Kevin Medel,1996.0,1996-05-24,CHI,fuera_por_edad,minutos_positivos,366.0,Everton,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12004,Kevin Medel,1996.0,1996-05-24,CHI,fuera_por_edad,minutos_positivos,877.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12004,Kevin Medel,1996.0,1996-05-24,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2021,API-12010,A. Rizzoli,2000.0,2000-04-01,CHI,compatible_edad_nacionalidad,minutos_positivos,421.0,D. La Serena,identificador_original,2021,0,False
+2022,API-12010,A. Rizzoli,2000.0,2000-04-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-12010,A. Rizzoli,2000.0,2000-04-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-12010,A. Rizzoli,2000.0,2000-04-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-12018,V. Duran,1999.0,1999-10-04,CHI,compatible_edad_nacionalidad,minutos_positivos,1937.0,D. La Serena,identificador_original,2020,0,False
+2021,API-12018,V. Duran,1999.0,1999-10-04,CHI,fuera_por_edad,minutos_positivos,1127.0,D. La Serena,identificador_original,2020,1,False
+2022,API-12018,V. Duran,1999.0,1999-10-04,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-12018,V. Duran,1999.0,1999-10-04,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-12022,D. Pinto,1999.0,1999-08-08,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,D. La Serena,identificador_original,2020,0,False
+2021,API-12022,D. Pinto,1999.0,1999-08-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-12022,D. Pinto,1999.0,1999-08-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-12022,D. Pinto,1999.0,1999-08-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-12075,Yerko Aguila,1996.0,1996-05-31,CHI,compatible_edad_nacionalidad,minutos_positivos,11.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12075,Yerko Aguila,1996.0,1996-05-31,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12075,Yerko Aguila,1996.0,1996-05-31,CHI,fuera_por_edad,minutos_positivos,846.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12075,Yerko Aguila,1996.0,1996-05-31,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2016-2017,API-12076,Joaquín Aros,1996.0,1996-01-23,CHI,compatible_edad_nacionalidad,minutos_positivos,725.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12076,Joaquín Aros,1996.0,1996-01-23,CHI,fuera_por_edad,minutos_positivos,90.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12076,Joaquín Aros,1996.0,1996-01-23,CHI,fuera_por_edad,minutos_positivos,660.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12076,Joaquín Aros,1996.0,1996-01-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2016-2017,API-12078,Sebastián Díaz Aracena,1996.0,1996-02-26,CHI,compatible_edad_nacionalidad,minutos_positivos,1158.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12078,Sebastián Díaz Aracena,1996.0,1996-02-26,CHI,fuera_por_edad,minutos_positivos,492.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12078,Sebastián Díaz Aracena,1996.0,1996-02-26,CHI,fuera_por_edad,minutos_positivos,648.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12078,Sebastián Díaz Aracena,1996.0,1996-02-26,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2020,API-12130,Andrés Souper,1999.0,1999-05-06,CHI,compatible_edad_nacionalidad,minutos_positivos,1016.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-12130,Andrés Souper,1999.0,1999-05-06,CHI,fuera_por_edad,minutos_positivos,225.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-12130,Andrés Souper,1999.0,1999-05-06,CHI,fuera_por_edad,minutos_positivos,323.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-12130,Andrés Souper,1999.0,1999-05-06,CHI,fuera_por_edad,minutos_positivos,187.0,Magallanes,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2019,API-12141,A. Castillo,1998.0,1998-11-15,CHI,generacion_condicional_2019,minutos_positivos,270.0,Huachipato,identificador_original,2019,0,True
+2020,API-12141,A. Castillo,1998.0,1998-11-15,CHI,fuera_por_edad,minutos_positivos,599.0,Huachipato,identificador_original,2019,1,True
+2021,API-12141,A. Castillo,1998.0,1998-11-15,CHI,fuera_por_edad,minutos_positivos,783.0,Huachipato,identificador_original,2019,2,True
+2022,API-12141,A. Castillo,1998.0,1998-11-15,CHI,fuera_por_edad,minutos_positivos,1092.0,Huachipato,identificador_original,2019,3,True
+2017-Transición,API-12202,Felipe Fritz,1997.0,1997-09-23,CHI,compatible_edad_nacionalidad,minutos_positivos,137.0,Universidad de Concepción,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-12202,Felipe Fritz,1997.0,1997-09-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-12202,Felipe Fritz,1997.0,1997-09-23,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-12202,Felipe Fritz,1997.0,1997-09-23,CHI,fuera_por_edad,minutos_positivos,1741.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2016-2017,API-12210,Jorge Faúndez,1996.0,1996-04-13,CHI,compatible_edad_nacionalidad,minutos_positivos,1051.0,Audax Italiano,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12210,Jorge Faúndez,1996.0,1996-04-13,CHI,fuera_por_edad,minutos_positivos,770.0,Audax Italiano,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12210,Jorge Faúndez,1996.0,1996-04-13,CHI,fuera_por_edad,minutos_positivos,156.0,A. Italiano,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12210,Jorge Faúndez,1996.0,1996-04-13,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2021,API-12225,W. Martínez,2000.0,2000-01-31,CHI,compatible_edad_nacionalidad,minutos_positivos,263.0,Nublense,identificador_original,2021,0,False
+2022,API-12225,W. Martínez,2000.0,2000-01-31,CHI,fuera_por_edad,cero_minutos,0.0,Nublense,identificador_original,2021,1,False
+2023,API-12225,W. Martínez,2000.0,2000-01-31,CHI,fuera_por_edad,minutos_positivos,15.0,Nublense,identificador_original,2021,2,False
+2024,API-12225,W. Martínez,2000.0,2000-01-31,CHI,fuera_por_edad,minutos_desconocidos,,Nublense,identificador_original,2021,3,False
+2017-Transición,API-12264,César González,1997.0,1997-01-11,CHI,compatible_edad_nacionalidad,minutos_positivos,23.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-12264,César González,1997.0,1997-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-12264,César González,1997.0,1997-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-12264,César González,1997.0,1997-01-11,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2019,API-12315,G. Jara,1998.0,1998-12-01,CHI,generacion_condicional_2019,cero_minutos,0.0,Magallanes,identificador_original,2019,0,True
+2020,API-12315,G. Jara,1998.0,1998-12-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,1,True
+2021,API-12315,G. Jara,1998.0,1998-12-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-12315,G. Jara,1998.0,1998-12-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2020,API-12334,N. Núñez,1999.0,1999-01-19,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Curicó Unido,identificador_original,2020,0,False
+2021,API-12334,N. Núñez,1999.0,1999-01-19,CHI,fuera_por_edad,minutos_positivos,210.0,Curicó Unido,identificador_original,2020,1,False
+2022,API-12334,N. Núñez,1999.0,1999-01-19,CHI,fuera_por_edad,minutos_positivos,28.0,Curicó Unido,identificador_original,2020,2,False
+2023,API-12334,N. Núñez,1999.0,1999-01-19,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-12387,Ignacio Lara,1996.0,1996-06-07,CHI,compatible_edad_nacionalidad,minutos_positivos,825.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-12387,Ignacio Lara,1996.0,1996-06-07,CHI,fuera_por_edad,minutos_positivos,566.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-12387,Ignacio Lara,1996.0,1996-06-07,CHI,fuera_por_edad,minutos_positivos,1080.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-12387,Ignacio Lara,1996.0,1996-06-07,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2015-2016,API-12392,Gonzalo Rivas,1995.0,1995-10-20,CHI,compatible_edad_nacionalidad,minutos_positivos,1454.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2015-2016,0,False
+2016-2017,API-12392,Gonzalo Rivas,1995.0,1995-10-20,CHI,fuera_por_edad,minutos_positivos,756.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2015-2016,1,False
+2017-Transición,API-12392,Gonzalo Rivas,1995.0,1995-10-20,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2015-2016,2,False
+2018,API-12392,Gonzalo Rivas,1995.0,1995-10-20,CHI,fuera_por_edad,minutos_positivos,192.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2015-2016,3,False
+2017-Transición,API-12400,Ronald Escobar,1997.0,1997-05-03,CHI,compatible_edad_nacionalidad,minutos_positivos,242.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-12400,Ronald Escobar,1997.0,1997-05-03,CHI,fuera_por_edad,minutos_positivos,74.0,San Luis de Quillota,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-12400,Ronald Escobar,1997.0,1997-05-03,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-12400,Ronald Escobar,1997.0,1997-05-03,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2021,API-125667,J. Peña,2000.0,2000-07-17,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Everton de Vina,identificador_original,2021,0,False
+2022,API-125667,J. Peña,2000.0,2000-07-17,CHI,fuera_por_edad,minutos_positivos,90.0,Everton de Vina,identificador_original,2021,1,False
+2023,API-125667,J. Peña,2000.0,2000-07-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-125667,J. Peña,2000.0,2000-07-17,CHI,fuera_por_edad,minutos_positivos,990.0,Unión La Calera,identificador_original,2021,3,False
+2021,API-125810,M. González,2000.0,2000-11-22,CHI,compatible_edad_nacionalidad,minutos_positivos,522.0,O'Higgins,identificador_original,2021,0,False
+2022,API-125810,M. González,2000.0,2000-11-22,CHI,fuera_por_edad,minutos_positivos,1221.0,O'Higgins,identificador_original,2021,1,False
+2023,API-125810,M. González,2000.0,2000-11-22,CHI,fuera_por_edad,minutos_positivos,1236.0,O'Higgins,identificador_original,2021,2,False
+2024,API-125810,M. González,2000.0,2000-11-22,CHI,fuera_por_edad,minutos_positivos,2207.0,O'Higgins,identificador_original,2021,3,False
+2020,API-125890,Mario Antonio Oporto Hidalgo,1999.0,1999-12-13,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad de Concepción,identificador_original,2020,0,False
+2021,API-125890,Mario Antonio Oporto Hidalgo,1999.0,1999-12-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-125890,Mario Antonio Oporto Hidalgo,1999.0,1999-12-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-125890,Mario Antonio Oporto Hidalgo,1999.0,1999-12-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2020,API-127421,Diego Leonardo Soto Berríos,1999.0,1999-01-09,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Palestino,identificador_original,2020,0,False
+2021,API-127421,Diego Leonardo Soto Berríos,1999.0,1999-01-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-127421,Diego Leonardo Soto Berríos,1999.0,1999-01-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-127421,Diego Leonardo Soto Berríos,1999.0,1999-01-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-133989,M. Pizarro,2000.0,2000-08-14,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,D. La Serena,identificador_original,2021,0,False
+2022,API-133989,M. Pizarro,2000.0,2000-08-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-133989,M. Pizarro,2000.0,2000-08-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-133989,M. Pizarro,2000.0,2000-08-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-142786,N. Clavería,2000.0,2000-03-14,CHI,compatible_edad_nacionalidad,minutos_positivos,44.0,Palestino,identificador_original,2021,0,False
+2022,API-142786,N. Clavería,2000.0,2000-03-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-142786,N. Clavería,2000.0,2000-03-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-142786,N. Clavería,2000.0,2000-03-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-142787,M. Morales,2000.0,2000-01-07,CHI,compatible_edad_nacionalidad,minutos_positivos,171.0,Universidad de Chile,identificador_original,2021,0,False
+2022,API-142787,M. Morales,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_positivos,580.0,Universidad de Chile,identificador_original,2021,1,False
+2023,API-142787,M. Morales,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_positivos,370.0,Magallanes;Universidad de Chile,identificador_original,2021,2,False
+2024,API-142787,M. Morales,2000.0,2000-01-07,CHI,fuera_por_edad,minutos_positivos,93.0,Universidad de Chile;Unión La Calera,identificador_original,2021,3,False
+2021,API-143573,L. Robles,2000.0,2000-11-19,CHI,compatible_edad_nacionalidad,minutos_positivos,549.0,Unión La Calera,identificador_original,2021,0,False
+2022,API-143573,L. Robles,2000.0,2000-11-19,CHI,fuera_por_edad,minutos_positivos,15.0,Unión La Calera,identificador_original,2021,1,False
+2023,API-143573,L. Robles,2000.0,2000-11-19,CHI,fuera_por_edad,cero_minutos,0.0,Unión La Calera,identificador_original,2021,2,False
+2024,API-143573,L. Robles,2000.0,2000-11-19,CHI,fuera_por_edad,minutos_desconocidos,,Unión La Calera,identificador_original,2021,3,False
+2021,API-192390,C. Salas,2000.0,2000-05-23,CHI,compatible_edad_nacionalidad,minutos_positivos,460.0,Antofagasta,identificador_original,2021,0,False
+2022,API-192390,C. Salas,2000.0,2000-05-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-192390,C. Salas,2000.0,2000-05-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-192390,C. Salas,2000.0,2000-05-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-195121,M. Núñez,2000.0,2000-03-01,CHI,compatible_edad_nacionalidad,minutos_positivos,2078.0,Universidad Católica,identificador_original,2021,0,False
+2022,API-195121,M. Núñez,2000.0,2000-03-01,CHI,fuera_por_edad,minutos_positivos,977.0,Universidad Católica,identificador_original,2021,1,False
+2023,API-195121,M. Núñez,2000.0,2000-03-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-195121,M. Núñez,2000.0,2000-03-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-195799,G. Davis,2000.0,2000-08-01,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Unión La Calera,identificador_original,2021,0,False
+2022,API-195799,G. Davis,2000.0,2000-08-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-195799,G. Davis,2000.0,2000-08-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-195799,G. Davis,2000.0,2000-08-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-195800,Cristian Alejandro Aguirre Martínez,1999.0,1999-08-13,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Unión La Calera,identificador_original,2020,0,False
+2021,API-195800,Cristian Alejandro Aguirre Martínez,1999.0,1999-08-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-195800,Cristian Alejandro Aguirre Martínez,1999.0,1999-08-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-195800,Cristian Alejandro Aguirre Martínez,1999.0,1999-08-13,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-195803,M. Medel,2000.0,2000-09-24,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,A. Italiano,identificador_original,2021,0,False
+2022,API-195803,M. Medel,2000.0,2000-09-24,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-195803,M. Medel,2000.0,2000-09-24,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-195803,M. Medel,2000.0,2000-09-24,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-195804,A. Canales,2000.0,2000-04-27,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,A. Italiano,identificador_original,2021,0,False
+2022,API-195804,A. Canales,2000.0,2000-04-27,CHI,fuera_por_edad,cero_minutos,0.0,A. Italiano,identificador_original,2021,1,False
+2023,API-195804,A. Canales,2000.0,2000-04-27,CHI,fuera_por_edad,minutos_desconocidos,,Magallanes;Universidad Católica,identificador_original,2021,2,False
+2024,API-195804,A. Canales,2000.0,2000-04-27,CHI,fuera_por_edad,minutos_positivos,918.0,Universidad Católica,identificador_original,2021,3,False
+2021,API-195807,G. Ponce,2000.0,2000-04-15,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,A. Italiano,identificador_original,2021,0,False
+2022,API-195807,G. Ponce,2000.0,2000-04-15,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-195807,G. Ponce,2000.0,2000-04-15,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-195807,G. Ponce,2000.0,2000-04-15,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-195810,B. Ortiz,1999.0,1999-05-22,CHI,compatible_edad_nacionalidad,minutos_positivos,229.0,Curicó Unido,identificador_original,2020,0,False
+2021,API-195810,B. Ortiz,1999.0,1999-05-22,CHI,fuera_por_edad,cero_minutos,0.0,Curicó Unido,identificador_original,2020,1,False
+2022,API-195810,B. Ortiz,1999.0,1999-05-22,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-195810,B. Ortiz,1999.0,1999-05-22,CHI,fuera_por_edad,minutos_positivos,44.0,Curicó Unido,identificador_original,2020,3,False
+2021,API-195925,L. Kovacic,2000.0,2000-02-10,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,O'Higgins,identificador_original,2021,0,False
+2022,API-195925,L. Kovacic,2000.0,2000-02-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-195925,L. Kovacic,2000.0,2000-02-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-195925,L. Kovacic,2000.0,2000-02-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-196002,S. González,2000.0,2000-10-12,CHI,compatible_edad_nacionalidad,minutos_positivos,404.0,Antofagasta,identificador_original,2021,0,False
+2022,API-196002,S. González,2000.0,2000-10-12,CHI,fuera_por_edad,cero_minutos,0.0,Antofagasta,identificador_original,2021,1,False
+2023,API-196002,S. González,2000.0,2000-10-12,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-196002,S. González,2000.0,2000-10-12,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-196004,J. León,2000.0,2000-05-11,CHI,compatible_edad_nacionalidad,minutos_positivos,366.0,Santiago Wanderers,identificador_original,2021,0,False
+2022,API-196004,J. León,2000.0,2000-05-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-196004,J. León,2000.0,2000-05-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-196004,J. León,2000.0,2000-05-11,CHI,fuera_por_edad,minutos_desconocidos,,Palestino,identificador_original,2021,3,False
+2021,API-196007,J. Molina,2000.0,2000-03-23,CHI,compatible_edad_nacionalidad,minutos_positivos,9.0,Huachipato,identificador_original,2021,0,False
+2022,API-196007,J. Molina,2000.0,2000-03-23,CHI,fuera_por_edad,minutos_positivos,25.0,Huachipato,identificador_original,2021,1,False
+2023,API-196007,J. Molina,2000.0,2000-03-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-196007,J. Molina,2000.0,2000-03-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-196308,S. Arriagada,1999.0,1999-02-17,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,D. La Serena,identificador_original,2020,0,False
+2021,API-196308,S. Arriagada,1999.0,1999-02-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-196308,S. Arriagada,1999.0,1999-02-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-196308,S. Arriagada,1999.0,1999-02-17,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2021,API-197516,M. Parra,2000.0,2000-09-01,CHI,compatible_edad_nacionalidad,minutos_positivos,630.0,Huachipato,identificador_original,2021,0,False
+2022,API-197516,M. Parra,2000.0,2000-09-01,CHI,fuera_por_edad,minutos_positivos,180.0,Universidad de Chile,identificador_original,2021,1,False
+2023,API-197516,M. Parra,2000.0,2000-09-01,CHI,fuera_por_edad,minutos_positivos,112.0,Huachipato,identificador_original,2021,2,False
+2024,API-197516,M. Parra,2000.0,2000-09-01,CHI,fuera_por_edad,minutos_positivos,1800.0,Huachipato,identificador_original,2021,3,False
+2021,API-197518,Á. Garrido,2000.0,2000-04-24,CHI,compatible_edad_nacionalidad,minutos_positivos,360.0,Huachipato,identificador_original,2021,0,False
+2022,API-197518,Á. Garrido,2000.0,2000-04-24,CHI,fuera_por_edad,cero_minutos,0.0,Huachipato,identificador_original,2021,1,False
+2023,API-197518,Á. Garrido,2000.0,2000-04-24,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-197518,Á. Garrido,2000.0,2000-04-24,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-2565,Iván Morales Bravo,1999.0,1999-07-29,CHI,compatible_edad_nacionalidad,minutos_positivos,609.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2020,0,False
+2021,API-2565,Iván Morales Bravo,1999.0,1999-07-29,CHI,fuera_por_edad,minutos_positivos,2135.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2020,1,False
+2022,API-2565,Iván Morales Bravo,1999.0,1999-07-29,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,2,False
+2023,API-2565,Iván Morales Bravo,1999.0,1999-07-29,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2020,3,False
+2021,API-288685,J. Aravena,2000.0,2000-11-14,CHI,compatible_edad_nacionalidad,minutos_desconocidos,,Unión La Calera,identificador_original,2021,0,False
+2022,API-288685,J. Aravena,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-288685,J. Aravena,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-288685,J. Aravena,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-298191,C. Díaz,2000.0,2000-03-28,CHI,compatible_edad_nacionalidad,minutos_positivos,133.0,Everton de Vina,identificador_original,2021,0,False
+2022,API-298191,C. Díaz,2000.0,2000-03-28,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-298191,C. Díaz,2000.0,2000-03-28,CHI,fuera_por_edad,cero_minutos,0.0,Everton de Vina,identificador_original,2021,2,False
+2024,API-298191,C. Díaz,2000.0,2000-03-28,CHI,fuera_por_edad,cero_minutos,0.0,Everton de Vina,identificador_original,2021,3,False
+2021,API-307107,R. Cancino,2000.0,2000-02-09,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad de Chile;Unión La Calera,identificador_original,2021,0,False
+2022,API-307107,R. Cancino,2000.0,2000-02-09,CHI,fuera_por_edad,cero_minutos,0.0,Unión La Calera,identificador_original,2021,1,False
+2023,API-307107,R. Cancino,2000.0,2000-02-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-307107,R. Cancino,2000.0,2000-02-09,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-318820,I. Fernández,2000.0,2000-04-27,CHI,compatible_edad_nacionalidad,minutos_positivos,237.0,Antofagasta,identificador_original,2021,0,False
+2022,API-318820,I. Fernández,2000.0,2000-04-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-318820,I. Fernández,2000.0,2000-04-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-318820,I. Fernández,2000.0,2000-04-27,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2016-2017,API-35487,Dilan Zúñiga,1996.0,1996-07-26,CHI,compatible_edad_nacionalidad,minutos_positivos,2045.0,Everton,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-35487,Dilan Zúñiga,1996.0,1996-07-26,CHI,fuera_por_edad,minutos_positivos,1304.0,Everton,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-35487,Dilan Zúñiga,1996.0,1996-07-26,CHI,fuera_por_edad,minutos_positivos,2603.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-35487,Dilan Zúñiga,1996.0,1996-07-26,CHI,fuera_por_edad,minutos_positivos,900.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2016-2017,API-35620,Bryan Carvallo,1996.0,1996-09-15,CHI,compatible_edad_nacionalidad,minutos_positivos,985.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-35620,Bryan Carvallo,1996.0,1996-09-15,CHI,fuera_por_edad,minutos_positivos,1109.0,Antofagasta,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-35620,Bryan Carvallo,1996.0,1996-09-15,CHI,fuera_por_edad,minutos_positivos,202.0,Colo-Colo,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-35620,Bryan Carvallo,1996.0,1996-09-15,CHI,fuera_por_edad,minutos_positivos,734.0,Everton de Vina,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2021,API-35626,M. Lara,2000.0,2000-12-28,CHI,compatible_edad_nacionalidad,minutos_positivos,636.0,D. Melipilla,identificador_original,2021,0,False
+2022,API-35626,M. Lara,2000.0,2000-12-28,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-35626,M. Lara,2000.0,2000-12-28,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-35626,M. Lara,2000.0,2000-12-28,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-35950,A. Uribe,1999.0,1999-02-14,CHI,compatible_edad_nacionalidad,minutos_positivos,1535.0,Antofagasta,identificador_original,2020,0,False
+2021,API-35950,A. Uribe,1999.0,1999-02-14,CHI,fuera_por_edad,minutos_positivos,1613.0,Antofagasta,identificador_original,2020,1,False
+2022,API-35950,A. Uribe,1999.0,1999-02-14,CHI,fuera_por_edad,minutos_positivos,1266.0,Antofagasta,identificador_original,2020,2,False
+2023,API-35950,A. Uribe,1999.0,1999-02-14,CHI,fuera_por_edad,minutos_positivos,1960.0,Unión Española,identificador_original,2020,3,False
+2017-Transición,API-51130,Pablo Aránguiz,1997.0,1997-03-17,CHI,compatible_edad_nacionalidad,minutos_positivos,1040.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-51130,Pablo Aránguiz,1997.0,1997-03-17,CHI,fuera_por_edad,minutos_positivos,1057.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-51130,Pablo Aránguiz,1997.0,1997-03-17,CHI,fuera_por_edad,minutos_positivos,584.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-51130,Pablo Aránguiz,1997.0,1997-03-17,CHI,fuera_por_edad,minutos_positivos,1548.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2016-2017,API-6057,Pablo Galdames Millán,1996.0,1996-12-30,CHI,compatible_edad_nacionalidad,minutos_positivos,1552.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-6057,Pablo Galdames Millán,1996.0,1996-12-30,CHI,fuera_por_edad,minutos_positivos,723.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-6057,Pablo Galdames Millán,1996.0,1996-12-30,CHI,fuera_por_edad,minutos_positivos,709.0,Unión Española,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-6057,Pablo Galdames Millán,1996.0,1996-12-30,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2021,API-68077,D. Monardes,2000.0,2000-03-11,CHI,compatible_edad_nacionalidad,minutos_positivos,702.0,D. La Serena,identificador_original,2021,0,False
+2022,API-68077,D. Monardes,2000.0,2000-03-11,CHI,fuera_por_edad,cero_minutos,0.0,D. La Serena,identificador_original,2021,1,False
+2023,API-68077,D. Monardes,2000.0,2000-03-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-68077,D. Monardes,2000.0,2000-03-11,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-70156,A. Jara,2000.0,2000-09-08,CHI,compatible_edad_nacionalidad,minutos_positivos,1278.0,Santiago Wanderers,identificador_original,2021,0,False
+2022,API-70156,A. Jara,2000.0,2000-09-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-70156,A. Jara,2000.0,2000-09-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-70156,A. Jara,2000.0,2000-09-08,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-70249,C. Toro,2000.0,2000-11-10,CHI,compatible_edad_nacionalidad,minutos_positivos,707.0,D. Melipilla,identificador_original,2021,0,False
+2022,API-70249,C. Toro,2000.0,2000-11-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-70249,C. Toro,2000.0,2000-11-10,CHI,fuera_por_edad,minutos_positivos,329.0,Cobresal,identificador_original,2021,2,False
+2024,API-70249,C. Toro,2000.0,2000-11-10,CHI,fuera_por_edad,minutos_positivos,450.0,Cobresal,identificador_original,2021,3,False
+2021,API-70250,I. Aguilera,2000.0,2000-02-23,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,D. Melipilla,identificador_original,2021,0,False
+2022,API-70250,I. Aguilera,2000.0,2000-02-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-70250,I. Aguilera,2000.0,2000-02-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-70250,I. Aguilera,2000.0,2000-02-23,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2021,API-70255,K. Rojas,2000.0,2000-10-10,CHI,compatible_edad_nacionalidad,minutos_positivos,404.0,D. Melipilla,identificador_original,2021,0,False
+2022,API-70255,K. Rojas,2000.0,2000-10-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-70255,K. Rojas,2000.0,2000-10-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-70255,K. Rojas,2000.0,2000-10-10,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2020,API-70467,C. Campos,1999.0,1999-08-27,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad de Chile,identificador_original,2020,0,False
+2021,API-70467,C. Campos,1999.0,1999-08-27,CHI,fuera_por_edad,minutos_positivos,411.0,Universidad de Chile,identificador_original,2020,1,False
+2022,API-70467,C. Campos,1999.0,1999-08-27,CHI,fuera_por_edad,minutos_positivos,1260.0,Universidad de Chile,identificador_original,2020,2,False
+2023,API-70467,C. Campos,1999.0,1999-08-27,CHI,fuera_por_edad,minutos_positivos,1846.0,Universidad de Chile,identificador_original,2020,3,False
+2020,API-71671,A. Volker,1999.0,1999-02-14,CHI,compatible_edad_nacionalidad,minutos_positivos,70.0,Unión Española,identificador_original,2020,0,False
+2021,API-71671,A. Volker,1999.0,1999-02-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,1,False
+2022,API-71671,A. Volker,1999.0,1999-02-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,2,False
+2023,API-71671,A. Volker,1999.0,1999-02-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2020,3,False
+2016-2017,API-78699,Juan Méndez,1996.0,1996-06-26,CHI,compatible_edad_nacionalidad,minutos_positivos,70.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-78699,Juan Méndez,1996.0,1996-06-26,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-78699,Juan Méndez,1996.0,1996-06-26,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-78699,Juan Méndez,1996.0,1996-06-26,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2017-Transición,API-80786,Mauricio Godoy,1997.0,1997-04-02,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-80786,Mauricio Godoy,1997.0,1997-04-02,CHI,fuera_por_edad,minutos_positivos,52.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-80786,Mauricio Godoy,1997.0,1997-04-02,CHI,fuera_por_edad,minutos_positivos,70.0,Huachipato,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-80786,Mauricio Godoy,1997.0,1997-04-02,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2017-Transición,API-80812,Fernando Quiroz Calderón,1997.0,1997-09-09,CHI,compatible_edad_nacionalidad,minutos_positivos,104.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2017-Transición,0,False
+2018,API-80812,Fernando Quiroz Calderón,1997.0,1997-09-09,CHI,fuera_por_edad,minutos_positivos,328.0,Deportes Temuco,candidato_unico_nombre_anio;identificador_original,2017-Transición,1,False
+2019,API-80812,Fernando Quiroz Calderón,1997.0,1997-09-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,2,False
+2020,API-80812,Fernando Quiroz Calderón,1997.0,1997-09-09,CHI,fuera_por_edad,sin_registro_vinculado,,,candidato_unico_nombre_anio;identificador_original,2017-Transición,3,False
+2019,API-80822,F. Espinoza,1998.0,1998-06-01,CHI,generacion_condicional_2019,cero_minutos,0.0,Universidad de Concepción,identificador_original,2019,0,True
+2020,API-80822,F. Espinoza,1998.0,1998-06-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,1,True
+2021,API-80822,F. Espinoza,1998.0,1998-06-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,2,True
+2022,API-80822,F. Espinoza,1998.0,1998-06-01,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2019,3,True
+2021,API-80828,S. Ballesteros,2000.0,2000-11-14,CHI,compatible_edad_nacionalidad,minutos_positivos,89.0,Antofagasta,identificador_original,2021,0,False
+2022,API-80828,S. Ballesteros,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,1,False
+2023,API-80828,S. Ballesteros,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,2,False
+2024,API-80828,S. Ballesteros,2000.0,2000-11-14,CHI,fuera_por_edad,sin_registro_vinculado,,,identificador_original,2021,3,False
+2016-2017,API-9362,Francisco Arancibia,1996.0,1996-11-12,CHI,compatible_edad_nacionalidad,minutos_positivos,1554.0,O'Higgins,candidato_unico_nombre_anio;identificador_original,2016-2017,0,False
+2017-Transición,API-9362,Francisco Arancibia,1996.0,1996-11-12,CHI,fuera_por_edad,minutos_positivos,430.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2016-2017,1,False
+2018,API-9362,Francisco Arancibia,1996.0,1996-11-12,CHI,fuera_por_edad,minutos_positivos,972.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2016-2017,2,False
+2019,API-9362,Francisco Arancibia,1996.0,1996-11-12,CHI,fuera_por_edad,minutos_positivos,14.0,Universidad de Chile,candidato_unico_nombre_anio;identificador_original,2016-2017,3,False
+2016-2017,H-002f878d489a,Diego Bravo,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,805.0,San Luis de Quillota,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-002f878d489a,Diego Bravo,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-002f878d489a,Diego Bravo,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-002f878d489a,Diego Bravo,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2016-2017,H-1455e0e8f5b2,Vicente Gatica,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,10.0,Huachipato,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-1455e0e8f5b2,Vicente Gatica,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-1455e0e8f5b2,Vicente Gatica,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-1455e0e8f5b2,Vicente Gatica,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2016-2017,H-1d19204ad7e4,Giovanni Asken,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,217.0,Universidad de Concepción,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-1d19204ad7e4,Giovanni Asken,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-1d19204ad7e4,Giovanni Asken,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-1d19204ad7e4,Giovanni Asken,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2017-Transición,H-25d017cbcce2,Martín Arenas Jara,1997.0,,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad de Chile,sin_coincidencia,2017-Transición,0,False
+2018,H-25d017cbcce2,Martín Arenas Jara,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,1,False
+2019,H-25d017cbcce2,Martín Arenas Jara,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,2,False
+2020,H-25d017cbcce2,Martín Arenas Jara,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,3,False
+2016-2017,H-2ebbe069d36d,Dino Agote,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,824.0,Antofagasta,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-2ebbe069d36d,Dino Agote,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-2ebbe069d36d,Dino Agote,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-2ebbe069d36d,Dino Agote,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2016-2017,H-44aa020f8e94,Eduardo Navarrete,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,500.0,Audax Italiano,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-44aa020f8e94,Eduardo Navarrete,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-44aa020f8e94,Eduardo Navarrete,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-44aa020f8e94,Eduardo Navarrete,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2017-Transición,H-61dc718070d6,Álvaro Ogalde,1997.0,,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Universidad Católica,sin_coincidencia,2017-Transición,0,False
+2018,H-61dc718070d6,Álvaro Ogalde,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,1,False
+2019,H-61dc718070d6,Álvaro Ogalde,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,2,False
+2020,H-61dc718070d6,Álvaro Ogalde,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,3,False
+2017-Transición,H-68e97985982a,Felipe Pinilla,1997.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,191.0,Santiago Wanderers,sin_coincidencia,2017-Transición,0,False
+2018,H-68e97985982a,Felipe Pinilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,1,False
+2019,H-68e97985982a,Felipe Pinilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,2,False
+2020,H-68e97985982a,Felipe Pinilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,3,False
+2016-2017,H-7f4a185b571a,Tomás Astaburuaga,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,270.0,Antofagasta,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-7f4a185b571a,Tomás Astaburuaga,1996.0,,CHI,fuera_por_edad,minutos_positivos,1220.0,Antofagasta,sin_coincidencia,2016-2017,1,False
+2018,H-7f4a185b571a,Tomás Astaburuaga,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-7f4a185b571a,Tomás Astaburuaga,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2016-2017,H-8722456b8b3d,Ángel Muñoz,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,10.0,Unión Española,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-8722456b8b3d,Ángel Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-8722456b8b3d,Ángel Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-8722456b8b3d,Ángel Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2017-Transición,H-91ca151d79a5,Jonathan Bonilla,1997.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,250.0,San Luis de Quillota,sin_coincidencia,2017-Transición,0,False
+2018,H-91ca151d79a5,Jonathan Bonilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,1,False
+2019,H-91ca151d79a5,Jonathan Bonilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,2,False
+2020,H-91ca151d79a5,Jonathan Bonilla,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,3,False
+2016-2017,H-9f5cca025992,Yerko Muñoz,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,32.0,Santiago Wanderers,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-9f5cca025992,Yerko Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-9f5cca025992,Yerko Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-9f5cca025992,Yerko Muñoz,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2017-Transición,H-bd5d355a47cc,David Pérez Molina,1997.0,,CHI,compatible_edad_nacionalidad,cero_minutos,0.0,Santiago Wanderers,sin_coincidencia,2017-Transición,0,False
+2018,H-bd5d355a47cc,David Pérez Molina,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,1,False
+2019,H-bd5d355a47cc,David Pérez Molina,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,2,False
+2020,H-bd5d355a47cc,David Pérez Molina,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2017-Transición,3,False
+2016-2017,H-e1f115dab5bf,Bastian Henriquez,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,7.0,Huachipato,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-e1f115dab5bf,Bastian Henriquez,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-e1f115dab5bf,Bastian Henriquez,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-e1f115dab5bf,Bastian Henriquez,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2016-2017,H-e611288d6a5c,Matías Rojas,1996.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,956.0,Cobresal,sin_coincidencia,2016-2017,0,False
+2017-Transición,H-e611288d6a5c,Matías Rojas,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,1,False
+2018,H-e611288d6a5c,Matías Rojas,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,2,False
+2019,H-e611288d6a5c,Matías Rojas,1996.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,sin_coincidencia,2016-2017,3,False
+2017-Transición,H-f00610a309f4,Jimmy Martinez,1997.0,,CHI,compatible_edad_nacionalidad,minutos_positivos,609.0,Huachipato,ambiguo_nombre_anio,2017-Transición,0,False
+2018,H-f00610a309f4,Jimmy Martinez,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,ambiguo_nombre_anio,2017-Transición,1,False
+2019,H-f00610a309f4,Jimmy Martinez,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,ambiguo_nombre_anio,2017-Transición,2,False
+2020,H-f00610a309f4,Jimmy Martinez,1997.0,,CHI,fuera_por_edad,sin_registro_vinculado,,,ambiguo_nombre_anio,2017-Transición,3,False
