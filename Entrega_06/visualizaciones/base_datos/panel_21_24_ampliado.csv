@@ -1,0 +1,1141 @@
+id_provisional,nombre,nacimiento,cohorte,cruce_entrada,edad,periodo,torneo,clubes,filas,minutos_conocidos,minutos,partidos,estado_cruce,estado,minutos_por_30_jornadas_historico,identidad_pendiente,estado_detallado
+API-10239,Á. Araos,1997.0,2018,identificador_original,21,2018,2018,Universidad de Chile,1.0,1.0,978.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-10239,Á. Araos,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-10239,Á. Araos,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-10239,Á. Araos,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-103958,C. Ramírez,1998.0,2019,identificador_original,21,2019,2019,Coquimbo Unido,1.0,1.0,375.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-103958,C. Ramírez,1998.0,2019,identificador_original,22,2020,2020,A. Italiano,1.0,1.0,687.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-103958,C. Ramírez,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-103958,C. Ramírez,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-106662,Ángel Moisés Melo Labrín,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-106662,Ángel Moisés Melo Labrín,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-106662,Ángel Moisés Melo Labrín,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-106662,Ángel Moisés Melo Labrín,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-106663,V. Campos,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-106663,V. Campos,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-106663,V. Campos,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-106663,V. Campos,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-106673,N. Díaz,1999.0,2020,identificador_original,21,2020,2020,Coquimbo Unido,1.0,1.0,160.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-106673,N. Díaz,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-106673,N. Díaz,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-106673,N. Díaz,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11347,M. Suárez,2000.0,2021,identificador_original,21,2021,2021,Universidad Católica,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11347,M. Suárez,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11347,M. Suárez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11347,M. Suárez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11350,V. Fernández,1999.0,2020,identificador_original,21,2020,2020,Palestino,1.0,1.0,2362.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11350,V. Fernández,1999.0,2020,identificador_original,22,2021,2021,Palestino,1.0,1.0,1821.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11350,V. Fernández,1999.0,2020,identificador_original,23,2022,2022,Palestino,1.0,1.0,1544.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11350,V. Fernández,1999.0,2020,identificador_original,24,2023,2023,Cobresal / Palestino / Universidad de Chile,3.0,3.0,493.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11351,E. Ferrario,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,1757.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11351,E. Ferrario,2000.0,2021,identificador_original,22,2022,2022,D. La Serena,1.0,1.0,840.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11351,E. Ferrario,2000.0,2021,identificador_original,23,2023,2023,A. Italiano / Unión La Calera,2.0,2.0,942.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11351,E. Ferrario,2000.0,2021,identificador_original,24,2024,2024,A. Italiano / Unión La Calera,2.0,2.0,4578.0,51.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11355,Y. Oyanedel,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,1.0,1757.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11355,Y. Oyanedel,2000.0,2021,identificador_original,22,2022,2022,Unión La Calera,1.0,1.0,869.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11355,Y. Oyanedel,2000.0,2021,identificador_original,23,2023,2023,Cobresal / Deportes Copiapo,2.0,2.0,1024.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11355,Y. Oyanedel,2000.0,2021,identificador_original,24,2024,2024,Deportes Copiapo,1.0,1.0,1234.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11356,R. Rebolledo,1997.0,2018,identificador_original,21,2018,2018,Universidad Católica,1.0,1.0,1566.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11356,R. Rebolledo,1997.0,2018,identificador_original,22,2019,2019,Universidad Católica,1.0,1.0,1242.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11356,R. Rebolledo,1997.0,2018,identificador_original,23,2020,2020,Universidad Católica,1.0,1.0,2228.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11356,R. Rebolledo,1997.0,2018,identificador_original,24,2021,2021,Universidad Católica,1.0,1.0,1210.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11357,C. Salomón,2000.0,2021,identificador_original,21,2021,2021,Universidad Católica,1.0,1.0,26.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11357,C. Salomón,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11357,C. Salomón,2000.0,2021,identificador_original,23,2023,2023,Universidad Católica,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11357,C. Salomón,2000.0,2021,identificador_original,24,2024,2024,Deportes Copiapo / Universidad Católica,2.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11365,Benjamín Kuscevic,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Universidad Católica,1.0,1.0,366.0,6.0,candidato_unico_nombre_anio,minutos_positivos,732.0,False,minutos_positivos
+API-11365,Benjamín Kuscevic,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Universidad Católica,1.0,1.0,1739.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11365,Benjamín Kuscevic,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Universidad Católica,1.0,1.0,1032.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11365,Benjamín Kuscevic,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Universidad Católica,1.0,1.0,630.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11366,C. Lobos,1997.0,2018,identificador_original,21,2018,2018,Universidad Católica,1.0,1.0,718.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11366,C. Lobos,1997.0,2018,identificador_original,22,2019,2019,Universidad Católica,1.0,1.0,643.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11366,C. Lobos,1997.0,2018,identificador_original,23,2020,2020,Everton de Vina,1.0,1.0,1017.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11366,C. Lobos,1997.0,2018,identificador_original,24,2021,2021,Everton de Vina / Huachipato,2.0,2.0,23.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11367,C. Munder,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,1116.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11367,C. Munder,2000.0,2021,identificador_original,22,2022,2022,Cobresal / Universidad Católica,2.0,2.0,617.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11367,C. Munder,2000.0,2021,identificador_original,23,2023,2023,Cobresal / Universidad Católica,2.0,1.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11367,C. Munder,2000.0,2021,identificador_original,24,2024,2024,Cobresal / Universidad Católica,2.0,1.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11370,Diego Rojas,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Everton,1.0,1.0,839.0,12.0,candidato_unico_nombre_anio,minutos_positivos,839.0,False,minutos_positivos
+API-11370,Diego Rojas,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Palestino,1.0,1.0,845.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1690.0,False,minutos_positivos
+API-11370,Diego Rojas,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Universidad Católica,1.0,1.0,954.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11370,Diego Rojas,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Unión La Calera,1.0,1.0,53.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11371,I. Saavedra,1999.0,2020,identificador_original,21,2020,2020,Universidad Católica,1.0,1.0,2728.0,32.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11371,I. Saavedra,1999.0,2020,identificador_original,22,2021,2021,Universidad Católica,1.0,1.0,2361.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11371,I. Saavedra,1999.0,2020,identificador_original,23,2022,2022,Universidad Católica,1.0,1.0,1872.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11371,I. Saavedra,1999.0,2020,identificador_original,24,2023,2023,Universidad Católica,1.0,1.0,2318.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11372,J. Carreño,1997.0,2018,identificador_original,21,2018,2018,Universidad Católica,1.0,1.0,408.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11372,J. Carreño,1997.0,2018,identificador_original,22,2019,2019,Universidad Católica,1.0,1.0,292.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11372,J. Carreño,1997.0,2018,identificador_original,23,2020,2020,Universidad de Concepción,1.0,1.0,773.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11372,J. Carreño,1997.0,2018,identificador_original,24,2021,2021,D. La Serena,1.0,1.0,564.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11377,D. Valencia,2000.0,2021,identificador_original,21,2021,2021,Universidad Católica,1.0,1.0,2515.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11377,D. Valencia,2000.0,2021,identificador_original,22,2022,2022,Universidad Católica,1.0,1.0,1017.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11377,D. Valencia,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11377,D. Valencia,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11380,A. Cáceres,1999.0,2020,identificador_original,21,2020,2020,Unión La Calera,1.0,1.0,33.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11380,A. Cáceres,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11380,A. Cáceres,1999.0,2020,identificador_original,23,2022,2022,D. La Serena,1.0,1.0,1663.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11380,A. Cáceres,1999.0,2020,identificador_original,24,2023,2023,Unión La Calera,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11395,Fabián Manzano,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Universidad Católica,1.0,1.0,300.0,7.0,candidato_unico_nombre_anio,minutos_positivos,300.0,False,minutos_positivos
+API-11395,Fabián Manzano,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Universidad Católica,1.0,1.0,710.0,15.0,candidato_unico_nombre_anio,minutos_positivos,710.0,False,minutos_positivos
+API-11395,Fabián Manzano,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Universidad Católica,1.0,1.0,101.0,2.0,candidato_unico_nombre_anio,minutos_positivos,202.0,False,minutos_positivos
+API-11395,Fabián Manzano,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Palestino,1.0,1.0,142.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11396,F. Manzo,1998.0,2019,identificador_original,21,2019,2019,Unión La Calera,1.0,1.0,46.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11396,F. Manzo,1998.0,2019,identificador_original,22,2020,2020,Unión La Calera,1.0,1.0,53.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11396,F. Manzo,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11396,F. Manzo,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11398,Ángelo Nataniel Quiñones Tapia,1998.0,2019,identificador_original,21,2019,2019,Unión La Calera,1.0,1.0,22.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11398,Ángelo Nataniel Quiñones Tapia,1998.0,2019,identificador_original,22,2020,2020,Santiago Wanderers,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11398,Ángelo Nataniel Quiñones Tapia,1998.0,2019,identificador_original,23,2021,2021,D. La Serena,1.0,1.0,87.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11398,Ángelo Nataniel Quiñones Tapia,1998.0,2019,identificador_original,24,2022,2022,D. La Serena,1.0,1.0,60.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11399,V. Ramírez,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11399,V. Ramírez,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11399,V. Ramírez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11399,V. Ramírez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11402,E. Valencia,1999.0,2020,identificador_original,21,2020,2020,Unión La Calera,1.0,1.0,2436.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11402,E. Valencia,1999.0,2020,identificador_original,22,2021,2021,Unión La Calera,1.0,1.0,1502.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11402,E. Valencia,1999.0,2020,identificador_original,23,2022,2022,Unión La Calera,1.0,1.0,953.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11402,E. Valencia,1999.0,2020,identificador_original,24,2023,2023,Unión La Calera,1.0,1.0,1885.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11407,F. Lobos,1999.0,2020,identificador_original,21,2020,2020,Universidad de Chile,1.0,1.0,125.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11407,F. Lobos,1999.0,2020,identificador_original,22,2021,2021,Universidad de Chile,1.0,1.0,1126.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11407,F. Lobos,1999.0,2020,identificador_original,23,2022,2022,Universidad de Chile,1.0,1.0,139.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11407,F. Lobos,1999.0,2020,identificador_original,24,2023,2023,Cobresal / Universidad de Chile,2.0,1.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11411,Darío Melo,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Palestino,1.0,1.0,245.0,4.0,candidato_unico_nombre_anio,minutos_positivos,245.0,False,minutos_positivos
+API-11411,Darío Melo,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Palestino,1.0,1.0,2340.0,26.0,candidato_unico_nombre_anio,minutos_positivos,2340.0,False,minutos_positivos
+API-11411,Darío Melo,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Palestino,1.0,1.0,1260.0,14.0,candidato_unico_nombre_anio,minutos_positivos,2520.0,False,minutos_positivos
+API-11411,Darío Melo,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Palestino,1.0,1.0,360.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11416,C. Gutiérrez,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,630.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11416,C. Gutiérrez,1997.0,2018,identificador_original,22,2019,2019,Colo-Colo,1.0,1.0,502.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11416,C. Gutiérrez,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11416,C. Gutiérrez,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11421,G. Suazo,1997.0,2018,identificador_original,21,2018,2018,Colo-Colo,1.0,1.0,1287.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11421,G. Suazo,1997.0,2018,identificador_original,22,2019,2019,Colo-Colo,1.0,1.0,1898.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11421,G. Suazo,1997.0,2018,identificador_original,23,2020,2020,Colo-Colo,1.0,1.0,2600.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11421,G. Suazo,1997.0,2018,identificador_original,24,2021,2021,Colo-Colo,1.0,1.0,2151.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11424,W. Alarcón,2000.0,2021,identificador_original,21,2021,2021,Colo-Colo / Unión La Calera,2.0,2.0,550.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11424,W. Alarcón,2000.0,2021,identificador_original,22,2022,2022,Unión La Calera,1.0,1.0,1923.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11424,W. Alarcón,2000.0,2021,identificador_original,23,2023,2023,Unión La Calera,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11424,W. Alarcón,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11428,B. Provoste,2000.0,2021,identificador_original,21,2021,2021,Nublense,1.0,1.0,629.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11428,B. Provoste,2000.0,2021,identificador_original,22,2022,2022,Nublense,1.0,1.0,338.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11428,B. Provoste,2000.0,2021,identificador_original,23,2023,2023,Nublense,1.0,1.0,292.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11428,B. Provoste,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11431,C. Villanueva,1999.0,2020,identificador_original,21,2020,2020,Colo-Colo,1.0,1.0,0.0,1.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11431,C. Villanueva,1999.0,2020,identificador_original,22,2021,2021,Colo-Colo,1.0,1.0,297.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11431,C. Villanueva,1999.0,2020,identificador_original,23,2022,2022,Colo-Colo,1.0,1.0,283.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11431,C. Villanueva,1999.0,2020,identificador_original,24,2023,2023,Huachipato,1.0,1.0,139.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11432,Marcos Bolados,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Colo-Colo,1.0,1.0,69.0,3.0,candidato_unico_nombre_anio,minutos_positivos,138.0,False,minutos_positivos
+API-11432,Marcos Bolados,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Universidad Católica,1.0,1.0,830.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11432,Marcos Bolados,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Colo-Colo,1.0,1.0,677.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11432,Marcos Bolados,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Colo-Colo,1.0,1.0,1301.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11442,T. Galdames,1998.0,2019,identificador_original,21,2019,2019,Unión Española,1.0,1.0,729.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11442,T. Galdames,1998.0,2019,identificador_original,22,2020,2020,Unión Española,1.0,1.0,2250.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11442,T. Galdames,1998.0,2019,identificador_original,23,2021,2021,Unión Española,1.0,1.0,1699.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11442,T. Galdames,1998.0,2019,identificador_original,24,2022,2022,Unión Española,1.0,1.0,884.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11446,Luis Pavez Muñoz,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Santiago Wanderers,1.0,1.0,1260.0,14.0,candidato_unico_nombre_anio,minutos_positivos,1260.0,False,minutos_positivos
+API-11446,Luis Pavez Muñoz,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Santiago Wanderers,1.0,1.0,1245.0,14.0,candidato_unico_nombre_anio,minutos_positivos,2490.0,False,minutos_positivos
+API-11446,Luis Pavez Muñoz,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Unión Española,1.0,1.0,2178.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11446,Luis Pavez Muñoz,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Unión Española,1.0,1.0,1688.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11447,T. Quintana,2000.0,2021,identificador_original,21,2021,2021,Unión Española,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11447,T. Quintana,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11447,T. Quintana,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11447,T. Quintana,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11450,Rodrigo González,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,San Luis de Quillota,1.0,1.0,639.0,16.0,candidato_unico_nombre_anio,minutos_positivos,639.0,False,minutos_positivos
+API-11450,Rodrigo González,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,San Luis de Quillota,1.0,1.0,1260.0,14.0,candidato_unico_nombre_anio,minutos_positivos,2520.0,False,minutos_positivos
+API-11450,Rodrigo González,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,San Luis de Quillota,1.0,1.0,2189.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11450,Rodrigo González,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Unión Española,1.0,1.0,1655.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11453,V. Méndez,1999.0,2020,identificador_original,21,2020,2020,Unión Española,1.0,1.0,2664.0,32.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11453,V. Méndez,1999.0,2020,identificador_original,22,2021,2021,Unión Española,1.0,1.0,2608.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11453,V. Méndez,1999.0,2020,identificador_original,23,2022,2022,Unión Española,1.0,1.0,1350.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11453,V. Méndez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11454,I. Núñez,1999.0,2020,identificador_original,21,2020,2020,Unión Española,1.0,1.0,1061.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11454,I. Núñez,1999.0,2020,identificador_original,22,2021,2021,Unión Española,1.0,1.0,752.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11454,I. Núñez,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11454,I. Núñez,1999.0,2020,identificador_original,24,2023,2023,Unión Española,1.0,1.0,1913.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11464,J. Sierra,1997.0,2018,identificador_original,21,2018,2018,Unión Española,1.0,1.0,272.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11464,J. Sierra,1997.0,2018,identificador_original,22,2019,2019,Unión Española,1.0,1.0,231.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11464,J. Sierra,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11464,J. Sierra,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11468,L. Ureta,1999.0,2020,identificador_original,21,2020,2020,O'Higgins,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11468,L. Ureta,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11468,L. Ureta,1999.0,2020,identificador_original,23,2022,2022,O'Higgins,1.0,1.0,165.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11468,L. Ureta,1999.0,2020,identificador_original,24,2023,2023,O'Higgins,1.0,1.0,360.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11471,T. Alarcón,1999.0,2020,identificador_original,21,2020,2020,O'Higgins,1.0,1.0,2296.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11471,T. Alarcón,1999.0,2020,identificador_original,22,2021,2021,O'Higgins,1.0,1.0,605.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11471,T. Alarcón,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11471,T. Alarcón,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11476,Raúl Osorio,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,O'Higgins,1.0,1.0,2361.0,28.0,candidato_unico_nombre_anio,minutos_positivos,2361.0,False,minutos_positivos
+API-11476,Raúl Osorio,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,O'Higgins,1.0,1.0,845.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1690.0,False,minutos_positivos
+API-11476,Raúl Osorio,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,O'Higgins,1.0,1.0,1506.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11476,Raúl Osorio,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,O'Higgins,1.0,1.0,659.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11478,G. Zúñiga,2000.0,2021,identificador_original,21,2021,2021,O'Higgins,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11478,G. Zúñiga,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11478,G. Zúñiga,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11478,G. Zúñiga,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11481,Juan Fuentes,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,O'Higgins,1.0,1.0,1996.0,24.0,candidato_unico_nombre_anio,minutos_positivos,1996.0,False,minutos_positivos
+API-11481,Juan Fuentes,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,O'Higgins,1.0,1.0,676.0,8.0,candidato_unico_nombre_anio,minutos_positivos,1352.0,False,minutos_positivos
+API-11481,Juan Fuentes,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,O'Higgins,1.0,1.0,2428.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11481,Juan Fuentes,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,O'Higgins,1.0,1.0,1260.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11483,D. González,1998.0,2019,identificador_original,21,2019,2019,O'Higgins,1.0,1.0,376.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11483,D. González,1998.0,2019,identificador_original,22,2020,2020,O'Higgins,1.0,1.0,321.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11483,D. González,1998.0,2019,identificador_original,23,2021,2021,Cobresal / O'Higgins,2.0,2.0,197.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11483,D. González,1998.0,2019,identificador_original,24,2022,2022,O'Higgins,1.0,1.0,45.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11486,M. Sepúlveda,1999.0,2020,identificador_original,21,2020,2020,O'Higgins,1.0,1.0,852.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11486,M. Sepúlveda,1999.0,2020,identificador_original,22,2021,2021,O'Higgins,1.0,1.0,1344.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11486,M. Sepúlveda,1999.0,2020,identificador_original,23,2022,2022,A. Italiano,1.0,1.0,1623.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11486,M. Sepúlveda,1999.0,2020,identificador_original,24,2023,2023,A. Italiano,1.0,1.0,1792.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11487,A. Díaz,2000.0,2021,identificador_original,21,2021,2021,O'Higgins,1.0,1.0,1821.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11487,A. Díaz,2000.0,2021,identificador_original,22,2022,2022,O'Higgins,1.0,1.0,1795.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11487,A. Díaz,2000.0,2021,identificador_original,23,2023,2023,O'Higgins,1.0,1.0,1540.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11487,A. Díaz,2000.0,2021,identificador_original,24,2024,2024,O'Higgins / Universidad de Chile,2.0,2.0,1321.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11491,M. Meneses,1999.0,2020,identificador_original,21,2020,2020,O'Higgins,1.0,1.0,465.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11491,M. Meneses,1999.0,2020,identificador_original,22,2021,2021,O'Higgins,1.0,1.0,554.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11491,M. Meneses,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11491,M. Meneses,1999.0,2020,identificador_original,24,2023,2023,O'Higgins,1.0,1.0,25.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11493,M. Salas,1997.0,2018,identificador_original,21,2018,2018,O'Higgins,1.0,1.0,1019.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11493,M. Salas,1997.0,2018,identificador_original,22,2019,2019,O'Higgins,1.0,1.0,1190.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11493,M. Salas,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11493,M. Salas,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11496,J. García,1999.0,2020,identificador_original,21,2020,2020,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11496,J. García,1999.0,2020,identificador_original,22,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11496,J. García,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11496,J. García,1999.0,2020,identificador_original,24,2023,2023,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11498,Eryin Sanhueza Mora,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Audax Italiano,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-11498,Eryin Sanhueza Mora,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11498,Eryin Sanhueza Mora,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,A. Italiano,1.0,1.0,209.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11498,Eryin Sanhueza Mora,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11500,N. Fernández,1999.0,2020,identificador_original,21,2020,2020,A. Italiano,1.0,1.0,1889.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11500,N. Fernández,1999.0,2020,identificador_original,22,2021,2021,A. Italiano,1.0,1.0,1174.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11500,N. Fernández,1999.0,2020,identificador_original,23,2022,2022,A. Italiano,1.0,1.0,1870.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11500,N. Fernández,1999.0,2020,identificador_original,24,2023,2023,A. Italiano,1.0,1.0,1622.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11502,C. Muñoz,1999.0,2020,identificador_original,21,2020,2020,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11502,C. Muñoz,1999.0,2020,identificador_original,22,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11502,C. Muñoz,1999.0,2020,identificador_original,23,2022,2022,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11502,C. Muñoz,1999.0,2020,identificador_original,24,2023,2023,A. Italiano,1.0,1.0,11.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11505,Luis Cabrera,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Antofagasta,1.0,1.0,1704.0,25.0,candidato_unico_nombre_anio,minutos_positivos,1704.0,False,minutos_positivos
+API-11505,Luis Cabrera,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Antofagasta,1.0,1.0,842.0,14.0,candidato_unico_nombre_anio,minutos_positivos,842.0,False,minutos_positivos
+API-11505,Luis Cabrera,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Antofagasta,1.0,1.0,824.0,13.0,candidato_unico_nombre_anio,minutos_positivos,1648.0,False,minutos_positivos
+API-11505,Luis Cabrera,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,A. Italiano,1.0,1.0,1510.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11508,R. Escobar,1998.0,2019,identificador_original,21,2019,2019,A. Italiano,1.0,1.0,936.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11508,R. Escobar,1998.0,2019,identificador_original,22,2020,2020,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11508,R. Escobar,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11508,R. Escobar,1998.0,2019,identificador_original,24,2022,2022,Coquimbo Unido,1.0,1.0,419.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11509,B. Figueroa,1999.0,2020,identificador_original,21,2020,2020,A. Italiano,1.0,1.0,789.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11509,B. Figueroa,1999.0,2020,identificador_original,22,2021,2021,A. Italiano,1.0,1.0,544.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11509,B. Figueroa,1999.0,2020,identificador_original,23,2022,2022,A. Italiano,1.0,1.0,489.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11509,B. Figueroa,1999.0,2020,identificador_original,24,2023,2023,A. Italiano,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11517,R. Meléndez,1998.0,2019,identificador_original,21,2019,2019,A. Italiano,1.0,1.0,8.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11517,R. Meléndez,1998.0,2019,identificador_original,22,2020,2020,A. Italiano,1.0,1.0,104.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11517,R. Meléndez,1998.0,2019,identificador_original,23,2021,2021,A. Italiano,1.0,1.0,56.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11517,R. Meléndez,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11518,O. Rojas,2000.0,2021,identificador_original,21,2021,2021,A. Italiano,1.0,1.0,1740.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11518,O. Rojas,2000.0,2021,identificador_original,22,2022,2022,A. Italiano,1.0,1.0,555.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11518,O. Rojas,2000.0,2021,identificador_original,23,2023,2023,A. Italiano,1.0,1.0,1565.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11518,O. Rojas,2000.0,2021,identificador_original,24,2024,2024,A. Italiano,1.0,1.0,1051.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11534,C. Zavala,1999.0,2020,identificador_original,21,2020,2020,Coquimbo Unido,1.0,1.0,385.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11534,C. Zavala,1999.0,2020,identificador_original,22,2021,2021,D. Melipilla,1.0,1.0,2420.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11534,C. Zavala,1999.0,2020,identificador_original,23,2022,2022,Colo-Colo,1.0,1.0,617.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11534,C. Zavala,1999.0,2020,identificador_original,24,2023,2023,Colo-Colo / Curicó Unido,2.0,2.0,3618.0,52.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11538,S. Cabrera,1998.0,2019,identificador_original,21,2019,2019,Coquimbo Unido,1.0,1.0,1467.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11538,S. Cabrera,1998.0,2019,identificador_original,22,2020,2020,Palestino,1.0,1.0,589.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11538,S. Cabrera,1998.0,2019,identificador_original,23,2021,2021,Palestino,1.0,1.0,561.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11538,S. Cabrera,1998.0,2019,identificador_original,24,2022,2022,Palestino,1.0,1.0,10.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11549,Carlos Zarama,1999.0,2020,identificador_original,21,2020,2020,Coquimbo Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11549,Carlos Zarama,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11549,Carlos Zarama,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11549,Carlos Zarama,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,2019,identificador_original,21,2019,2019,Coquimbo Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11554,Zaravko Ignacio Pavlov Hernández,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11562,J. Catejo,2000.0,2021,identificador_original,21,2021,2021,Curicó Unido,1.0,1.0,7.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11562,J. Catejo,2000.0,2021,identificador_original,22,2022,2022,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11562,J. Catejo,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11562,J. Catejo,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11565,B. Hernández,1999.0,2020,identificador_original,21,2020,2020,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11565,B. Hernández,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11565,B. Hernández,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11565,B. Hernández,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11566,K. Lara,1999.0,2020,identificador_original,21,2020,2020,Curicó Unido,1.0,1.0,286.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11566,K. Lara,1999.0,2020,identificador_original,22,2021,2021,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11566,K. Lara,1999.0,2020,identificador_original,23,2022,2022,Curicó Unido,1.0,1.0,171.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11566,K. Lara,1999.0,2020,identificador_original,24,2023,2023,Curicó Unido,1.0,1.0,530.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11579,Felipe Saavedra,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,San Luis de Quillota,1.0,1.0,715.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1430.0,False,minutos_positivos
+API-11579,Felipe Saavedra,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Universidad de Chile,1.0,1.0,270.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11579,Felipe Saavedra,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Curicó Unido,1.0,1.0,1102.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11579,Felipe Saavedra,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Deportes Iquique,1.0,1.0,1216.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11581,D. Urzúa,1997.0,2018,identificador_original,21,2018,2018,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11581,D. Urzúa,1997.0,2018,identificador_original,22,2019,2019,Curicó Unido,1.0,1.0,15.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11581,D. Urzúa,1997.0,2018,identificador_original,23,2020,2020,Curicó Unido,1.0,1.0,229.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11581,D. Urzúa,1997.0,2018,identificador_original,24,2021,2021,Curicó Unido,1.0,1.0,1458.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11583,M. Cavalleri,1998.0,2019,identificador_original,21,2019,2019,Curicó Unido,1.0,1.0,1428.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11583,M. Cavalleri,1998.0,2019,identificador_original,22,2020,2020,Curicó Unido,1.0,1.0,1317.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11583,M. Cavalleri,1998.0,2019,identificador_original,23,2021,2021,Palestino / Unión La Calera,2.0,2.0,326.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11583,M. Cavalleri,1998.0,2019,identificador_original,24,2022,2022,Unión La Calera,1.0,1.0,1549.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11584,G. Harding,2000.0,2021,identificador_original,21,2021,2021,Curicó Unido,1.0,1.0,401.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11584,G. Harding,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11584,G. Harding,2000.0,2021,identificador_original,23,2023,2023,Curicó Unido,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11584,G. Harding,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11585,C. Herrera,2000.0,2021,identificador_original,21,2021,2021,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11585,C. Herrera,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11585,C. Herrera,2000.0,2021,identificador_original,23,2023,2023,Curicó Unido,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11585,C. Herrera,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11587,M. Ormazábal,1998.0,2019,identificador_original,21,2019,2019,Curicó Unido,1.0,1.0,7.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11587,M. Ormazábal,1998.0,2019,identificador_original,22,2020,2020,Curicó Unido,1.0,1.0,316.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11587,M. Ormazábal,1998.0,2019,identificador_original,23,2021,2021,Curicó Unido,1.0,1.0,1620.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11587,M. Ormazábal,1998.0,2019,identificador_original,24,2022,2022,Curicó Unido,1.0,1.0,292.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11592,M. Bórquez,1998.0,2019,identificador_original,21,2019,2019,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11592,M. Bórquez,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11592,M. Bórquez,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11592,M. Bórquez,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11596,Ignacio Nicolás Ayala Rojas,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,395.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11596,Ignacio Nicolás Ayala Rojas,1997.0,2018,identificador_original,22,2019,2019,Palestino,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11596,Ignacio Nicolás Ayala Rojas,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11596,Ignacio Nicolás Ayala Rojas,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11597,N. Díaz,1999.0,2020,identificador_original,21,2020,2020,Palestino,1.0,1.0,360.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11597,N. Díaz,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11597,N. Díaz,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11597,N. Díaz,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11602,Jorge Araya,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Colo-Colo,1.0,1.0,237.0,8.0,candidato_unico_nombre_anio,minutos_positivos,474.0,False,minutos_positivos
+API-11602,Jorge Araya,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Colo-Colo,1.0,1.0,22.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11602,Jorge Araya,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Palestino,1.0,1.0,192.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11602,Jorge Araya,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Palestino,1.0,1.0,479.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11611,D. Oyarzún,1999.0,2020,identificador_original,21,2020,2020,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11611,D. Oyarzún,1999.0,2020,identificador_original,22,2021,2021,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11611,D. Oyarzún,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11611,D. Oyarzún,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11614,Brayan Véjar,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Colo-Colo,1.0,1.0,941.0,16.0,candidato_unico_nombre_anio,minutos_positivos,941.0,False,minutos_positivos
+API-11614,Brayan Véjar,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Colo-Colo,1.0,1.0,103.0,2.0,candidato_unico_nombre_anio,minutos_positivos,206.0,False,minutos_positivos
+API-11614,Brayan Véjar,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Colo-Colo,1.0,1.0,654.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11614,Brayan Véjar,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Palestino,1.0,1.0,1992.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11615,Fabián Ahumada,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Palestino,1.0,1.0,435.0,7.0,candidato_unico_nombre_anio,minutos_positivos,870.0,False,minutos_positivos
+API-11615,Fabián Ahumada,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Palestino,1.0,1.0,97.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11615,Fabián Ahumada,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Palestino,1.0,1.0,958.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11615,Fabián Ahumada,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Palestino,1.0,1.0,261.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11620,R. Paredes,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11620,R. Paredes,1997.0,2018,identificador_original,22,2019,2019,Palestino,1.0,1.0,157.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11620,R. Paredes,1997.0,2018,identificador_original,23,2020,2020,D. La Serena,1.0,1.0,1306.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11620,R. Paredes,1997.0,2018,identificador_original,24,2021,2021,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11623,Renato Tarifeño,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Universidad de Concepción,1.0,1.0,67.0,3.0,candidato_unico_nombre_anio,minutos_positivos,134.0,False,minutos_positivos
+API-11623,Renato Tarifeño,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,A. Italiano,1.0,1.0,745.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11623,Renato Tarifeño,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Palestino,1.0,1.0,462.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11623,Renato Tarifeño,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Palestino,1.0,1.0,926.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11625,Nicolás Zedán,2000.0,2021,identificador_original,21,2021,2021,Palestino,1.0,1.0,178.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11625,Nicolás Zedán,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11625,Nicolás Zedán,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11625,Nicolás Zedán,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11627,C. Moreno,1998.0,2019,identificador_original,21,2019,2019,Everton de Vina,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11627,C. Moreno,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11627,C. Moreno,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11627,C. Moreno,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11630,A. Ibacache,1999.0,2020,identificador_original,21,2020,2020,Curicó Unido,1.0,1.0,1674.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11630,A. Ibacache,1999.0,2020,identificador_original,22,2021,2021,Everton de Vina,1.0,1.0,1395.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11630,A. Ibacache,1999.0,2020,identificador_original,23,2022,2022,Everton de Vina,1.0,1.0,1364.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11630,A. Ibacache,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11631,J. López,1999.0,2020,identificador_original,21,2020,2020,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11631,J. López,1999.0,2020,identificador_original,22,2021,2021,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11631,J. López,1999.0,2020,identificador_original,23,2022,2022,Everton de Vina,1.0,1.0,118.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11631,J. López,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11632,Camilo Rodríguez,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Everton,1.0,1.0,1798.0,21.0,candidato_unico_nombre_anio,minutos_positivos,1798.0,False,minutos_positivos
+API-11632,Camilo Rodríguez,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Everton,1.0,1.0,1283.0,15.0,candidato_unico_nombre_anio,minutos_positivos,2566.0,False,minutos_positivos
+API-11632,Camilo Rodríguez,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Everton de Vina,1.0,1.0,1746.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11632,Camilo Rodríguez,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Everton de Vina,1.0,1.0,1001.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11633,F. Saavedra,1997.0,2018,identificador_original,21,2018,2018,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11633,F. Saavedra,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11633,F. Saavedra,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11633,F. Saavedra,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11634,Bastián San Juan,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,O'Higgins,1.0,1.0,1029.0,15.0,candidato_unico_nombre_anio,minutos_positivos,1029.0,False,minutos_positivos
+API-11634,Bastián San Juan,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,O'Higgins,1.0,1.0,415.0,8.0,candidato_unico_nombre_anio,minutos_positivos,415.0,False,minutos_positivos
+API-11634,Bastián San Juan,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,O'Higgins,1.0,1.0,990.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1980.0,False,minutos_positivos
+API-11634,Bastián San Juan,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,O'Higgins,1.0,1.0,853.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11638,B. Berríos,1998.0,2019,identificador_original,21,2019,2019,Everton de Vina,1.0,1.0,495.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11638,B. Berríos,1998.0,2019,identificador_original,22,2020,2020,Everton de Vina,1.0,1.0,896.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11638,B. Berríos,1998.0,2019,identificador_original,23,2021,2021,Everton de Vina,1.0,1.0,1625.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11638,B. Berríos,1998.0,2019,identificador_original,24,2022,2022,Everton de Vina,1.0,1.0,1837.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11639,A. Concha,1999.0,2020,identificador_original,21,2020,2020,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11639,A. Concha,1999.0,2020,identificador_original,22,2021,2021,Everton de Vina,1.0,1.0,70.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11639,A. Concha,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11639,A. Concha,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11647,B. Rivera,1999.0,2020,identificador_original,21,2020,2020,Everton de Vina,1.0,1.0,1641.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11647,B. Rivera,1999.0,2020,identificador_original,22,2021,2021,Everton de Vina,1.0,1.0,510.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11647,B. Rivera,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11647,B. Rivera,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11648,P. Sánchez,1998.0,2019,identificador_original,21,2019,2019,Everton de Vina,1.0,1.0,329.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11648,P. Sánchez,1998.0,2019,identificador_original,22,2020,2020,Unión La Calera,1.0,1.0,287.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11648,P. Sánchez,1998.0,2019,identificador_original,23,2021,2021,Unión La Calera,1.0,1.0,680.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11648,P. Sánchez,1998.0,2019,identificador_original,24,2022,2022,Everton de Vina,1.0,1.0,741.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11652,M. Leiva,1999.0,2020,identificador_original,21,2020,2020,Everton de Vina,1.0,1.0,24.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11652,M. Leiva,1999.0,2020,identificador_original,22,2021,2021,Everton de Vina,1.0,1.0,506.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11652,M. Leiva,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11652,M. Leiva,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11656,B. Manosalva,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11656,B. Manosalva,1997.0,2018,identificador_original,22,2019,2019,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11656,B. Manosalva,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11656,B. Manosalva,1997.0,2018,identificador_original,24,2021,2021,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11657,Yerko Urra,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Huachipato,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-11657,Yerko Urra,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Huachipato,1.0,1.0,665.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11657,Yerko Urra,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Huachipato,1.0,1.0,1130.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11657,Yerko Urra,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Huachipato,1.0,1.0,900.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11659,N. Ramírez,1997.0,2018,identificador_original,21,2018,2018,Deportes Temuco,1.0,1.0,1260.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11659,N. Ramírez,1997.0,2018,identificador_original,22,2019,2019,Huachipato,1.0,1.0,1089.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11659,N. Ramírez,1997.0,2018,identificador_original,23,2020,2020,Huachipato,1.0,1.0,2610.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11659,N. Ramírez,1997.0,2018,identificador_original,24,2021,2021,Huachipato,1.0,1.0,2489.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11661,B. Solano,1999.0,2020,identificador_original,21,2020,2020,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11661,B. Solano,1999.0,2020,identificador_original,22,2021,2021,D. Melipilla,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11661,B. Solano,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11661,B. Solano,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11662,I. Tapia,1999.0,2020,identificador_original,21,2020,2020,Huachipato,1.0,1.0,2471.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11662,I. Tapia,1999.0,2020,identificador_original,22,2021,2021,Huachipato,1.0,1.0,2483.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11662,I. Tapia,1999.0,2020,identificador_original,23,2022,2022,Universidad de Chile,1.0,1.0,1710.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11662,I. Tapia,1999.0,2020,identificador_original,24,2023,2023,Universidad de Chile,1.0,1.0,551.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11664,N. Baeza,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,1385.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11664,N. Baeza,1997.0,2018,identificador_original,22,2019,2019,Huachipato,1.0,1.0,1891.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11664,N. Baeza,1997.0,2018,identificador_original,23,2020,2020,D. La Serena / Huachipato,2.0,2.0,2278.0,34.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11664,N. Baeza,1997.0,2018,identificador_original,24,2021,2021,Huachipato,1.0,1.0,965.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11665,José Bizama,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Huachipato,1.0,1.0,940.0,14.0,candidato_unico_nombre_anio,minutos_positivos,940.0,False,minutos_positivos
+API-11665,José Bizama,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Huachipato,1.0,1.0,1920.0,24.0,candidato_unico_nombre_anio,minutos_positivos,1920.0,False,minutos_positivos
+API-11665,José Bizama,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Huachipato,1.0,1.0,1242.0,14.0,candidato_unico_nombre_anio,minutos_positivos,2484.0,False,minutos_positivos
+API-11665,José Bizama,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Huachipato,1.0,1.0,2192.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11669,B. Palmezano,2000.0,2021,identificador_original,21,2021,2021,Huachipato,1.0,1.0,1513.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11669,B. Palmezano,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11669,B. Palmezano,2000.0,2021,identificador_original,23,2023,2023,Huachipato,1.0,1.0,1467.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11669,B. Palmezano,2000.0,2021,identificador_original,24,2024,2024,Huachipato,1.0,1.0,852.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11670,Leonardo Povea,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Huachipato,1.0,1.0,976.0,16.0,candidato_unico_nombre_anio,minutos_positivos,976.0,False,minutos_positivos
+API-11670,Leonardo Povea,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Huachipato,1.0,1.0,1776.0,25.0,candidato_unico_nombre_anio,minutos_positivos,1776.0,False,minutos_positivos
+API-11670,Leonardo Povea,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Huachipato,1.0,1.0,426.0,10.0,candidato_unico_nombre_anio,minutos_positivos,852.0,False,minutos_positivos
+API-11670,Leonardo Povea,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Huachipato,1.0,1.0,576.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11672,M. Rodríguez,2000.0,2021,identificador_original,21,2021,2021,Huachipato,1.0,1.0,933.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11672,M. Rodríguez,2000.0,2021,identificador_original,22,2022,2022,Huachipato,1.0,1.0,1021.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11672,M. Rodríguez,2000.0,2021,identificador_original,23,2023,2023,Huachipato,1.0,1.0,2001.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11672,M. Rodríguez,2000.0,2021,identificador_original,24,2024,2024,Huachipato,1.0,1.0,1273.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11673,Ramón Sáez Navarro,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Huachipato,1.0,1.0,45.0,1.0,candidato_unico_nombre_anio,minutos_positivos,90.0,False,minutos_positivos
+API-11673,Ramón Sáez Navarro,1996.0,2017,candidato_unico_nombre_anio,22,2018,,,,,,,,sin_registro,,False,sin_registro
+API-11673,Ramón Sáez Navarro,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Huachipato,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11673,Ramón Sáez Navarro,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11675,J. Altamirano,1999.0,2020,identificador_original,21,2020,2020,Huachipato,1.0,1.0,1471.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11675,J. Altamirano,1999.0,2020,identificador_original,22,2021,2021,Huachipato,1.0,1.0,1076.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11675,J. Altamirano,1999.0,2020,identificador_original,23,2022,2022,Huachipato,1.0,1.0,2094.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11675,J. Altamirano,1999.0,2020,identificador_original,24,2023,2023,Huachipato,1.0,1.0,1601.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11677,Joaquín Verdugo,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Huachipato,1.0,1.0,173.0,8.0,candidato_unico_nombre_anio,minutos_positivos,346.0,False,minutos_positivos
+API-11677,Joaquín Verdugo,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Huachipato,1.0,1.0,916.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11677,Joaquín Verdugo,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Huachipato,1.0,1.0,306.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11677,Joaquín Verdugo,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Huachipato,1.0,1.0,667.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11679,Kevin Alexander Baeza Martínez,1998.0,2019,identificador_original,21,2019,2019,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11679,Kevin Alexander Baeza Martínez,1998.0,2019,identificador_original,22,2020,2020,Huachipato,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11679,Kevin Alexander Baeza Martínez,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11679,Kevin Alexander Baeza Martínez,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11680,F. Barrientos,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,486.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11680,F. Barrientos,1997.0,2018,identificador_original,22,2019,2019,Huachipato,1.0,1.0,1167.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11680,F. Barrientos,1997.0,2018,identificador_original,23,2020,2020,D. La Serena,1.0,1.0,1531.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11680,F. Barrientos,1997.0,2018,identificador_original,24,2021,2021,Curicó Unido,1.0,1.0,513.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11683,D. Pérez,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11683,D. Pérez,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11683,D. Pérez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11683,D. Pérez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11685,Nicolás Benjamín Silva Gómez,1999.0,2020,identificador_original,21,2020,2020,Huachipato,1.0,1.0,49.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11685,Nicolás Benjamín Silva Gómez,1999.0,2020,identificador_original,22,2021,2021,Huachipato,1.0,1.0,160.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11685,Nicolás Benjamín Silva Gómez,1999.0,2020,identificador_original,23,2022,2022,Huachipato,1.0,1.0,54.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11685,Nicolás Benjamín Silva Gómez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11688,Maximiliano Mori Calderón,1997.0,2018,identificador_original,21,2018,2018,Deportes Iquique,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11688,Maximiliano Mori Calderón,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11688,Maximiliano Mori Calderón,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11688,Maximiliano Mori Calderón,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11695,A. Hidalgo,1998.0,2019,identificador_original,21,2019,2019,Deportes Iquique,1.0,1.0,191.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11695,A. Hidalgo,1998.0,2019,identificador_original,22,2020,2020,Deportes Iquique,1.0,1.0,336.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11695,A. Hidalgo,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11695,A. Hidalgo,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11697,Alan Moreno,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Deportes Iquique,1.0,1.0,908.0,15.0,candidato_unico_nombre_anio,minutos_positivos,908.0,False,minutos_positivos
+API-11697,Alan Moreno,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Deportes Iquique,1.0,1.0,624.0,8.0,candidato_unico_nombre_anio,minutos_positivos,1248.0,False,minutos_positivos
+API-11697,Alan Moreno,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Deportes Iquique,1.0,1.0,767.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11697,Alan Moreno,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Deportes Iquique,1.0,1.0,312.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11702,D. Fernández,1998.0,2019,identificador_original,21,2019,2019,Deportes Iquique,1.0,1.0,1116.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11702,D. Fernández,1998.0,2019,identificador_original,22,2020,2020,Deportes Iquique,1.0,1.0,1273.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11702,D. Fernández,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11702,D. Fernández,1998.0,2019,identificador_original,24,2022,2022,O'Higgins,1.0,1.0,1166.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11709,Johan Alejandro Castillo Aracena,1999.0,2020,identificador_original,21,2020,2020,Deportes Iquique,1.0,1.0,147.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11709,Johan Alejandro Castillo Aracena,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11709,Johan Alejandro Castillo Aracena,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11709,Johan Alejandro Castillo Aracena,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11711,Misael Cubillos,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Deportes Iquique,1.0,1.0,420.0,11.0,candidato_unico_nombre_anio,minutos_positivos,840.0,False,minutos_positivos
+API-11711,Misael Cubillos,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Deportes Iquique,1.0,1.0,55.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11711,Misael Cubillos,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Deportes Iquique,1.0,1.0,1008.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11711,Misael Cubillos,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Deportes Iquique,1.0,1.0,325.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11713,M. Fuentes,1998.0,2019,identificador_original,21,2019,2019,Deportes Iquique,1.0,1.0,635.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11713,M. Fuentes,1998.0,2019,identificador_original,22,2020,2020,Deportes Iquique,1.0,1.0,1054.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11713,M. Fuentes,1998.0,2019,identificador_original,23,2021,2021,A. Italiano,1.0,1.0,1925.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11713,M. Fuentes,1998.0,2019,identificador_original,24,2022,2022,A. Italiano,1.0,1.0,1631.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11722,Pablo Benitez,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Universidad de Concepción,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-11722,Pablo Benitez,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11722,Pablo Benitez,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11722,Pablo Benitez,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11727,C. Navarrete,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,541.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11727,C. Navarrete,1998.0,2019,identificador_original,22,2020,2020,Universidad de Concepción,1.0,1.0,131.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11727,C. Navarrete,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11727,C. Navarrete,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11728,Nicolás Orellana,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Everton,1.0,1.0,1405.0,21.0,candidato_unico_nombre_anio,minutos_positivos,1405.0,False,minutos_positivos
+API-11728,Nicolás Orellana,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Colo-Colo,1.0,1.0,232.0,7.0,candidato_unico_nombre_anio,minutos_positivos,464.0,False,minutos_positivos
+API-11728,Nicolás Orellana,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Colo-Colo / Universidad de Concepción,2.0,2.0,502.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11728,Nicolás Orellana,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Universidad de Concepción,1.0,1.0,1502.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11730,V. Retamal,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,698.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11730,V. Retamal,1998.0,2019,identificador_original,22,2020,2020,Santiago Wanderers,1.0,1.0,1973.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11730,V. Retamal,1998.0,2019,identificador_original,23,2021,2021,Santiago Wanderers,1.0,1.0,614.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11730,V. Retamal,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11737,L. Díaz,1999.0,2020,identificador_original,21,2020,2020,Universidad de Concepción,1.0,1.0,2861.0,33.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11737,L. Díaz,1999.0,2020,identificador_original,22,2021,2021,D. La Serena,1.0,1.0,1303.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11737,L. Díaz,1999.0,2020,identificador_original,23,2022,2022,D. La Serena,1.0,1.0,1584.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11737,L. Díaz,1999.0,2020,identificador_original,24,2023,2023,Huachipato / Unión La Calera,2.0,1.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11745,N. Muñoz,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11745,N. Muñoz,1998.0,2019,identificador_original,22,2020,2020,Universidad de Concepción,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11745,N. Muñoz,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11745,N. Muñoz,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11747,W. Ponce,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,179.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11747,W. Ponce,1998.0,2019,identificador_original,22,2020,2020,D. La Serena,1.0,1.0,472.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11747,W. Ponce,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11747,W. Ponce,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11748,A. Ramírez,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11748,A. Ramírez,1998.0,2019,identificador_original,22,2020,2020,Universidad de Concepción,1.0,1.0,401.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11748,A. Ramírez,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11748,A. Ramírez,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11749,L. Riveros,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,21.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11749,L. Riveros,1998.0,2019,identificador_original,22,2020,2020,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11749,L. Riveros,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11749,L. Riveros,1998.0,2019,identificador_original,24,2022,2022,A. Italiano,1.0,1.0,1712.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11751,G. Vadalá,1997.0,2018,identificador_original,21,2018,2018,Universidad de Concepción,1.0,1.0,348.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11751,G. Vadalá,1997.0,2018,identificador_original,22,2019,2019,Universidad de Concepción,1.0,1.0,416.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11751,G. Vadalá,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11751,G. Vadalá,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11752,N. Araya,1999.0,2020,identificador_original,21,2020,2020,Antofagasta,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11752,N. Araya,1999.0,2020,identificador_original,22,2021,2021,Antofagasta,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11752,N. Araya,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11752,N. Araya,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11767,M. Collao,1998.0,2019,identificador_original,21,2019,2019,Antofagasta,1.0,1.0,1140.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11767,M. Collao,1998.0,2019,identificador_original,22,2020,2020,Antofagasta,1.0,1.0,2305.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11767,M. Collao,1998.0,2019,identificador_original,23,2021,2021,Antofagasta,1.0,1.0,1993.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11767,M. Collao,1998.0,2019,identificador_original,24,2022,2022,Antofagasta,1.0,1.0,906.0,18.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11769,Óscar Ignacio Hernández,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Unión Española,1.0,1.0,806.0,15.0,candidato_unico_nombre_anio,minutos_positivos,806.0,False,minutos_positivos
+API-11769,Óscar Ignacio Hernández,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Unión Española,1.0,1.0,1642.0,26.0,candidato_unico_nombre_anio,minutos_positivos,1642.0,False,minutos_positivos
+API-11769,Óscar Ignacio Hernández,1994.0,2015,candidato_unico_nombre_anio,23,2017,,,,,,,,sin_registro,,False,sin_registro
+API-11769,Óscar Ignacio Hernández,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Antofagasta,1.0,1.0,340.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11771,B. Nieto,1998.0,2019,identificador_original,21,2019,2019,Antofagasta,1.0,1.0,885.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11771,B. Nieto,1998.0,2019,identificador_original,22,2020,2020,Antofagasta,1.0,1.0,2050.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11771,B. Nieto,1998.0,2019,identificador_original,23,2021,2021,Antofagasta,1.0,1.0,1753.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11771,B. Nieto,1998.0,2019,identificador_original,24,2022,2022,Antofagasta,1.0,1.0,2154.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11774,G. Sarria,1999.0,2020,identificador_original,21,2020,2020,Antofagasta,1.0,1.0,29.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11774,G. Sarria,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11774,G. Sarria,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11774,G. Sarria,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11778,J. Flores,1997.0,2018,identificador_original,21,2018,2018,Antofagasta,1.0,1.0,838.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11778,J. Flores,1997.0,2018,identificador_original,22,2019,2019,Antofagasta,1.0,1.0,1574.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11778,J. Flores,1997.0,2018,identificador_original,23,2020,2020,Antofagasta,1.0,1.0,2421.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11778,J. Flores,1997.0,2018,identificador_original,24,2021,2021,Antofagasta,1.0,1.0,1674.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11780,C. Gutiérrez,2000.0,2021,identificador_original,21,2021,2021,Antofagasta,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11780,C. Gutiérrez,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11780,C. Gutiérrez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11780,C. Gutiérrez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11784,A. Yáñez,1999.0,2020,identificador_original,21,2020,2020,Cobresal,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11784,A. Yáñez,1999.0,2020,identificador_original,22,2021,2021,Cobresal,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11784,A. Yáñez,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11784,A. Yáñez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11787,P. Cárdenas,2000.0,2021,identificador_original,21,2021,2021,Cobresal,1.0,1.0,2111.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11787,P. Cárdenas,2000.0,2021,identificador_original,22,2022,2022,Cobresal,1.0,1.0,291.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11787,P. Cárdenas,2000.0,2021,identificador_original,23,2023,2023,Cobresal,1.0,1.0,382.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11787,P. Cárdenas,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11792,M. Guzmán,2000.0,2021,identificador_original,21,2021,2021,Cobresal,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11792,M. Guzmán,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11792,M. Guzmán,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11792,M. Guzmán,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11793,C. Mesías,1998.0,2019,identificador_original,21,2019,2019,Cobresal,1.0,1.0,460.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11793,C. Mesías,1998.0,2019,identificador_original,22,2020,2020,Cobresal,1.0,1.0,850.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11793,C. Mesías,1998.0,2019,identificador_original,23,2021,2021,Cobresal,1.0,1.0,1654.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11793,C. Mesías,1998.0,2019,identificador_original,24,2022,2022,Cobresal,1.0,1.0,1712.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11794,L. Vergara,2000.0,2021,identificador_original,21,2021,2021,Cobresal,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11794,L. Vergara,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11794,L. Vergara,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11794,L. Vergara,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11800,M. Paredes,2000.0,2021,identificador_original,21,2021,2021,Cobresal,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11800,M. Paredes,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11800,M. Paredes,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11800,M. Paredes,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11801,Israel Poblete,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Cobresal,1.0,1.0,1733.0,26.0,candidato_unico_nombre_anio,minutos_positivos,1733.0,False,minutos_positivos
+API-11801,Israel Poblete,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Unión Española,1.0,1.0,694.0,14.0,candidato_unico_nombre_anio,minutos_positivos,1388.0,False,minutos_positivos
+API-11801,Israel Poblete,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Unión Española,1.0,1.0,1341.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11801,Israel Poblete,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Cobresal,1.0,1.0,1490.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11802,L. Portilla,1999.0,2020,identificador_original,21,2020,2020,Cobresal,1.0,1.0,17.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11802,L. Portilla,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11802,L. Portilla,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11802,L. Portilla,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11803,Flavio Rojas,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Cobresal,1.0,1.0,704.0,9.0,candidato_unico_nombre_anio,minutos_positivos,704.0,False,minutos_positivos
+API-11803,Flavio Rojas,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Cobresal,1.0,1.0,932.0,12.0,candidato_unico_nombre_anio,minutos_positivos,932.0,False,minutos_positivos
+API-11803,Flavio Rojas,1994.0,2015,candidato_unico_nombre_anio,23,2017,,,,,,,,sin_registro,,False,sin_registro
+API-11803,Flavio Rojas,1994.0,2015,candidato_unico_nombre_anio,24,2018,,,,,,,,sin_registro,,False,sin_registro
+API-11804,John Santander,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Huachipato,1.0,1.0,438.0,9.0,candidato_unico_nombre_anio,minutos_positivos,438.0,False,minutos_positivos
+API-11804,John Santander,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,San Luis de Quillota,1.0,1.0,716.0,13.0,candidato_unico_nombre_anio,minutos_positivos,716.0,False,minutos_positivos
+API-11804,John Santander,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Deportes Temuco,1.0,1.0,335.0,7.0,candidato_unico_nombre_anio,minutos_positivos,670.0,False,minutos_positivos
+API-11804,John Santander,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Deportes Temuco,1.0,1.0,313.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11807,Ronaldo Ignacio Abarca Toloza,1998.0,2019,identificador_original,21,2019,2019,Cobresal,1.0,1.0,26.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11807,Ronaldo Ignacio Abarca Toloza,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11807,Ronaldo Ignacio Abarca Toloza,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11807,Ronaldo Ignacio Abarca Toloza,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11811,M. Filla,1998.0,2019,identificador_original,21,2019,2019,Cobresal,1.0,1.0,640.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11811,M. Filla,1998.0,2019,identificador_original,22,2020,2020,Cobresal,1.0,1.0,666.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11811,M. Filla,1998.0,2019,identificador_original,23,2021,2021,Cobresal,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11811,M. Filla,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11820,L. Alarcón,2000.0,2021,identificador_original,21,2021,2021,D. La Serena / Universidad de Chile,2.0,2.0,828.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11820,L. Alarcón,2000.0,2021,identificador_original,22,2022,2022,D. La Serena,1.0,1.0,2028.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11820,L. Alarcón,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11820,L. Alarcón,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11828,Rodrigo Echeverría,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Everton,1.0,1.0,2319.0,28.0,candidato_unico_nombre_anio,minutos_positivos,2319.0,False,minutos_positivos
+API-11828,Rodrigo Echeverría,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Universidad de Chile,1.0,1.0,353.0,7.0,candidato_unico_nombre_anio,minutos_positivos,706.0,False,minutos_positivos
+API-11828,Rodrigo Echeverría,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Universidad de Chile,1.0,1.0,1614.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11828,Rodrigo Echeverría,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Universidad de Chile,1.0,1.0,1057.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11830,Y. Leiva,1998.0,2019,identificador_original,21,2019,2019,Universidad de Chile / Unión La Calera,2.0,2.0,481.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11830,Y. Leiva,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11830,Y. Leiva,1998.0,2019,identificador_original,23,2021,2021,Curicó Unido,1.0,1.0,1938.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11830,Y. Leiva,1998.0,2019,identificador_original,24,2022,2022,Curicó Unido,1.0,1.0,2396.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11831,C. Moya,1998.0,2019,identificador_original,21,2019,2019,Universidad de Chile,1.0,1.0,883.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11831,C. Moya,1998.0,2019,identificador_original,22,2020,2020,Universidad de Chile,1.0,1.0,1997.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11831,C. Moya,1998.0,2019,identificador_original,23,2021,2021,Universidad de Chile,1.0,1.0,914.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11831,C. Moya,1998.0,2019,identificador_original,24,2022,2022,O'Higgins / Universidad de Chile,2.0,2.0,1299.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11835,I. Rozas,1998.0,2019,identificador_original,21,2019,2019,Universidad de Chile,1.0,1.0,29.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11835,I. Rozas,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11835,I. Rozas,1998.0,2019,identificador_original,23,2021,2021,O'Higgins,1.0,1.0,852.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11835,I. Rozas,1998.0,2019,identificador_original,24,2022,2022,Nublense,1.0,1.0,987.0,22.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11839,N. Guerra,1999.0,2020,identificador_original,21,2020,2020,Universidad de Chile,1.0,1.0,1172.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11839,N. Guerra,1999.0,2020,identificador_original,22,2021,2021,Nublense,1.0,1.0,2565.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11839,N. Guerra,1999.0,2020,identificador_original,23,2022,2022,Nublense,1.0,1.0,1654.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11839,N. Guerra,1999.0,2020,identificador_original,24,2023,2023,Universidad de Chile,1.0,1.0,1822.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11842,C. Fuentes,1999.0,2020,identificador_original,21,2020,2020,Santiago Wanderers,1.0,1.0,189.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11842,C. Fuentes,1999.0,2020,identificador_original,22,2021,2021,Santiago Wanderers,1.0,1.0,360.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11842,C. Fuentes,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11842,C. Fuentes,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11846,F. Alvarado,1999.0,2020,identificador_original,21,2020,2020,Santiago Wanderers,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11846,F. Alvarado,1999.0,2020,identificador_original,22,2021,2021,Santiago Wanderers,1.0,1.0,1705.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11846,F. Alvarado,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11846,F. Alvarado,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11849,Luis García,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Santiago Wanderers,1.0,1.0,1015.0,15.0,candidato_unico_nombre_anio,minutos_positivos,2030.0,False,minutos_positivos
+API-11849,Luis García,1996.0,2017,candidato_unico_nombre_anio,22,2018,,,,,,,,sin_registro,,False,sin_registro
+API-11849,Luis García,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11849,Luis García,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Santiago Wanderers,1.0,1.0,1983.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11856,Matías Fernández,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Santiago Wanderers,1.0,1.0,1279.0,22.0,candidato_unico_nombre_anio,minutos_positivos,1279.0,False,minutos_positivos
+API-11856,Matías Fernández,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Santiago Wanderers,1.0,1.0,352.0,11.0,candidato_unico_nombre_anio,minutos_positivos,704.0,False,minutos_positivos
+API-11856,Matías Fernández,1995.0,2016,candidato_unico_nombre_anio,23,2018,,,,,,,,sin_registro,,False,sin_registro
+API-11856,Matías Fernández,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11857,M. Marín,1999.0,2020,identificador_original,21,2020,2020,Santiago Wanderers,1.0,1.0,450.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11857,M. Marín,1999.0,2020,identificador_original,22,2021,2021,Santiago Wanderers,1.0,1.0,2014.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11857,M. Marín,1999.0,2020,identificador_original,23,2022,2022,O'Higgins,1.0,1.0,1524.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11857,M. Marín,1999.0,2020,identificador_original,24,2023,2023,O'Higgins,1.0,1.0,1278.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11862,V. Espinoza,1999.0,2020,identificador_original,21,2020,2020,Santiago Wanderers,1.0,1.0,28.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11862,V. Espinoza,1999.0,2020,identificador_original,22,2021,2021,Santiago Wanderers,1.0,1.0,1264.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11862,V. Espinoza,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11862,V. Espinoza,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11863,W. Gama,2000.0,2021,identificador_original,21,2021,2021,Santiago Wanderers,1.0,1.0,387.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11863,W. Gama,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11863,W. Gama,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11863,W. Gama,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-11866,G. Rojas,1999.0,2020,identificador_original,21,2020,2020,Santiago Wanderers,1.0,1.0,368.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11866,G. Rojas,1999.0,2020,identificador_original,22,2021,2021,Santiago Wanderers,1.0,1.0,684.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11866,G. Rojas,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11866,G. Rojas,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11867,Juan Carlos Soto,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Santiago Wanderers,1.0,1.0,217.0,3.0,candidato_unico_nombre_anio,minutos_positivos,217.0,False,minutos_positivos
+API-11867,Juan Carlos Soto,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Santiago Wanderers,1.0,1.0,1077.0,16.0,candidato_unico_nombre_anio,minutos_positivos,1077.0,False,minutos_positivos
+API-11867,Juan Carlos Soto,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Santiago Wanderers,1.0,1.0,161.0,3.0,candidato_unico_nombre_anio,minutos_positivos,322.0,False,minutos_positivos
+API-11867,Juan Carlos Soto,1994.0,2015,candidato_unico_nombre_anio,24,2018,,,,,,,,sin_registro,,False,sin_registro
+API-11911,Mario Briceño,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Antofagasta,1.0,1.0,661.0,9.0,candidato_unico_nombre_anio,minutos_positivos,1322.0,False,minutos_positivos
+API-11911,Mario Briceño,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Curicó Unido,1.0,1.0,149.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11911,Mario Briceño,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11911,Mario Briceño,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-11912,Hardy Cavero,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Colo-Colo,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-11912,Hardy Cavero,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Antofagasta,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11912,Hardy Cavero,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11912,Hardy Cavero,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Universidad de Concepción,1.0,1.0,841.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-11917,B. Saavedra,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11917,B. Saavedra,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-11917,B. Saavedra,1997.0,2018,identificador_original,23,2020,2020,Coquimbo Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-11917,B. Saavedra,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11983,Luciano Giuliano Erler Daza,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11983,Luciano Giuliano Erler Daza,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11983,Luciano Giuliano Erler Daza,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11983,Luciano Giuliano Erler Daza,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11995,M. Vega,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11995,M. Vega,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11995,M. Vega,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11995,M. Vega,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-11998,D. Bustamante,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-11998,D. Bustamante,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-11998,D. Bustamante,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-11998,D. Bustamante,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-12003,M. Guerrero,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,609.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12003,M. Guerrero,2000.0,2021,identificador_original,22,2022,2022,D. La Serena,1.0,1.0,1111.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12003,M. Guerrero,2000.0,2021,identificador_original,23,2023,2023,Universidad de Chile,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-12003,M. Guerrero,2000.0,2021,identificador_original,24,2024,2024,Universidad de Chile,1.0,1.0,2239.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12004,Kevin Medel,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Everton,1.0,1.0,366.0,8.0,candidato_unico_nombre_anio,minutos_positivos,732.0,False,minutos_positivos
+API-12004,Kevin Medel,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Everton de Vina,1.0,1.0,877.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12004,Kevin Medel,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12004,Kevin Medel,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,D. La Serena,1.0,1.0,1419.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12010,A. Rizzoli,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,421.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12010,A. Rizzoli,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-12010,A. Rizzoli,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-12010,A. Rizzoli,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-12018,V. Duran,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,1.0,1937.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12018,V. Duran,1999.0,2020,identificador_original,22,2021,2021,D. La Serena,1.0,1.0,1127.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12018,V. Duran,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-12018,V. Duran,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-12021,Fabián Hormazábal,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,O'Higgins,1.0,1.0,559.0,9.0,candidato_unico_nombre_anio,minutos_positivos,1118.0,False,minutos_positivos
+API-12021,Fabián Hormazábal,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,O'Higgins,1.0,1.0,94.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12021,Fabián Hormazábal,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12021,Fabián Hormazábal,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,D. La Serena,1.0,1.0,1380.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12022,D. Pinto,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-12022,D. Pinto,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-12022,D. Pinto,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-12022,D. Pinto,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-12068,Guillermo Díaz Ayala,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,San Luis de Quillota,1.0,1.0,366.0,5.0,candidato_unico_nombre_anio,minutos_positivos,366.0,False,minutos_positivos
+API-12068,Guillermo Díaz Ayala,1994.0,2015,candidato_unico_nombre_anio,22,2016,,,,,,,,sin_registro,,False,sin_registro
+API-12068,Guillermo Díaz Ayala,1994.0,2015,candidato_unico_nombre_anio,23,2017,,,,,,,,sin_registro,,False,sin_registro
+API-12068,Guillermo Díaz Ayala,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Deportes Temuco,1.0,1.0,419.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12076,Joaquín Aros,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Deportes Temuco,1.0,1.0,90.0,1.0,candidato_unico_nombre_anio,minutos_positivos,180.0,False,minutos_positivos
+API-12076,Joaquín Aros,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Deportes Temuco,1.0,1.0,660.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12076,Joaquín Aros,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12076,Joaquín Aros,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12078,Sebastián Díaz Aracena,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Deportes Temuco,1.0,1.0,492.0,10.0,candidato_unico_nombre_anio,minutos_positivos,984.0,False,minutos_positivos
+API-12078,Sebastián Díaz Aracena,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,A. Italiano,1.0,1.0,648.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12078,Sebastián Díaz Aracena,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12078,Sebastián Díaz Aracena,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12109,Fernando Cornejo,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Unión Española,1.0,1.0,1633.0,20.0,candidato_unico_nombre_anio,minutos_positivos,1633.0,False,minutos_positivos
+API-12109,Fernando Cornejo,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Unión Española,1.0,1.0,136.0,3.0,candidato_unico_nombre_anio,minutos_positivos,136.0,False,minutos_positivos
+API-12109,Fernando Cornejo,1994.0,2015,candidato_unico_nombre_anio,23,2017,,,,,,,,sin_registro,,False,sin_registro
+API-12109,Fernando Cornejo,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,Unión Española,1.0,1.0,50.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12130,A. Souper,1999.0,2020,identificador_original,21,2020,2020,Antofagasta,1.0,1.0,1016.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12130,A. Souper,1999.0,2020,identificador_original,22,2021,2021,Antofagasta,1.0,1.0,225.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12130,A. Souper,1999.0,2020,identificador_original,23,2022,2022,Antofagasta,1.0,1.0,323.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12130,A. Souper,1999.0,2020,identificador_original,24,2023,2023,Magallanes,1.0,1.0,187.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12141,A. Castillo,1998.0,2019,identificador_original,21,2019,2019,Huachipato,1.0,1.0,270.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12141,A. Castillo,1998.0,2019,identificador_original,22,2020,2020,Huachipato,1.0,1.0,599.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12141,A. Castillo,1998.0,2019,identificador_original,23,2021,2021,Huachipato,1.0,1.0,783.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12141,A. Castillo,1998.0,2019,identificador_original,24,2022,2022,Huachipato,1.0,1.0,1092.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12210,Jorge Faúndez,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Audax Italiano,1.0,1.0,770.0,12.0,candidato_unico_nombre_anio,minutos_positivos,1540.0,False,minutos_positivos
+API-12210,Jorge Faúndez,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,A. Italiano,1.0,1.0,156.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12210,Jorge Faúndez,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12210,Jorge Faúndez,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12222,Kevin Hidalgo,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Huachipato,1.0,1.0,1150.0,21.0,candidato_unico_nombre_anio,minutos_positivos,1150.0,False,minutos_positivos
+API-12222,Kevin Hidalgo,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Huachipato,1.0,1.0,97.0,3.0,candidato_unico_nombre_anio,minutos_positivos,194.0,False,minutos_positivos
+API-12222,Kevin Hidalgo,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Huachipato,1.0,1.0,180.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12222,Kevin Hidalgo,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12225,W. Martínez,2000.0,2021,identificador_original,21,2021,2021,Nublense,1.0,1.0,263.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12225,W. Martínez,2000.0,2021,identificador_original,22,2022,2022,Nublense,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-12225,W. Martínez,2000.0,2021,identificador_original,23,2023,2023,Nublense,1.0,1.0,15.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12225,W. Martínez,2000.0,2021,identificador_original,24,2024,2024,Nublense,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-12237,Martín Molini,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Huachipato,1.0,1.0,94.0,4.0,candidato_unico_nombre_anio,minutos_positivos,94.0,False,minutos_positivos
+API-12237,Martín Molini,1995.0,2016,candidato_unico_nombre_anio,22,2017,,,,,,,,sin_registro,,False,sin_registro
+API-12237,Martín Molini,1995.0,2016,candidato_unico_nombre_anio,23,2018,,,,,,,,sin_registro,,False,sin_registro
+API-12237,Martín Molini,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12299,Nelson Espinoza,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Universidad de Chile,1.0,1.0,270.0,3.0,candidato_unico_nombre_anio,minutos_positivos,270.0,False,minutos_positivos
+API-12299,Nelson Espinoza,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,San Luis de Quillota,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-12299,Nelson Espinoza,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,San Luis de Quillota,1.0,1.0,158.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12299,Nelson Espinoza,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12315,G. Jara,1998.0,2019,identificador_original,21,2019,2019,Magallanes,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-12315,G. Jara,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12315,G. Jara,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-12315,G. Jara,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-12334,N. Núñez,1999.0,2020,identificador_original,21,2020,2020,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-12334,N. Núñez,1999.0,2020,identificador_original,22,2021,2021,Curicó Unido,1.0,1.0,210.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12334,N. Núñez,1999.0,2020,identificador_original,23,2022,2022,Curicó Unido,1.0,1.0,28.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12334,N. Núñez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-12387,Ignacio Lara,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,San Luis de Quillota,1.0,1.0,566.0,10.0,candidato_unico_nombre_anio,minutos_positivos,1132.0,False,minutos_positivos
+API-12387,Ignacio Lara,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,San Luis de Quillota,1.0,1.0,1080.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12387,Ignacio Lara,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12387,Ignacio Lara,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12391,Weiner Alejandro Riascos Arboleda,1997.0,2018,identificador_original,21,2018,2018,San Luis de Quillota,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-12391,Weiner Alejandro Riascos Arboleda,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12391,Weiner Alejandro Riascos Arboleda,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12391,Weiner Alejandro Riascos Arboleda,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-12392,Gonzalo Rivas,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,San Luis de Quillota,1.0,1.0,756.0,12.0,candidato_unico_nombre_anio,minutos_positivos,756.0,False,minutos_positivos
+API-12392,Gonzalo Rivas,1995.0,2016,candidato_unico_nombre_anio,22,2017,,,,,,,,sin_registro,,False,sin_registro
+API-12392,Gonzalo Rivas,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,San Luis de Quillota,1.0,1.0,192.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12392,Gonzalo Rivas,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12400,Ronald Escobar,1997.0,2018,identificador_original,21,2018,2018,San Luis de Quillota,1.0,1.0,74.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-12400,Ronald Escobar,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-12400,Ronald Escobar,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-12400,Ronald Escobar,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-125667,J. Peña,2000.0,2021,identificador_original,21,2021,2021,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-125667,J. Peña,2000.0,2021,identificador_original,22,2022,2022,Everton de Vina,1.0,1.0,90.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125667,J. Peña,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-125667,J. Peña,2000.0,2021,identificador_original,24,2024,2024,Unión La Calera,1.0,1.0,990.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125810,M. González,2000.0,2021,identificador_original,21,2021,2021,O'Higgins,1.0,1.0,522.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125810,M. González,2000.0,2021,identificador_original,22,2022,2022,O'Higgins,1.0,1.0,1221.0,17.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125810,M. González,2000.0,2021,identificador_original,23,2023,2023,O'Higgins,1.0,1.0,1236.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125810,M. González,2000.0,2021,identificador_original,24,2024,2024,O'Higgins,1.0,1.0,2207.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-125847,Ángel Rafael Rojas Martínez,1997.0,2018,identificador_original,21,2018,2018,Colo-Colo,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-125847,Ángel Rafael Rojas Martínez,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-125847,Ángel Rafael Rojas Martínez,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-125847,Ángel Rafael Rojas Martínez,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-125890,Mario Antonio Oporto Hidalgo,1999.0,2020,identificador_original,21,2020,2020,Universidad de Concepción,1.0,1.0,0.0,1.0,identificador_original,cero_minutos,,False,cero_minutos
+API-125890,Mario Antonio Oporto Hidalgo,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-125890,Mario Antonio Oporto Hidalgo,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-125890,Mario Antonio Oporto Hidalgo,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-127421,Diego Leonardo Soto Berríos,1999.0,2020,identificador_original,21,2020,2020,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-127421,Diego Leonardo Soto Berríos,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-127421,Diego Leonardo Soto Berríos,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-127421,Diego Leonardo Soto Berríos,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-127572,D. Stuardo,1999.0,2020,identificador_original,21,2020,2020,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-127572,D. Stuardo,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-127572,D. Stuardo,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-127572,D. Stuardo,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-133196,Rômulo,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,1805.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-133196,Rômulo,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-133196,Rômulo,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-133196,Rômulo,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-133989,M. Pizarro,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-133989,M. Pizarro,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-133989,M. Pizarro,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-133989,M. Pizarro,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-142786,N. Clavería,2000.0,2021,identificador_original,21,2021,2021,Palestino,1.0,1.0,44.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-142786,N. Clavería,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-142786,N. Clavería,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-142786,N. Clavería,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-142787,M. Morales,2000.0,2021,identificador_original,21,2021,2021,Universidad de Chile,1.0,1.0,171.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-142787,M. Morales,2000.0,2021,identificador_original,22,2022,2022,Universidad de Chile,1.0,1.0,580.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-142787,M. Morales,2000.0,2021,identificador_original,23,2023,2023,Magallanes / Universidad de Chile,2.0,2.0,370.0,19.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-142787,M. Morales,2000.0,2021,identificador_original,24,2024,2024,Universidad de Chile / Unión La Calera,2.0,2.0,93.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-142790,Alexander  Valencia Gómez,1999.0,2020,identificador_original,21,2020,2020,Universidad de Chile,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-142790,Alexander  Valencia Gómez,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-142790,Alexander  Valencia Gómez,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-142790,Alexander  Valencia Gómez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-143573,L. Robles,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,1.0,549.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-143573,L. Robles,2000.0,2021,identificador_original,22,2022,2022,Unión La Calera,1.0,1.0,15.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-143573,L. Robles,2000.0,2021,identificador_original,23,2023,2023,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-143573,L. Robles,2000.0,2021,identificador_original,24,2024,2024,Unión La Calera,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-153255,C. Barros,2000.0,2021,identificador_original,21,2021,2021,Universidad de Chile,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-153255,C. Barros,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-153255,C. Barros,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-153255,C. Barros,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-192390,C. Salas,2000.0,2021,identificador_original,21,2021,2021,Antofagasta,1.0,1.0,460.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-192390,C. Salas,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-192390,C. Salas,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-192390,C. Salas,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195121,M. Núñez,2000.0,2021,identificador_original,21,2021,2021,Universidad Católica,1.0,1.0,2078.0,28.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-195121,M. Núñez,2000.0,2021,identificador_original,22,2022,2022,Universidad Católica,1.0,1.0,977.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-195121,M. Núñez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195121,M. Núñez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195799,G. Davis,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195799,G. Davis,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195799,G. Davis,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195799,G. Davis,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195800,Cristian Alejandro Aguirre Martínez,1999.0,2020,identificador_original,21,2020,2020,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195800,Cristian Alejandro Aguirre Martínez,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-195800,Cristian Alejandro Aguirre Martínez,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195800,Cristian Alejandro Aguirre Martínez,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195803,M. Medel,2000.0,2021,identificador_original,21,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195803,M. Medel,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195803,M. Medel,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195803,M. Medel,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195804,A. Canales,2000.0,2021,identificador_original,21,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195804,A. Canales,2000.0,2021,identificador_original,22,2022,2022,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195804,A. Canales,2000.0,2021,identificador_original,23,2023,2023,Magallanes / Universidad Católica,2.0,1.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-195804,A. Canales,2000.0,2021,identificador_original,24,2024,2024,Universidad Católica,1.0,1.0,918.0,23.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-195805,Y. Rodríguez,2000.0,2021,identificador_original,21,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195805,Y. Rodríguez,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195805,Y. Rodríguez,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195805,Y. Rodríguez,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195807,G. Ponce,2000.0,2021,identificador_original,21,2021,2021,A. Italiano,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195807,G. Ponce,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195807,G. Ponce,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195807,G. Ponce,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195810,B. Ortiz,1999.0,2020,identificador_original,21,2020,2020,Curicó Unido,1.0,1.0,229.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-195810,B. Ortiz,1999.0,2020,identificador_original,22,2021,2021,Curicó Unido,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195810,B. Ortiz,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195810,B. Ortiz,1999.0,2020,identificador_original,24,2023,2023,Curicó Unido,1.0,1.0,44.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-195811,David Óscar Vallejos,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195811,David Óscar Vallejos,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195811,David Óscar Vallejos,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195811,David Óscar Vallejos,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-195925,L. Kovacic,2000.0,2021,identificador_original,21,2021,2021,O'Higgins,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-195925,L. Kovacic,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-195925,L. Kovacic,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-195925,L. Kovacic,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-196002,S. González,2000.0,2021,identificador_original,21,2021,2021,Antofagasta,1.0,1.0,404.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-196002,S. González,2000.0,2021,identificador_original,22,2022,2022,Antofagasta,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-196002,S. González,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-196002,S. González,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-196004,J. León,2000.0,2021,identificador_original,21,2021,2021,Santiago Wanderers,1.0,1.0,366.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-196004,J. León,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-196004,J. León,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-196004,J. León,2000.0,2021,identificador_original,24,2024,2024,Palestino,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-196007,J. Molina,2000.0,2021,identificador_original,21,2021,2021,Huachipato,1.0,1.0,9.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-196007,J. Molina,2000.0,2021,identificador_original,22,2022,2022,Huachipato,1.0,1.0,25.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-196007,J. Molina,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-196007,J. Molina,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-196308,S. Arriagada,1999.0,2020,identificador_original,21,2020,2020,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-196308,S. Arriagada,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-196308,S. Arriagada,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-196308,S. Arriagada,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-197516,M. Parra,2000.0,2021,identificador_original,21,2021,2021,Huachipato,1.0,1.0,630.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-197516,M. Parra,2000.0,2021,identificador_original,22,2022,2022,Universidad de Chile,1.0,1.0,180.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-197516,M. Parra,2000.0,2021,identificador_original,23,2023,2023,Huachipato,1.0,1.0,112.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-197516,M. Parra,2000.0,2021,identificador_original,24,2024,2024,Huachipato,1.0,1.0,1800.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-197518,Á. Garrido,2000.0,2021,identificador_original,21,2021,2021,Huachipato,1.0,1.0,360.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-197518,Á. Garrido,2000.0,2021,identificador_original,22,2022,2022,Huachipato,1.0,1.0,0.0,1.0,identificador_original,cero_minutos,,False,cero_minutos
+API-197518,Á. Garrido,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-197518,Á. Garrido,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-201904,Victor Ramon,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,653.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-201904,Victor Ramon,2000.0,2021,identificador_original,22,2022,2022,D. La Serena,1.0,1.0,652.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-201904,Victor Ramon,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-201904,Victor Ramon,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-2454,Y. Soteldo,1997.0,2018,identificador_original,21,2018,2018,Universidad de Chile,1.0,1.0,2076.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2454,Y. Soteldo,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-2454,Y. Soteldo,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-2454,Y. Soteldo,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-2548,Brayan Cortés,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Deportes Iquique,1.0,1.0,1170.0,13.0,candidato_unico_nombre_anio,minutos_positivos,1170.0,False,minutos_positivos
+API-2548,Brayan Cortés,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Deportes Iquique,1.0,1.0,1350.0,15.0,candidato_unico_nombre_anio,minutos_positivos,2700.0,False,minutos_positivos
+API-2548,Brayan Cortés,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Colo-Colo,1.0,1.0,180.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2548,Brayan Cortés,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,Colo-Colo,1.0,1.0,2160.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2558,J. Martínez,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,2620.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2558,J. Martínez,1997.0,2018,identificador_original,22,2019,2019,Universidad de Chile,1.0,1.0,1011.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2558,J. Martínez,1997.0,2018,identificador_original,23,2020,2020,Universidad de Chile,1.0,1.0,890.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2558,J. Martínez,1997.0,2018,identificador_original,24,2021,2021,D. La Serena,1.0,1.0,2120.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2565,I. Morales,1999.0,2020,identificador_original,21,2020,2020,Colo-Colo,1.0,1.0,609.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2565,I. Morales,1999.0,2020,identificador_original,22,2021,2021,Colo-Colo,1.0,1.0,2135.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-2565,I. Morales,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-2565,I. Morales,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-278163,A. Astudillo,2000.0,2021,identificador_original,21,2021,2021,D. Melipilla,1.0,1.0,441.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-278163,A. Astudillo,2000.0,2021,identificador_original,22,2022,2022,Universidad Católica,1.0,1.0,120.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-278163,A. Astudillo,2000.0,2021,identificador_original,23,2023,2023,Universidad Católica,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-278163,A. Astudillo,2000.0,2021,identificador_original,24,2024,2024,Cobresal / Universidad Católica,2.0,2.0,342.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-283543,Juan Martín Román Guglielmi,2000.0,2021,identificador_original,21,2021,2021,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-283543,Juan Martín Román Guglielmi,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-283543,Juan Martín Román Guglielmi,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-283543,Juan Martín Román Guglielmi,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-288685,J. Aravena,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-288685,J. Aravena,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-288685,J. Aravena,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-288685,J. Aravena,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-295465,B. Liuzzi,2000.0,2021,identificador_original,21,2021,2021,Unión La Calera,1.0,1.0,460.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-295465,B. Liuzzi,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-295465,B. Liuzzi,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-295465,B. Liuzzi,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-298191,C. Díaz,2000.0,2021,identificador_original,21,2021,2021,Everton de Vina,1.0,1.0,133.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-298191,C. Díaz,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-298191,C. Díaz,2000.0,2021,identificador_original,23,2023,2023,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-298191,C. Díaz,2000.0,2021,identificador_original,24,2024,2024,Everton de Vina,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-307107,R. Cancino,2000.0,2021,identificador_original,21,2021,2021,Universidad de Chile / Unión La Calera,2.0,2.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-307107,R. Cancino,2000.0,2021,identificador_original,22,2022,2022,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-307107,R. Cancino,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-307107,R. Cancino,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-318820,I. Fernández,2000.0,2021,identificador_original,21,2021,2021,Antofagasta,1.0,1.0,237.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-318820,I. Fernández,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-318820,I. Fernández,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-318820,I. Fernández,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-35487,Dilan Zúñiga,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Everton,1.0,1.0,1304.0,15.0,candidato_unico_nombre_anio,minutos_positivos,2608.0,False,minutos_positivos
+API-35487,Dilan Zúñiga,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Everton de Vina,1.0,1.0,2603.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35487,Dilan Zúñiga,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Everton de Vina,1.0,1.0,900.0,10.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35487,Dilan Zúñiga,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Everton de Vina,1.0,1.0,2820.0,32.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35505,Iván Fernando Ochoa,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Everton,1.0,1.0,1028.0,12.0,candidato_unico_nombre_anio,minutos_positivos,2056.0,False,minutos_positivos
+API-35505,Iván Fernando Ochoa,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Everton de Vina,1.0,1.0,1803.0,27.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35505,Iván Fernando Ochoa,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-35505,Iván Fernando Ochoa,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-35620,Bryan Carvallo,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Antofagasta,1.0,1.0,1109.0,14.0,candidato_unico_nombre_anio,minutos_positivos,2218.0,False,minutos_positivos
+API-35620,Bryan Carvallo,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Colo-Colo,1.0,1.0,202.0,5.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35620,Bryan Carvallo,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Everton de Vina,1.0,1.0,734.0,9.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35620,Bryan Carvallo,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Universidad de Concepción,1.0,1.0,2619.0,31.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35626,M. Lara,2000.0,2021,identificador_original,21,2021,2021,D. Melipilla,1.0,1.0,636.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35626,M. Lara,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-35626,M. Lara,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-35626,M. Lara,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-35925,Martín Rodríguez,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Colo-Colo,1.0,1.0,1522.0,22.0,candidato_unico_nombre_anio,minutos_positivos,1522.0,False,minutos_positivos
+API-35925,Martín Rodríguez,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Colo-Colo,1.0,1.0,898.0,13.0,candidato_unico_nombre_anio,minutos_positivos,898.0,False,minutos_positivos
+API-35925,Martín Rodríguez,1994.0,2015,candidato_unico_nombre_anio,23,2017,,,,,,,,sin_registro,,False,sin_registro
+API-35925,Martín Rodríguez,1994.0,2015,candidato_unico_nombre_anio,24,2018,,,,,,,,sin_registro,,False,sin_registro
+API-35950,A. Uribe,1999.0,2020,identificador_original,21,2020,2020,Antofagasta,1.0,1.0,1535.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35950,A. Uribe,1999.0,2020,identificador_original,22,2021,2021,Antofagasta,1.0,1.0,1613.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35950,A. Uribe,1999.0,2020,identificador_original,23,2022,2022,Antofagasta,1.0,1.0,1266.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-35950,A. Uribe,1999.0,2020,identificador_original,24,2023,2023,Unión Española,1.0,1.0,1960.0,26.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-36024,Joe Abrigo,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Audax Italiano,1.0,1.0,941.0,14.0,candidato_unico_nombre_anio,minutos_positivos,941.0,False,minutos_positivos
+API-36024,Joe Abrigo,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Audax Italiano,1.0,1.0,554.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1108.0,False,minutos_positivos
+API-36024,Joe Abrigo,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,A. Italiano,1.0,1.0,590.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-36024,Joe Abrigo,1995.0,2016,candidato_unico_nombre_anio,24,2019,2019,A. Italiano,1.0,1.0,80.0,4.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-39702,Andrés Robles,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Santiago Wanderers,1.0,1.0,1079.0,16.0,candidato_unico_nombre_anio,minutos_positivos,1079.0,False,minutos_positivos
+API-39702,Andrés Robles,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Huachipato,1.0,1.0,2032.0,26.0,candidato_unico_nombre_anio,minutos_positivos,2032.0,False,minutos_positivos
+API-39702,Andrés Robles,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Santiago Wanderers,1.0,1.0,1152.0,13.0,candidato_unico_nombre_anio,minutos_positivos,2304.0,False,minutos_positivos
+API-39702,Andrés Robles,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,San Luis de Quillota,1.0,1.0,1368.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-50751,Sergio Santos Gomes,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Audax Italiano,1.0,1.0,669.0,17.0,candidato_unico_nombre_anio,minutos_positivos,669.0,False,minutos_positivos
+API-50751,Sergio Santos Gomes,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Audax Italiano,1.0,1.0,1212.0,24.0,candidato_unico_nombre_anio,minutos_positivos,1212.0,False,minutos_positivos
+API-50751,Sergio Santos Gomes,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Audax Italiano,1.0,1.0,973.0,14.0,candidato_unico_nombre_anio,minutos_positivos,1946.0,False,minutos_positivos
+API-50751,Sergio Santos Gomes,1994.0,2015,candidato_unico_nombre_anio,24,2018,2018,A. Italiano,1.0,1.0,1269.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51130,P. Aránguiz,1997.0,2018,identificador_original,21,2018,2018,Unión Española,1.0,1.0,1057.0,13.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51130,P. Aránguiz,1997.0,2018,identificador_original,22,2019,2019,Unión Española,1.0,1.0,584.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51130,P. Aránguiz,1997.0,2018,identificador_original,23,2020,2020,Universidad de Chile,1.0,1.0,1548.0,20.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51130,P. Aránguiz,1997.0,2018,identificador_original,24,2021,2021,Universidad de Chile,1.0,1.0,1353.0,25.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51489,L. Fernández,1998.0,2019,identificador_original,21,2019,2019,Universidad de Chile,1.0,1.0,360.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-51489,L. Fernández,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-51489,L. Fernández,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-51489,L. Fernández,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-58963,E. Hernández,1999.0,2020,identificador_original,21,2020,2020,Unión La Calera,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-58963,E. Hernández,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-58963,E. Hernández,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-58963,E. Hernández,1999.0,2020,identificador_original,24,2023,2023,Coquimbo Unido,1.0,0.0,,,identificador_original,minutos_desconocidos,,False,minutos_desconocidos
+API-6057,Pablo Galdames Millán,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Unión Española,1.0,1.0,723.0,11.0,candidato_unico_nombre_anio,minutos_positivos,1446.0,False,minutos_positivos
+API-6057,Pablo Galdames Millán,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Unión Española,1.0,1.0,709.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-6057,Pablo Galdames Millán,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-6057,Pablo Galdames Millán,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-68077,D. Monardes,2000.0,2021,identificador_original,21,2021,2021,D. La Serena,1.0,1.0,702.0,16.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-68077,D. Monardes,2000.0,2021,identificador_original,22,2022,2022,D. La Serena,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-68077,D. Monardes,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-68077,D. Monardes,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-70156,A. Jara,2000.0,2021,identificador_original,21,2021,2021,Santiago Wanderers,1.0,1.0,1278.0,29.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70156,A. Jara,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-70156,A. Jara,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-70156,A. Jara,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-70249,C. Toro,2000.0,2021,identificador_original,21,2021,2021,D. Melipilla,1.0,1.0,707.0,12.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70249,C. Toro,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-70249,C. Toro,2000.0,2021,identificador_original,23,2023,2023,Cobresal,1.0,1.0,329.0,11.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70249,C. Toro,2000.0,2021,identificador_original,24,2024,2024,Cobresal,1.0,1.0,450.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70250,I. Aguilera,2000.0,2021,identificador_original,21,2021,2021,D. Melipilla,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-70250,I. Aguilera,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-70250,I. Aguilera,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-70250,I. Aguilera,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-70255,K. Rojas,2000.0,2021,identificador_original,21,2021,2021,D. Melipilla,1.0,1.0,404.0,8.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70255,K. Rojas,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-70255,K. Rojas,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-70255,K. Rojas,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-70467,C. Campos,1999.0,2020,identificador_original,21,2020,2020,Universidad de Chile,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-70467,C. Campos,1999.0,2020,identificador_original,22,2021,2021,Universidad de Chile,1.0,1.0,411.0,6.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70467,C. Campos,1999.0,2020,identificador_original,23,2022,2022,Universidad de Chile,1.0,1.0,1260.0,14.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-70467,C. Campos,1999.0,2020,identificador_original,24,2023,2023,Universidad de Chile,1.0,1.0,1846.0,21.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-71671,A. Volker,1999.0,2020,identificador_original,21,2020,2020,Unión Española,1.0,1.0,70.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-71671,A. Volker,1999.0,2020,identificador_original,22,2021,,,,,,,,sin_registro,,False,sin_registro
+API-71671,A. Volker,1999.0,2020,identificador_original,23,2022,,,,,,,,sin_registro,,False,sin_registro
+API-71671,A. Volker,1999.0,2020,identificador_original,24,2023,,,,,,,,sin_registro,,False,sin_registro
+API-78518,D. Gutiérrez,1997.0,2018,identificador_original,21,2018,2018,Palestino,1.0,1.0,55.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-78518,D. Gutiérrez,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-78518,D. Gutiérrez,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-78518,D. Gutiérrez,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-78616,Fabián Carmona,1994.0,2015,candidato_unico_nombre_anio,21,2015,2015-2016,Universidad de Chile,1.0,1.0,308.0,5.0,candidato_unico_nombre_anio,minutos_positivos,308.0,False,minutos_positivos
+API-78616,Fabián Carmona,1994.0,2015,candidato_unico_nombre_anio,22,2016,2016-2017,Palestino / Universidad de Chile,2.0,2.0,898.0,19.0,candidato_unico_nombre_anio,minutos_positivos,898.0,False,minutos_positivos
+API-78616,Fabián Carmona,1994.0,2015,candidato_unico_nombre_anio,23,2017,2017-Transición,Palestino,1.0,1.0,788.0,10.0,candidato_unico_nombre_anio,minutos_positivos,1576.0,False,minutos_positivos
+API-78616,Fabián Carmona,1994.0,2015,candidato_unico_nombre_anio,24,2018,,,,,,,,sin_registro,,False,sin_registro
+API-80784,J. Martínez,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,2620.0,30.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-80784,J. Martínez,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-80784,J. Martínez,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-80784,J. Martínez,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-80786,M. Godoy,1997.0,2018,identificador_original,21,2018,2018,Huachipato,1.0,1.0,52.0,2.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-80786,M. Godoy,1997.0,2018,identificador_original,22,2019,2019,Huachipato,1.0,1.0,70.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-80786,M. Godoy,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-80786,M. Godoy,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-80807,Luis Sotomayor,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Deportes Iquique,1.0,1.0,0.0,0.0,candidato_unico_nombre_anio,cero_minutos,0.0,False,cero_minutos
+API-80807,Luis Sotomayor,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Deportes Iquique,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-80807,Luis Sotomayor,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-80807,Luis Sotomayor,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,Deportes Iquique,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-80812,F. Quiroz,1997.0,2018,identificador_original,21,2018,2018,Deportes Temuco,1.0,1.0,328.0,7.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-80812,F. Quiroz,1997.0,2018,identificador_original,22,2019,,,,,,,,sin_registro,,False,sin_registro
+API-80812,F. Quiroz,1997.0,2018,identificador_original,23,2020,,,,,,,,sin_registro,,False,sin_registro
+API-80812,F. Quiroz,1997.0,2018,identificador_original,24,2021,,,,,,,,sin_registro,,False,sin_registro
+API-80821,Michael Sandoval,1995.0,2016,candidato_unico_nombre_anio,21,2016,2016-2017,Palestino,1.0,1.0,435.0,7.0,candidato_unico_nombre_anio,minutos_positivos,435.0,False,minutos_positivos
+API-80821,Michael Sandoval,1995.0,2016,candidato_unico_nombre_anio,22,2017,2017-Transición,Palestino,1.0,1.0,43.0,2.0,candidato_unico_nombre_anio,minutos_positivos,86.0,False,minutos_positivos
+API-80821,Michael Sandoval,1995.0,2016,candidato_unico_nombre_anio,23,2018,2018,Palestino,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-80821,Michael Sandoval,1995.0,2016,candidato_unico_nombre_anio,24,2019,,,,,,,,sin_registro,,False,sin_registro
+API-80822,F. Espinoza,1998.0,2019,identificador_original,21,2019,2019,Universidad de Concepción,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-80822,F. Espinoza,1998.0,2019,identificador_original,22,2020,,,,,,,,sin_registro,,False,sin_registro
+API-80822,F. Espinoza,1998.0,2019,identificador_original,23,2021,,,,,,,,sin_registro,,False,sin_registro
+API-80822,F. Espinoza,1998.0,2019,identificador_original,24,2022,,,,,,,,sin_registro,,False,sin_registro
+API-80824,Diego Díaz Núñez,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Curicó Unido / Palestino,2.0,2.0,343.0,4.0,candidato_unico_nombre_anio,minutos_positivos,686.0,False,minutos_positivos
+API-80824,Diego Díaz Núñez,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,San Luis de Quillota,1.0,1.0,0.0,0.0,identificador_original,cero_minutos,,False,cero_minutos
+API-80824,Diego Díaz Núñez,1996.0,2017,candidato_unico_nombre_anio,23,2019,,,,,,,,sin_registro,,False,sin_registro
+API-80824,Diego Díaz Núñez,1996.0,2017,candidato_unico_nombre_anio,24,2020,,,,,,,,sin_registro,,False,sin_registro
+API-80828,S. Ballesteros,2000.0,2021,identificador_original,21,2021,2021,Antofagasta,1.0,1.0,89.0,3.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-80828,S. Ballesteros,2000.0,2021,identificador_original,22,2022,,,,,,,,sin_registro,,False,sin_registro
+API-80828,S. Ballesteros,2000.0,2021,identificador_original,23,2023,,,,,,,,sin_registro,,False,sin_registro
+API-80828,S. Ballesteros,2000.0,2021,identificador_original,24,2024,,,,,,,,sin_registro,,False,sin_registro
+API-9362,Francisco Arancibia,1996.0,2017,candidato_unico_nombre_anio,21,2017,2017-Transición,Universidad de Chile,1.0,1.0,430.0,8.0,candidato_unico_nombre_anio,minutos_positivos,860.0,False,minutos_positivos
+API-9362,Francisco Arancibia,1996.0,2017,candidato_unico_nombre_anio,22,2018,2018,Universidad de Chile,1.0,1.0,972.0,15.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-9362,Francisco Arancibia,1996.0,2017,candidato_unico_nombre_anio,23,2019,2019,Universidad de Chile,1.0,1.0,14.0,1.0,identificador_original,minutos_positivos,,False,minutos_positivos
+API-9362,Francisco Arancibia,1996.0,2017,candidato_unico_nombre_anio,24,2020,2020,O'Higgins,1.0,1.0,1102.0,24.0,identificador_original,minutos_positivos,,False,minutos_positivos
+H-0b83f2517775,Hugo Herrera,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Cobresal,1.0,1.0,45.0,1.0,sin_coincidencia,minutos_positivos,45.0,True,minutos_positivos
+H-0b83f2517775,Hugo Herrera,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-0b83f2517775,Hugo Herrera,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-0b83f2517775,Hugo Herrera,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-1186ba50037f,Leonardo Uribe,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Palestino,1.0,1.0,90.0,1.0,sin_coincidencia,minutos_positivos,180.0,True,minutos_positivos
+H-1186ba50037f,Leonardo Uribe,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-1186ba50037f,Leonardo Uribe,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-1186ba50037f,Leonardo Uribe,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-267b59bac4b3,Christopher Singer,1994.0,2015,sin_coincidencia,21,2015,2015-2016,San Marcos de Arica,1.0,1.0,12.0,2.0,sin_coincidencia,minutos_positivos,12.0,True,minutos_positivos
+H-267b59bac4b3,Christopher Singer,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-267b59bac4b3,Christopher Singer,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-267b59bac4b3,Christopher Singer,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-2aff7edd93d5,Guillermo Maripán,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Universidad Católica,1.0,1.0,1810.0,21.0,sin_coincidencia,minutos_positivos,1810.0,True,minutos_positivos
+H-2aff7edd93d5,Guillermo Maripán,1994.0,2015,sin_coincidencia,22,2016,2016-2017,Universidad Católica,1.0,1.0,2340.0,26.0,sin_coincidencia,minutos_positivos,2340.0,True,minutos_positivos
+H-2aff7edd93d5,Guillermo Maripán,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-2aff7edd93d5,Guillermo Maripán,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-38e3cb412ffd,Leandro Sosa,1994.0,2015,sin_coincidencia,21,2015,2015-2016,O'Higgins,1.0,1.0,228.0,7.0,sin_coincidencia,minutos_positivos,228.0,True,minutos_positivos
+H-38e3cb412ffd,Leandro Sosa,1994.0,2015,sin_coincidencia,22,2016,2016-2017,O'Higgins,1.0,1.0,553.0,11.0,sin_coincidencia,minutos_positivos,553.0,True,minutos_positivos
+H-38e3cb412ffd,Leandro Sosa,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-38e3cb412ffd,Leandro Sosa,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-3d278eec23b1,Mario López Quintana,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Santiago Wanderers,1.0,1.0,2294.0,26.0,sin_coincidencia,minutos_positivos,2294.0,True,minutos_positivos
+H-3d278eec23b1,Mario López Quintana,1995.0,2016,sin_coincidencia,22,2017,2017-Transición,Santiago Wanderers,1.0,1.0,852.0,11.0,sin_coincidencia,minutos_positivos,1704.0,True,minutos_positivos
+H-3d278eec23b1,Mario López Quintana,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-3d278eec23b1,Mario López Quintana,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-46887eb5a67d,Manuel Briones,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Universidad de Concepción,1.0,1.0,495.0,6.0,sin_coincidencia,minutos_positivos,495.0,True,minutos_positivos
+H-46887eb5a67d,Manuel Briones,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-46887eb5a67d,Manuel Briones,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-46887eb5a67d,Manuel Briones,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-4a82238ee2a0,Camilo Pontoni,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Huachipato,1.0,1.0,1028.0,19.0,sin_coincidencia,minutos_positivos,1028.0,True,minutos_positivos
+H-4a82238ee2a0,Camilo Pontoni,1995.0,2016,sin_coincidencia,22,2017,2017-Transición,Huachipato,1.0,1.0,33.0,2.0,sin_coincidencia,minutos_positivos,66.0,True,minutos_positivos
+H-4a82238ee2a0,Camilo Pontoni,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-4a82238ee2a0,Camilo Pontoni,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-512d4de1a768,Felipe Souza Ferreyra,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Curicó Unido,1.0,1.0,65.0,1.0,sin_coincidencia,minutos_positivos,130.0,True,minutos_positivos
+H-512d4de1a768,Felipe Souza Ferreyra,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-512d4de1a768,Felipe Souza Ferreyra,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-512d4de1a768,Felipe Souza Ferreyra,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-6c56b8135cc7,Cristopher Ross,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Unión Española,1.0,1.0,600.0,8.0,sin_coincidencia,minutos_positivos,600.0,True,minutos_positivos
+H-6c56b8135cc7,Cristopher Ross,1994.0,2015,sin_coincidencia,22,2016,2016-2017,Antofagasta,1.0,1.0,180.0,2.0,sin_coincidencia,minutos_positivos,180.0,True,minutos_positivos
+H-6c56b8135cc7,Cristopher Ross,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-6c56b8135cc7,Cristopher Ross,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-7f4a185b571a,Tomás Astaburuaga,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Antofagasta,1.0,1.0,1220.0,14.0,sin_coincidencia,minutos_positivos,2440.0,True,minutos_positivos
+H-7f4a185b571a,Tomás Astaburuaga,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-7f4a185b571a,Tomás Astaburuaga,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-7f4a185b571a,Tomás Astaburuaga,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-91b82a62bbfc,Diego Valdés,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Audax Italiano,1.0,1.0,2515.0,30.0,sin_coincidencia,minutos_positivos,2515.0,True,minutos_positivos
+H-91b82a62bbfc,Diego Valdés,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-91b82a62bbfc,Diego Valdés,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-91b82a62bbfc,Diego Valdés,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a0085c74779a,Bryan Cubillos,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Deportes Iquique,1.0,1.0,90.0,1.0,sin_coincidencia,minutos_positivos,90.0,True,minutos_positivos
+H-a0085c74779a,Bryan Cubillos,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-a0085c74779a,Bryan Cubillos,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-a0085c74779a,Bryan Cubillos,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a33006a58435,Luis Díaz,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Palestino,1.0,1.0,0.0,0.0,sin_coincidencia,cero_minutos,0.0,True,cero_minutos
+H-a33006a58435,Luis Díaz,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a33006a58435,Luis Díaz,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a33006a58435,Luis Díaz,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a64d03a506f3,Matías Ramírez,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Huachipato,1.0,1.0,15.0,1.0,sin_coincidencia,minutos_positivos,30.0,True,minutos_positivos
+H-a64d03a506f3,Matías Ramírez,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a64d03a506f3,Matías Ramírez,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-a64d03a506f3,Matías Ramírez,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-b270cb5b1407,Matheo Zoch,1996.0,2017,sin_coincidencia,21,2017,2017-Transición,Huachipato,1.0,1.0,141.0,6.0,sin_coincidencia,minutos_positivos,282.0,True,minutos_positivos
+H-b270cb5b1407,Matheo Zoch,1996.0,2017,sin_coincidencia,22,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-b270cb5b1407,Matheo Zoch,1996.0,2017,sin_coincidencia,23,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-b270cb5b1407,Matheo Zoch,1996.0,2017,sin_coincidencia,24,2020,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-bbf328c1eaf5,Ricardo Gonzalez,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Huachipato,1.0,1.0,215.0,9.0,sin_coincidencia,minutos_positivos,215.0,True,minutos_positivos
+H-bbf328c1eaf5,Ricardo Gonzalez,1995.0,2016,sin_coincidencia,22,2017,,,,,,,,sin_registro,,True,sin_registro
+H-bbf328c1eaf5,Ricardo Gonzalez,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-bbf328c1eaf5,Ricardo Gonzalez,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-be5e26555393,Juan Campos,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Cobresal,1.0,1.0,57.0,1.0,sin_coincidencia,minutos_positivos,57.0,True,minutos_positivos
+H-be5e26555393,Juan Campos,1995.0,2016,sin_coincidencia,22,2017,,,,,,,,sin_registro,,True,sin_registro
+H-be5e26555393,Juan Campos,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-be5e26555393,Juan Campos,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-c634f8af0f84,Steven Almeida,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Everton,1.0,1.0,984.0,22.0,sin_coincidencia,minutos_positivos,984.0,True,minutos_positivos
+H-c634f8af0f84,Steven Almeida,1995.0,2016,sin_coincidencia,22,2017,2017-Transición,Everton,1.0,1.0,149.0,6.0,sin_coincidencia,minutos_positivos,298.0,True,minutos_positivos
+H-c634f8af0f84,Steven Almeida,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-c634f8af0f84,Steven Almeida,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-d88a27d8c598,Dante Martínez,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Unión Española,1.0,1.0,47.0,2.0,sin_coincidencia,minutos_positivos,47.0,True,minutos_positivos
+H-d88a27d8c598,Dante Martínez,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-d88a27d8c598,Dante Martínez,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-d88a27d8c598,Dante Martínez,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-ec59ca25e525,Paulo Díaz,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Colo-Colo,1.0,1.0,3.0,1.0,sin_coincidencia,minutos_positivos,3.0,True,minutos_positivos
+H-ec59ca25e525,Paulo Díaz,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-ec59ca25e525,Paulo Díaz,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-ec59ca25e525,Paulo Díaz,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-fb66ad3d27f3,Iván Sandoval,1995.0,2016,sin_coincidencia,21,2016,2016-2017,Cobresal,1.0,1.0,1331.0,21.0,sin_coincidencia,minutos_positivos,1331.0,True,minutos_positivos
+H-fb66ad3d27f3,Iván Sandoval,1995.0,2016,sin_coincidencia,22,2017,,,,,,,,sin_registro,,True,sin_registro
+H-fb66ad3d27f3,Iván Sandoval,1995.0,2016,sin_coincidencia,23,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-fb66ad3d27f3,Iván Sandoval,1995.0,2016,sin_coincidencia,24,2019,,,,,,,,sin_registro,,True,sin_vinculo_api
+H-fcb4f42d91c9,Jorge Guajardo,1994.0,2015,sin_coincidencia,21,2015,2015-2016,Palestino,1.0,1.0,20.0,1.0,sin_coincidencia,minutos_positivos,20.0,True,minutos_positivos
+H-fcb4f42d91c9,Jorge Guajardo,1994.0,2015,sin_coincidencia,22,2016,,,,,,,,sin_registro,,True,sin_registro
+H-fcb4f42d91c9,Jorge Guajardo,1994.0,2015,sin_coincidencia,23,2017,,,,,,,,sin_registro,,True,sin_registro
+H-fcb4f42d91c9,Jorge Guajardo,1994.0,2015,sin_coincidencia,24,2018,,,,,,,,sin_registro,,True,sin_vinculo_api
