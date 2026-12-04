@@ -2,7 +2,7 @@
 const d=window.GRAFICOS, lime='#C6FF36', blue='#8EA8FF', fg='#F5F5F0';
 const cfg={responsive:true,displaylogo:false,modeBarButtonsToRemove:['lasso2d','select2d','zoomIn2d','zoomOut2d','autoScale2d'],locale:'es'};
 const layout=(ytitle,extra={})=>({paper_bgcolor:'#111111',plot_bgcolor:'#111111',font:{color:fg,family:'system-ui, sans-serif',size:13},margin:{l:55,r:15,t:15,b:95},legend:{orientation:'h',y:-.19},xaxis:{type:'category',gridcolor:'#333333'},yaxis:{title:ytitle,rangemode:'tozero',gridcolor:'#333333',fixedrange:true},...extra});
-const plot=(id,traces,lo)=>Plotly.newPlot(id,traces,lo,cfg);
+const plot=(id,traces,lo)=>document.getElementById(id)?Plotly.newPlot(id,traces,lo,cfg):null;
 plot('cohortes',[{type:'bar',x:d.cohorts.years,y:d.cohorts.counts,marker:{color:d.cohorts.years.map(y=>+y<2018?lime:'#929292')},text:d.cohorts.counts,textposition:'outside',hovertemplate:'Cohorte %{x}: %{y} jugadores<extra></extra>'}],layout('Jugadores',{yaxis:{range:[0,80],gridcolor:'#333333',title:'Jugadores'}}));
 plot('estados',d.states.map(s=>({type:'bar',name:s.label,x:d.ages.map(String),y:s.values,marker:{color:s.color},text:s.values.map(v=>v>=15?String(v):''),textposition:'inside',textfont:{color:s.label==='Sin registro vinculado'?fg:'#111111'},hovertemplate:'%{x} años · %{y} jugadores<extra>%{fullData.name}</extra>'})),layout('Jugadores',{barmode:'stack',yaxis:{range:[0,300],title:'Jugadores',gridcolor:'#333333'}}));
 const series=(name,y,color)=>({type:'scatter',mode:'lines+markers',name,x:d.ages.map(String),y,line:{color,width:3},marker:{size:9},hovertemplate:'%{x} años: %{y:.1f}%<extra>%{fullData.name}</extra>'});
@@ -17,3 +17,5 @@ for(const [i,name] of ['Marcelino Núñez','Nicolás Guerra','Branco Provoste'].
  const xs=g.map(r=>String(r.temporada)), custom=g.map(r=>[r.club,r.competicion]);const tr=[{type:'bar',name:'Base original',x:xs,y:g.map(r=>r.minutos_original),marker:{color:lime},customdata:custom,hovertemplate:'%{x} · %{customdata[0]}<br>%{customdata[1]}<br>%{y} minutos<extra>Base original</extra>'},{type:'bar',name:'Ampliación externa',x:xs,y:g.map(r=>r.minutos_original===null?r.minutos_externos:null),marker:{color:blue},customdata:custom,hovertemplate:'%{x} · %{customdata[0]}<br>%{customdata[1]}<br>%{y} minutos<extra>Fuente externa</extra>'},{type:'scatter',mode:'markers',name:'Fuente alternativa',x:xs,y:g.map(r=>r.estado==='discrepancia'?r.minutos_externos:null),marker:{color:'#E2B65B',size:12,symbol:'diamond'},hovertemplate:'%{x}: %{y} minutos<extra>Fuente alternativa</extra>'}];
  plot(el.id,tr,layout('Minutos',{barmode:'overlay',xaxis:{type:'category',categoryorder:'array',categoryarray:xs,tickangle:-35},yaxis:{range:[0,2900],gridcolor:'#333333',title:'Minutos'}}));
 }
+
+document.addEventListener("toggle",e=>{if(e.target.open && window.Plotly)requestAnimationFrame(()=>e.target.querySelectorAll(".js-plotly-plot").forEach(el=>{if(el.offsetWidth)Plotly.Plots.resize(el)}));},true);
