@@ -1,0 +1,11 @@
+# Seguimiento longitudinal corregido
+
+Fuente: respaldo `jugadores_2018_2024_con_fechas.csv` de Entrega 06 (4.614 filas originales). Ejecutar `python reconstruir.py` con pandas y numpy instalados. La copia de entrada se conserva intacta.
+
+Unidad: jugador-temporada, identificado por playerId. Se agregan clubes de la misma temporada; si falta algún minutaje, el total queda desconocido. No hay duplicados jugador-temporada-equipo en la fuente. Se utiliza edad calendario = temporada menos año de nacimiento. No equivale a elegibilidad legal Sub-21. Se excluyen del universo quienes no aparecen a los 21, quienes no tienen fecha de nacimiento y cohortes posteriores a 2021 (censura al cierre de 2024). Las fuentes históricas 2015–2017 no se fusionan por falta de IDs comparables. No se afirma representatividad de todos los juveniles chilenos.
+
+Cohorte fija de 199 jugadores registrados a edad calendario 21 en 2018–2021; 796 filas esperadas a edades 21–24. Estados mutuamente excluyentes: minutos positivos, cero minutos explícito, minutaje desconocido (registro presente), sin registro. Los dos últimos no son ceros. Los minutos en clubes distintos se suman únicamente cuando todos son conocidos. La cobertura del proveedor puede cambiar entre años; de 4.614 filas, 559 carecen de minutos. No inferir abandono, ni efecto causal de la regla juvenil.
+
+Resultados: a los 24, 78 registrados (39,2%), 121 sin registro (60,8%), 64 con minutos positivos, 4 con cero y 10 con minutos desconocidos. Sensibilidad: de 133 con minutos positivos a los 21, 65 no tienen registro a los 24 (48,9%). Entre 50 con minutos conocidos en las cuatro edades, el promedio sube de 982,7 a 1.278,84 minutos; es una descripción de casos completos, no del universo. La cifra previa de 46 casos corresponde a otro filtro y no se interpreta como comparación directa. Se requiere validar cobertura de liga y seguimiento externo de ausentes; los casos individuales contrastados no sustituyen la validación de todo el grupo.
+
+Archivos: cohortes.csv (denominador); panel_21_24.csv (seguimiento); jugador_temporada.csv (agregación); resumen_edades.csv (conteos); sensibilidad_entrada_positiva.csv (universo alternativo). Código y análisis generados con apoyo de IA; revisión del equipo pendiente.
