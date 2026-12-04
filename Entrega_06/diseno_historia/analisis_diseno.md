@@ -14,4 +14,16 @@ La apertura incorpora siete cohortes; las transiciones 23–24 muestran 19 reapa
 
 
 ## Integración reglamentaria (versión vigente)
-Segundo panel de 219 identidades y 876 observaciones desde el último período potencialmente elegible. 126/219 (57,5%) sin registro al tercer período posterior; sensibilidad sin 2019 condicional: 111/186 (59,7%). No sumar a las 285 identidades por edad. Comparten fuentes e identidades; no son evidencia causal. El ingreso exige registro en el último período compatible y excluye ausencias anteriores. Períodos de duración desigual; elegibilidad legal y vínculos individuales no certificados. Insumos, fuentes y código: `Entrega_06/metodologia/cruce_reglamentario/`.
+Segundo panel de 219 identidades y 876 observaciones desde el último período potencialmente elegible. 126/219 (57,5%) sin registro al tercer período posterior; sensibilidad sin 2019 condicional: 111/186 (59,7%). No sumar a las 285 identidades por edad. Comparten fuentes e identidades; no son evidencia causal. El ingreso exige registro en el último período compatible y excluye ausencias anteriores. Períodos de duración desigual; elegibilidad legal y vínculos individuales no certificados. Insumos, fuentes y código: `visualizaciones/base_datos/cruce_reglamentario/`.
+
+## Revisión editorial técnica — 4 de diciembre
+Se reorganizó la página con material existente, sin nueva reportería ni modificación de datos: caso de apertura, contexto reglamentario, hallazgo por edad, tres perfiles, destinos y retorno al caso inicial. Los gráficos complementarios, tablas y exploradores se desplazan a desplegables posteriores al relato; Altair se muestra en el capítulo 2. Se retiró el eslogan final de la página.
+
+### Decisiones pendientes del equipo antes de entregar
+- Apertura: confirmar la fuente del debut de Núñez y decidir si ese caso expresa mejor el conflicto que Provoste. Redactar una escena propia con un hecho comprobado y transición a la regla.
+- Perfiles: verificar fechas, seleccionar cambios de club y redactar en voz propia qué significa cada transición; no atribuir causas sin evidencia.
+- Destinos: elegir casos documentados que representen mecanismos distintos; verificar los testimonios sobre lesiones y falta de contrato antes de sostenerlos.
+- Cierre: redactar un retorno al protagonista que responda la pregunta sin repetir porcentajes ni usar eslóganes.
+- Confirmar créditos de fotografías, revisar las cifras provisionales y comprobar la página publicada.
+
+La reorganización técnica no equivale a aprobación de textos o decisiones periodísticas por el equipo.
